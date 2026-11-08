@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-11-05",
+  "checked_on": "2026-11-09",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 63,
-  "active_programmes": 61,
+  "programmes_after": 66,
+  "active_programmes": 64,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -18,7 +18,10 @@
     "regional-university-industry-collaboration",
     "traces-art-science",
     "mozilla-fellowship-2027",
-    "cities-deliver-ai-2026"
+    "cities-deliver-ai-2026",
+    "hiig-impact-ai-2027",
+    "telstra-connected-communities",
+    "ieee-undp-genai-cities-2026"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -28,26 +31,36 @@
     "natgeo-trebek-2027",
     "redland-community-support-2026-27-round-2",
     "nlnet-2026-november",
-    "eic-accelerator-2026-final"
+    "eic-accelerator-2026-final",
+    "mit-solve-2027-health",
+    "mit-solve-2027-climate",
+    "stronger-communities-bowman-eoi-2026"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
     "ehf-giv"
   ],
-  "scope": "Targeted review of seven existing profiles, all deadline fields screened, and new-call search; not full programme or agreement verification.",
+  "scope": "Targeted official-source review and all existing deadline fields screened; not full programme, link or agreement verification.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
-  "latest_new_ids": [],
+  "latest_new_ids": [
+    "hiig-impact-ai-2027",
+    "telstra-connected-communities",
+    "ieee-undp-genai-cities-2026"
+  ],
   "latest_archived_round_ids": [
-    "nlnet-2026-november",
-    "eic-accelerator-2026-final"
+    "mit-solve-2027-health",
+    "mit-solve-2027-climate",
+    "stronger-communities-bowman-eoi-2026"
   ],
   "reviewed_ids": [
-    "startup-chile",
-    "nlnet-ngi",
-    "eic-accelerator",
-    "cities-deliver-ai-2026",
     "mit-solve",
     "stronger-communities-round-10",
-    "natgeo-grants"
+    "cities-deliver-ai-2026",
+    "eic-accelerator",
+    "nlnet-ngi",
+    "grand-challenges",
+    "hiig-impact-ai-2027",
+    "telstra-connected-communities",
+    "ieee-undp-genai-cities-2026"
   ]
 }

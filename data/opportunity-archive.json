@@ -1220,6 +1220,598 @@
           }
         ]
       }
+    },
+    {
+      "id": "mit-solve-2027-health",
+      "programme_id": "mit-solve",
+      "round_name": "MIT Solve 2027 Global Health Challenge",
+      "closed_on": "2026-11-06 12:00 America/New_York",
+      "archived_on": "2026-11-09",
+      "reason": "Official challenge page explicitly states submissions closed; recurring programme retained.",
+      "snapshot_commit": "fc861e9374647fecd5d0e115353e2611e1bfaa1a",
+      "sources": [
+        {
+          "url": "https://solve.mit.edu/challenges/2027-global-health-challenge?tab=faq",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "mit-solve",
+        "name": "MIT Solve Global Challenges",
+        "org": "MIT Solve (Massachusetts Institute of Technology)",
+        "country": "United States (global entrants)",
+        "city_region": "Cambridge, Massachusetts (remote apply)",
+        "source_url": "https://solve.mit.edu/challenges",
+        "status": "2027 Global Climate and Health Challenges accepting solutions",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-09-22 at 09:00 EDT",
+        "closes": "2026-11-06 at 12:00 EST (2026-11-07 at 03:00 Brisbane)",
+        "recurring": true,
+        "eligibility": "Worldwide applicants with a technology-based solution matching a specific challenge; ordinary Global Challenges require a functioning prototype or later. Concepts are considered only through the separate Indigenous Communities Fellowship.",
+        "au_eligible": "Australians may apply under the global access rule, subject to challenge, stage and legal requirements",
+        "requires_local": "Online application; selected-team event attendance is described. Incorporation, travel funding and award administration requirements are not fully verified.",
+        "stage": "Functioning prototype, pilot, growth or scale; no general concept-stage route",
+        "themes": [
+          "health",
+          "climate",
+          "civic-tech",
+          "generative-ai",
+          "sustainable-dev",
+          "dementia"
+        ],
+        "funding_amount": "Each selected Solver receives $10,000; selected Health teams receive at least $25,000 total. Other prizes are competitive. Reviewed pages do not explicitly identify the dollar denomination.",
+        "funding_currency": "Not explicitly stated",
+        "support_type": "Selected-team grant and competitive prizes, plus programme support",
+        "equity": "No equity request identified in reviewed call pages; detailed award agreement unverified",
+        "other_benefits": "Networking, coaching and in-kind support. Specific 2027 call pages describe nine months, while the general Solver page says six; duration and travel support need reconciliation.",
+        "ip_conditions": "Contributors retain copyright, but posted materials default to CC BY-NC-SA 3.0 US and grant MIT broad perpetual, royalty-free, sublicensable reuse rights. Detailed award terms remain unreviewed.",
+        "matching_required": "No matching requirement identified in reviewed pages; award conditions not fully reviewed",
+        "key_documents": "Online challenge application; current call links a reference PDF. Prototype, impact, team and community-fit evidence are relevant to assessment.",
+        "difficulty": "Moderate",
+        "project_match": "A functioning climate-resilience kiosk prototype or a defined health technology solution within approved project areas",
+        "why_relevant": "Current challenges address essential-service resilience and equitable care. These are conditional routes for working solutions, not funding eligibility for an unbuilt kiosk or a conceptual Genesis protocol.",
+        "risks": "Prototype and challenge-fit gates apply. Posted-material licensing needs review against existing rights. Some partner prizes require US-based teams. No eligible Indigenous Fellowship route, clinical validation or community partnership is assumed.",
+        "confidence": "Partial source check",
+        "verify": "Check working-prototype evidence, selected challenge, application-material rights, award terms and event costs before application work",
+        "scores": {
+          "elig": 5,
+          "value": 4,
+          "align": 4,
+          "early": 2,
+          "infra": 4,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A working community-resilience or human-centred health technology prototype",
+          "framing": "Evidence of a specific community need, functioning technology and practical impact.",
+          "next_step": "Assess prototype readiness, challenge fit and submission rights; no application or partnership is assumed."
+        },
+        "verification": {
+          "checked_on": "2026-11-02",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "ip_conditions"
+          ],
+          "unverified_fields": [
+            "equity",
+            "key_documents",
+            "matching_required",
+            "other_benefits",
+            "requires_local"
+          ],
+          "notes": "Health call and FAQ reconfirm 6 November noon EST / 7 November 03:00 Brisbane and functioning-prototype threshold. This targeted deadline/stage recheck does not reverify the earlier grant/IP agreement review or resolve previously recorded programme-duration discrepancy.",
+          "sources": [
+            {
+              "url": "https://solve.mit.edu/challenges",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/innovators/become-a-solver",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/terms-of-service",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-health-challenge?tab=faq",
+              "checked_on": "2026-11-02",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-18",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "funding_amount"
+            ],
+            "unverified_fields": [
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "support_type",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "other_benefits",
+              "key_documents"
+            ],
+            "notes": "Homepage and challenge directory do not expose enough current call detail. Not expired and not archived; excluded from open-only and executive shortlist views.",
+            "sources": [
+              {
+                "url": "https://solve.mit.edu/challenges",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              }
+            ]
+          },
+          {
+            "checked_on": "2026-10-26",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "ip_conditions"
+            ],
+            "unverified_fields": [
+              "equity",
+              "key_documents",
+              "matching_required",
+              "other_benefits",
+              "requires_local"
+            ],
+            "notes": "Specific 2027 Climate and Health calls resolve the prior unknown window. Prototype threshold and publication-licensing conditions correct earlier broad assurances. General and call-specific support durations conflict. Award agreement, matching and travel funding remain unreviewed.",
+            "sources": [
+              {
+                "url": "https://solve.mit.edu/challenges",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/innovators/become-a-solver",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/terms-of-service",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mit-solve-2027-climate",
+      "programme_id": "mit-solve",
+      "round_name": "MIT Solve 2027 Global Climate Challenge",
+      "closed_on": "2026-11-06 12:00 America/New_York",
+      "archived_on": "2026-11-09",
+      "reason": "Official challenge page explicitly states submissions closed; recurring programme retained.",
+      "snapshot_commit": "fc861e9374647fecd5d0e115353e2611e1bfaa1a",
+      "sources": [
+        {
+          "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge?tab=faq",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "mit-solve",
+        "name": "MIT Solve Global Challenges",
+        "org": "MIT Solve (Massachusetts Institute of Technology)",
+        "country": "United States (global entrants)",
+        "city_region": "Cambridge, Massachusetts (remote apply)",
+        "source_url": "https://solve.mit.edu/challenges",
+        "status": "2027 Global Climate and Health Challenges accepting solutions",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-09-22 at 09:00 EDT",
+        "closes": "2026-11-06 at 12:00 EST (2026-11-07 at 03:00 Brisbane)",
+        "recurring": true,
+        "eligibility": "Worldwide applicants with a technology-based solution matching a specific challenge; ordinary Global Challenges require a functioning prototype or later. Concepts are considered only through the separate Indigenous Communities Fellowship.",
+        "au_eligible": "Australians may apply under the global access rule, subject to challenge, stage and legal requirements",
+        "requires_local": "Online application; selected-team event attendance is described. Incorporation, travel funding and award administration requirements are not fully verified.",
+        "stage": "Functioning prototype, pilot, growth or scale; no general concept-stage route",
+        "themes": [
+          "health",
+          "climate",
+          "civic-tech",
+          "generative-ai",
+          "sustainable-dev",
+          "dementia"
+        ],
+        "funding_amount": "Each selected Solver receives $10,000; selected Health teams receive at least $25,000 total. Other prizes are competitive. Reviewed pages do not explicitly identify the dollar denomination.",
+        "funding_currency": "Not explicitly stated",
+        "support_type": "Selected-team grant and competitive prizes, plus programme support",
+        "equity": "No equity request identified in reviewed call pages; detailed award agreement unverified",
+        "other_benefits": "Networking, coaching and in-kind support. Specific 2027 call pages describe nine months, while the general Solver page says six; duration and travel support need reconciliation.",
+        "ip_conditions": "Contributors retain copyright, but posted materials default to CC BY-NC-SA 3.0 US and grant MIT broad perpetual, royalty-free, sublicensable reuse rights. Detailed award terms remain unreviewed.",
+        "matching_required": "No matching requirement identified in reviewed pages; award conditions not fully reviewed",
+        "key_documents": "Online challenge application; current call links a reference PDF. Prototype, impact, team and community-fit evidence are relevant to assessment.",
+        "difficulty": "Moderate",
+        "project_match": "A functioning climate-resilience kiosk prototype or a defined health technology solution within approved project areas",
+        "why_relevant": "Current challenges address essential-service resilience and equitable care. These are conditional routes for working solutions, not funding eligibility for an unbuilt kiosk or a conceptual Genesis protocol.",
+        "risks": "Prototype and challenge-fit gates apply. Posted-material licensing needs review against existing rights. Some partner prizes require US-based teams. No eligible Indigenous Fellowship route, clinical validation or community partnership is assumed.",
+        "confidence": "Partial source check",
+        "verify": "Check working-prototype evidence, selected challenge, application-material rights, award terms and event costs before application work",
+        "scores": {
+          "elig": 5,
+          "value": 4,
+          "align": 4,
+          "early": 2,
+          "infra": 4,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A working community-resilience or human-centred health technology prototype",
+          "framing": "Evidence of a specific community need, functioning technology and practical impact.",
+          "next_step": "Assess prototype readiness, challenge fit and submission rights; no application or partnership is assumed."
+        },
+        "verification": {
+          "checked_on": "2026-11-02",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "ip_conditions"
+          ],
+          "unverified_fields": [
+            "equity",
+            "key_documents",
+            "matching_required",
+            "other_benefits",
+            "requires_local"
+          ],
+          "notes": "Health call and FAQ reconfirm 6 November noon EST / 7 November 03:00 Brisbane and functioning-prototype threshold. This targeted deadline/stage recheck does not reverify the earlier grant/IP agreement review or resolve previously recorded programme-duration discrepancy.",
+          "sources": [
+            {
+              "url": "https://solve.mit.edu/challenges",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/innovators/become-a-solver",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/terms-of-service",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://solve.mit.edu/challenges/2027-global-health-challenge?tab=faq",
+              "checked_on": "2026-11-02",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-18",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "funding_amount"
+            ],
+            "unverified_fields": [
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "support_type",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "other_benefits",
+              "key_documents"
+            ],
+            "notes": "Homepage and challenge directory do not expose enough current call detail. Not expired and not archived; excluded from open-only and executive shortlist views.",
+            "sources": [
+              {
+                "url": "https://solve.mit.edu/challenges",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              }
+            ]
+          },
+          {
+            "checked_on": "2026-10-26",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "ip_conditions"
+            ],
+            "unverified_fields": [
+              "equity",
+              "key_documents",
+              "matching_required",
+              "other_benefits",
+              "requires_local"
+            ],
+            "notes": "Specific 2027 Climate and Health calls resolve the prior unknown window. Prototype threshold and publication-licensing conditions correct earlier broad assurances. General and call-specific support durations conflict. Award agreement, matching and travel funding remain unreviewed.",
+            "sources": [
+              {
+                "url": "https://solve.mit.edu/challenges",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/innovators/become-a-solver",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              },
+              {
+                "url": "https://solve.mit.edu/terms-of-service",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stronger-communities-bowman-eoi-2026",
+      "programme_id": "stronger-communities-round-10",
+      "round_name": "Bowman local EOI for Stronger Communities Round 10",
+      "closed_on": "2026-11-06 17:00 (timezone unstated)",
+      "archived_on": "2026-11-09",
+      "reason": "Published local EOI deadline has elapsed in all timezones; no extension shown. Federal nomination and invited application stages remain open.",
+      "snapshot_commit": "fc861e9374647fecd5d0e115353e2611e1bfaa1a",
+      "sources": [
+        {
+          "url": "https://www.henrypike.com.au/scp10",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "stronger-communities-round-10",
+        "name": "Stronger Communities Programme Round 10",
+        "org": "Australian Government; administered by DISR",
+        "country": "Australia",
+        "city_region": "Federal electorates; Bowman EOI route for a proposed Minjerribah pilot",
+        "source_url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+        "status": "Open through MP nomination and invitation only",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-09-21 at 10:00 AEST",
+        "closes": "Bowman EOI: 2026-11-06 at 17:00, timezone unstated. MP nominations: 2026-11-30 at 17:00 AEDT (16:00 Brisbane). Invited applications: 2027-01-19 at 17:00 AEDT (16:00 Brisbane).",
+        "recurring": true,
+        "eligibility": "ABN and eligible incorporated nonprofit, community entity or local governing body; MP nomination and invitation required. Limited eligible project-sponsor route.",
+        "au_eligible": "Eligible Australian community entities; individuals and for-profit businesses excluded",
+        "requires_local": "Project must be in the nominating MP's electorate",
+        "stage": "Defined community capital project; no costs before application; finish by 2028-03-31",
+        "themes": [
+          "disaster-resilience",
+          "smart-communities",
+          "iot",
+          "civic-tech"
+        ],
+        "funding_amount": "A$2,500-20,000; total project cost capped at A$50,000",
+        "funding_currency": "AUD",
+        "support_type": "Community capital grant",
+        "equity": "Grant, not equity investment",
+        "other_benefits": "No dedicated laboratory or facilities package verified",
+        "ip_conditions": "Sample agreement licenses material supplied to Commonwealth: non-exclusive, irrevocable, royalty-free, with adaptation and sublicensing rights. Background IP and asset arrangements need review.",
+        "matching_required": "Up to 100% of eligible costs for non-council applicants; local governing bodies need at least 50% cash match",
+        "key_documents": "Nonprofit evidence, project scope/budget, applicable trust documents and partner letters; MP invitation",
+        "difficulty": "Moderate",
+        "project_match": "Community-owned Straddie Disaster Kiosks notice-screen or local-compute pilot",
+        "why_relevant": "Guidelines expressly include community-benefit ICT, audiovisual equipment and associated electrical works. This is an inferred pilot fit, not an award or procurement commitment.",
+        "risks": "No applicant, sponsor, venue or invitation established. Private/commercial ventures excluded. Confirm Bowman EOI timezone; starting before agreement is at applicant risk.",
+        "confidence": "Partial source check",
+        "verify": "Confirm eligible lead, venue consent, equipment ownership, official-information governance, maintenance and precise activity eligibility",
+        "scores": {
+          "elig": 2,
+          "value": 3,
+          "align": 5,
+          "early": 3,
+          "infra": 3,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "One community notice-screen pilot",
+          "framing": "Accessible, locally maintained public information with demonstrable community benefit.",
+          "next_step": "Confirm a consenting eligible community lead before the Bowman EOI deadline."
+        },
+        "verification": {
+          "checked_on": "2026-10-29",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "eligibility",
+            "au_eligible",
+            "requires_local",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "equity",
+            "ip_conditions",
+            "matching_required",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "closes",
+            "other_benefits"
+          ],
+          "notes": "Bowman EOI remains due 6 November 2026 at 17:00, timezone still omitted. Federal page reconfirms nomination/invitation route, MP nominations 30 November 17:00 AEDT and invited applications 19 January 2027 17:00 AEDT. Existing agreement/IP assessment retained from 22 October, not newly re-reviewed.",
+          "sources": [
+            {
+              "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-grant-opportunity-guidelines-pdf.pdf",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-sample-approval-letter-grant-agreement-pdf.pdf",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://www.henrypike.com.au/scp10",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://www.henrypike.com.au/scp10",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            },
+            {
+              "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-22",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "opens",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "key_documents"
+            ],
+            "unverified_fields": [
+              "closes",
+              "other_benefits"
+            ],
+            "notes": "Federal dates and rules verified; closes remains partial because the earlier Bowman EOI page omits timezone. Grant-contract review is not complete.",
+            "sources": [
+              {
+                "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              },
+              {
+                "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-grant-opportunity-guidelines-pdf.pdf",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              },
+              {
+                "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-sample-approval-letter-grant-agreement-pdf.pdf",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              },
+              {
+                "url": "https://www.henrypike.com.au/scp10",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

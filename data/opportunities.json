@@ -2558,16 +2558,16 @@
     "country": "European Union (plus associated countries)",
     "city_region": "EU-based company required",
     "source_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-    "status": "2026 short-proposal call and final full-proposal batch elapsed; 2027 short call announced for November, exact opening unconfirmed",
+    "status": "2027 programme and full-proposal batches published; current portal intake not independently verified",
     "status_class": "soon",
     "category": "I",
-    "opens": "2027 short-proposal call announced for November 2026; exact date not confirmed",
-    "closes": "Next deadline unconfirmed. The 2026 short call and final full-proposal batch closed 4 November 2026 at 17:00 CET (5 November at 02:00 Brisbane AEST).",
+    "opens": "Official 2027 page describes continuous short proposals; linked portal still targets the 2026 call and returns an unreadable shell",
+    "closes": "2027 full-proposal batches: 20 January, 17 March, 1 September and 4 November, each 17:00 Europe/Brussels. January, March and November: next day 02:00 Brisbane; September: next day 01:00 Brisbane. Prior GO required.",
     "recurring": true,
     "eligibility": "Startups and SMEs with innovations at TRL 6-8; third-country applicants must establish eligibility before the full proposal",
     "au_eligible": "Third-country applicants may enter the short-proposal stage, conditional on eligible establishment or relocation before the full proposal; Australian residence alone is insufficient",
     "requires_local": "Eligible EU or associated-country company requirements apply before full proposal; digital e-Residency alone is insufficient",
-    "stage": "Prototype to scale (TRL-based)",
+    "stage": "Completed TRL 5 required; innovation activities at TRL 6-8",
     "themes": [
       "generative-ai",
       "ai-assistants",
@@ -2581,15 +2581,15 @@
     "support_type": "Grant plus optional equity (blended finance)",
     "equity": "Only if you take the investment component; the grant portion is non-dilutive",
     "other_benefits": "Business acceleration services, EU market access, follow-on investment",
-    "ip_conditions": "Award-agreement IP conditions remain unverified; no unconditional ownership guarantee",
-    "matching_required": "Current grant cost-sharing and capacity-to-scale conditions require the work programme and award terms; not verified as zero match",
+    "ip_conditions": "Agency may object to transfers or licensing of results under grant-agreement conditions; full agreement remains unreviewed.",
+    "matching_required": "Grant reimburses up to 70% of eligible costs; applicant must cover the balance. Not zero-match funding.",
     "key_documents": "Full proposal, business plan, pitch, due diligence",
     "difficulty": "Very high (rigorous, multi-stage)",
     "project_match": "Deep-tech AI, digital twins, health, climate",
     "why_relevant": "A potential later-stage Geode or AI component route once technology maturity and eligible applicant structure are demonstrated; not concept-stage funding.",
     "risks": "Requires an EU entity and a mature deep-tech case; extremely competitive and slow; not concept-stage",
     "confidence": "Partial source check",
-    "verify": "Confirm current cut-off dates, thematic priorities and entity requirements",
+    "verify": "Verify live 2027 application portal before preparing submission; establish maturity, eligible company and grant/investment conditions. No Australian entitlement from Pillar II association is assumed.",
     "scores": {
       "elig": 2,
       "value": 5,
@@ -2606,52 +2606,42 @@
       "next_step": "Check completed TRL 5 evidence, eligible applicant route and short-proposal requirements before any incorporation or application decision. A GO precedes the full proposal."
     },
     "verification": {
-      "checked_on": "2026-11-05",
+      "checked_on": "2026-11-09",
       "result": "partial",
       "confirmed_fields": [
         "status",
-        "opens",
         "closes",
         "eligibility",
         "requires_local",
+        "stage",
         "funding_amount",
         "matching_required"
       ],
       "unverified_fields": [
         "au_eligible",
-        "stage",
-        "support_type",
         "equity",
         "ip_conditions",
+        "key_documents",
+        "opens",
         "other_benefits",
-        "key_documents"
+        "support_type"
       ],
-      "notes": "Final 2026 cutoff elapsed. Main page confirms batch and prior GO gate; official indexed topic notice confirms short-call closure and November reopening without an exact date. Direct topic returned only a shell. Australian Horizon Pillar II transitional arrangements do not establish EIC eligibility. Detailed IP agreement remains unreviewed.",
+      "notes": "2027 programme and batches are now published. Third-country company must be effectively established in an eligible country before the full proposal. Short application portal availability remains unresolved; profile stays soon. Work programme sections on eligibility, maturity, costs and IP inspected, not the full award agreement.",
       "sources": [
         {
           "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-          "checked_on": "2026-10-18",
+          "checked_on": "2026-11-09",
           "access": "read"
         },
         {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-          "checked_on": "2026-11-02",
-          "access": "read"
-        },
-        {
-          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01",
-          "checked_on": "2026-11-02",
-          "access": "read"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-          "checked_on": "2026-11-05",
+          "url": "https://eic.ec.europa.eu/document/download/ed9ab103-1ffb-4d5f-a6ad-168ac3b36900_en?filename=EIC-2027-Work-Programme.pdf",
+          "checked_on": "2026-11-09",
           "access": "read"
         },
         {
           "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01",
-          "checked_on": "2026-11-05",
-          "access": "official indexed notice read; direct topic shell"
+          "checked_on": "2026-11-09",
+          "access": "read"
         }
       ]
     },
@@ -2683,6 +2673,56 @@
             "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
             "checked_on": "2026-10-18",
             "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-05",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "eligibility",
+          "requires_local",
+          "funding_amount",
+          "matching_required"
+        ],
+        "unverified_fields": [
+          "au_eligible",
+          "stage",
+          "support_type",
+          "equity",
+          "ip_conditions",
+          "other_benefits",
+          "key_documents"
+        ],
+        "notes": "Final 2026 cutoff elapsed. Main page confirms batch and prior GO gate; official indexed topic notice confirms short-call closure and November reopening without an exact date. Direct topic returned only a shell. Australian Horizon Pillar II transitional arrangements do not establish EIC eligibility. Detailed IP agreement remains unreviewed.",
+        "sources": [
+          {
+            "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2026-ACCELERATOR-01",
+            "checked_on": "2026-11-05",
+            "access": "official indexed notice read; direct topic shell"
           }
         ]
       }
@@ -3342,11 +3382,11 @@
     "country": "United States (global entrants)",
     "city_region": "Cambridge, Massachusetts (remote apply)",
     "source_url": "https://solve.mit.edu/challenges",
-    "status": "2027 Global Climate and Health Challenges accepting solutions",
-    "status_class": "open",
+    "status": "2027 Global Health and Climate submissions closed; recurring programme retained",
+    "status_class": "recurring",
     "category": "G",
-    "opens": "2026-09-22 at 09:00 EDT",
-    "closes": "2026-11-06 at 12:00 EST (2026-11-07 at 03:00 Brisbane)",
+    "opens": "Next applicable call not confirmed",
+    "closes": "Health and Climate rounds closed 2026-11-06 at 12:00 EST (2026-11-07 at 03:00 Brisbane); next deadline unconfirmed",
     "recurring": true,
     "eligibility": "Worldwide applicants with a technology-based solution matching a specific challenge; ordinary Global Challenges require a functioning prototype or later. Concepts are considered only through the separate Indigenous Communities Fellowship.",
     "au_eligible": "Australians may apply under the global access rule, subject to challenge, stage and legal requirements",
@@ -3373,7 +3413,7 @@
     "why_relevant": "Current challenges address essential-service resilience and equitable care. These are conditional routes for working solutions, not funding eligibility for an unbuilt kiosk or a conceptual Genesis protocol.",
     "risks": "Prototype and challenge-fit gates apply. Posted-material licensing needs review against existing rights. Some partner prizes require US-based teams. No eligible Indigenous Fellowship route, clinical validation or community partnership is assumed.",
     "confidence": "Partial source check",
-    "verify": "Check working-prototype evidence, selected challenge, application-material rights, award terms and event costs before application work",
+    "verify": "Check the next matching challenge and its prototype, applicant and award conditions; do not use the elapsed 2027 Health/Climate intake.",
     "scores": {
       "elig": 5,
       "value": 4,
@@ -3387,59 +3427,39 @@
     "pitch": {
       "project": "A working community-resilience or human-centred health technology prototype",
       "framing": "Evidence of a specific community need, functioning technology and practical impact.",
-      "next_step": "Assess prototype readiness, challenge fit and submission rights; no application or partnership is assumed."
+      "next_step": "Develop evidence for a functioning prototype and watch for a new matching call; these two intakes are closed."
     },
     "verification": {
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-11-09",
       "result": "partial",
       "confirmed_fields": [
         "status",
-        "opens",
-        "closes",
-        "eligibility",
-        "au_eligible",
-        "stage",
-        "funding_amount",
-        "support_type",
-        "ip_conditions"
+        "closes"
       ],
       "unverified_fields": [
+        "au_eligible",
+        "eligibility",
         "equity",
+        "funding_amount",
+        "ip_conditions",
         "key_documents",
         "matching_required",
+        "opens",
         "other_benefits",
-        "requires_local"
+        "requires_local",
+        "stage",
+        "support_type"
       ],
-      "notes": "Health call and FAQ reconfirm 6 November noon EST / 7 November 03:00 Brisbane and functioning-prototype threshold. This targeted deadline/stage recheck does not reverify the earlier grant/IP agreement review or resolve previously recorded programme-duration discrepancy.",
+      "notes": "Both official challenge pages explicitly show closed submissions. Prior eligibility, grant and IP findings retain their historical provenance; agreements were not freshly reviewed.",
       "sources": [
         {
-          "url": "https://solve.mit.edu/challenges",
-          "checked_on": "2026-10-18",
-          "access": "read"
-        },
-        {
-          "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
-          "checked_on": "2026-10-26",
-          "access": "read"
-        },
-        {
-          "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
-          "checked_on": "2026-10-26",
-          "access": "read"
-        },
-        {
-          "url": "https://solve.mit.edu/innovators/become-a-solver",
-          "checked_on": "2026-10-26",
-          "access": "read"
-        },
-        {
-          "url": "https://solve.mit.edu/terms-of-service",
-          "checked_on": "2026-10-26",
-          "access": "read"
-        },
-        {
           "url": "https://solve.mit.edu/challenges/2027-global-health-challenge?tab=faq",
-          "checked_on": "2026-11-02",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge?tab=faq",
+          "checked_on": "2026-11-09",
           "access": "read"
         }
       ]
@@ -3521,6 +3541,61 @@
           {
             "url": "https://solve.mit.edu/terms-of-service",
             "checked_on": "2026-10-26",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-02",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "ip_conditions"
+        ],
+        "unverified_fields": [
+          "equity",
+          "key_documents",
+          "matching_required",
+          "other_benefits",
+          "requires_local"
+        ],
+        "notes": "Health call and FAQ reconfirm 6 November noon EST / 7 November 03:00 Brisbane and functioning-prototype threshold. This targeted deadline/stage recheck does not reverify the earlier grant/IP agreement review or resolve previously recorded programme-duration discrepancy.",
+        "sources": [
+          {
+            "url": "https://solve.mit.edu/challenges",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://solve.mit.edu/challenges/2027-global-health-challenge",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://solve.mit.edu/innovators/become-a-solver",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://solve.mit.edu/terms-of-service",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://solve.mit.edu/challenges/2027-global-health-challenge?tab=faq",
+            "checked_on": "2026-11-02",
             "access": "read"
           }
         ]
@@ -4691,11 +4766,11 @@
     "country": "Australia",
     "city_region": "Federal electorates; Bowman EOI route for a proposed Minjerribah pilot",
     "source_url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
-    "status": "Open through MP nomination and invitation only",
+    "status": "Bowman local EOI elapsed; federal nomination and invited-application stages remain open",
     "status_class": "open",
     "category": "G",
     "opens": "2026-09-21 at 10:00 AEST",
-    "closes": "Bowman EOI: 2026-11-06 at 17:00, timezone unstated. MP nominations: 2026-11-30 at 17:00 AEDT (16:00 Brisbane). Invited applications: 2027-01-19 at 17:00 AEDT (16:00 Brisbane).",
+    "closes": "Bowman EOI elapsed: 2026-11-06 at 17:00, timezone unstated. MP nominations: 2026-11-30 at 17:00 AEDT (16:00 Brisbane). Invited applications: 2027-01-19 at 17:00 AEDT (16:00 Brisbane).",
     "recurring": true,
     "eligibility": "ABN and eligible incorporated nonprofit, community entity or local governing body; MP nomination and invitation required. Limited eligible project-sponsor route.",
     "au_eligible": "Eligible Australian community entities; individuals and for-profit businesses excluded",
@@ -4718,7 +4793,7 @@
     "difficulty": "Moderate",
     "project_match": "Community-owned Straddie Disaster Kiosks notice-screen or local-compute pilot",
     "why_relevant": "Guidelines expressly include community-benefit ICT, audiovisual equipment and associated electrical works. This is an inferred pilot fit, not an award or procurement commitment.",
-    "risks": "No applicant, sponsor, venue or invitation established. Private/commercial ventures excluded. Confirm Bowman EOI timezone; starting before agreement is at applicant risk.",
+    "risks": "No applicant, sponsor, venue or invitation established. Private/commercial ventures excluded. Bowman EOI timezone remains unstated and its deadline has elapsed; no late access assumed; starting before agreement is at applicant risk.",
     "confidence": "Partial source check",
     "verify": "Confirm eligible lead, venue consent, equipment ownership, official-information governance, maintenance and precise activity eligibility",
     "scores": {
@@ -4734,59 +4809,39 @@
     "pitch": {
       "project": "One community notice-screen pilot",
       "framing": "Accessible, locally maintained public information with demonstrable community benefit.",
-      "next_step": "Confirm a consenting eligible community lead before the Bowman EOI deadline."
+      "next_step": "Only an eligible nominated and invited project can proceed in this federal round; no late Bowman EOI access or existing invitation is established."
     },
     "verification": {
-      "checked_on": "2026-10-29",
+      "checked_on": "2026-11-09",
       "result": "partial",
       "confirmed_fields": [
         "status",
-        "opens",
-        "eligibility",
-        "au_eligible",
-        "requires_local",
-        "stage",
-        "funding_amount",
-        "support_type",
-        "equity",
-        "ip_conditions",
-        "matching_required",
-        "key_documents"
+        "closes"
       ],
       "unverified_fields": [
-        "closes",
-        "other_benefits"
+        "au_eligible",
+        "eligibility",
+        "equity",
+        "funding_amount",
+        "ip_conditions",
+        "key_documents",
+        "matching_required",
+        "opens",
+        "other_benefits",
+        "requires_local",
+        "stage",
+        "support_type"
       ],
-      "notes": "Bowman EOI remains due 6 November 2026 at 17:00, timezone still omitted. Federal page reconfirms nomination/invitation route, MP nominations 30 November 17:00 AEDT and invited applications 19 January 2027 17:00 AEDT. Existing agreement/IP assessment retained from 22 October, not newly re-reviewed.",
+      "notes": "Bowman 6 November 17:00 local EOI is elapsed, timezone unspecified. Federal MP nominations and invited-application stages continue. Previous agreement findings were not reverified.",
       "sources": [
         {
-          "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-grant-opportunity-guidelines-pdf.pdf",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-sample-approval-letter-grant-agreement-pdf.pdf",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
           "url": "https://www.henrypike.com.au/scp10",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://www.henrypike.com.au/scp10",
-          "checked_on": "2026-10-29",
+          "checked_on": "2026-11-09",
           "access": "read"
         },
         {
           "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
-          "checked_on": "2026-10-29",
+          "checked_on": "2026-11-09",
           "access": "read"
         }
       ]
@@ -4833,6 +4888,61 @@
           {
             "url": "https://www.henrypike.com.au/scp10",
             "checked_on": "2026-10-22",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-10-29",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "equity",
+          "ip_conditions",
+          "matching_required",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "closes",
+          "other_benefits"
+        ],
+        "notes": "Bowman EOI remains due 6 November 2026 at 17:00, timezone still omitted. Federal page reconfirms nomination/invitation route, MP nominations 30 November 17:00 AEDT and invited applications 19 January 2027 17:00 AEDT. Existing agreement/IP assessment retained from 22 October, not newly re-reviewed.",
+        "sources": [
+          {
+            "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-grant-opportunity-guidelines-pdf.pdf",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://business.gov.au/-/media/grants-and-programs/scp-round-10/stronger-communities-programme-round-10-sample-approval-letter-grant-agreement-pdf.pdf",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://www.henrypike.com.au/scp10",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://www.henrypike.com.au/scp10",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://business.gov.au/grants-and-programs/stronger-communities-programme-round-10",
+            "checked_on": "2026-10-29",
             "access": "read"
           }
         ]
@@ -5444,7 +5554,7 @@
     "opens": "2026-10-14",
     "closes": "Round 1: 2026-11-29 23:59 US Eastern (2026-11-30 14:59 Brisbane); invited Round 2: 2027-03-01 23:59 US Eastern",
     "recurring": false,
-    "eligibility": "Eligible nonprofit, university, fiscal sponsor, mission-locked corporation or conditionally charitable for-profit, with committed municipal partner. Individuals and government leads excluded. City definition requires 50,000+ population and contiguous dense urban settlement.",
+    "eligibility": "Eligible nonprofit, university, fiscal sponsor, mission-locked corporation or conditionally charitable for-profit, with committed municipal partner. Individuals and government leads excluded. City definition requires 50,000+ population and contiguous dense urban settlement. Updated FAQ broadens geographic examples, but governing Terms retain a stricter city definition; acceptance must be resolved.",
     "au_eligible": "Oceania expressly included; Australian organisation eligibility remains conditional on legal receipt, organisational and city-partner requirements",
     "requires_local": "Municipal collaboration required, not US incorporation; no relocation package established",
     "stage": "Seed: concept ready for first city pilot; Scale: previously piloted with results",
@@ -5461,14 +5571,14 @@
     "equity": "None; terms exclude equity, revenue share and royalties",
     "other_benefits": "Peer learning, conditional technical assistance, networks and convening; no guaranteed follow-on funding",
     "ip_conditions": "Funded software, models and documentation require acceptable open licensing. Partner agreements determine ownership; funders acquire none. Pre-existing IP and specified sensitive/security material excluded. Application reuse/publicity licence applies; final grant terms govern scope and release.",
-    "matching_required": "No match identified; final agreement unreviewed",
-    "key_documents": "Round 1 eligibility screen, legal-status documentation, proposal, short video and municipal LOI; later budget, financials, biographies, evidence, compliance and municipal MOU; sponsorship agreement if applicable",
+    "matching_required": "Updated FAQ: no matching funds required",
+    "key_documents": "Round 1 eligibility screen, legal-status documentation, proposal, short video and municipal LOI; later budget, financials, biographies, evidence, compliance and municipal MOU; sponsorship agreement if applicable Municipal signatory requires relevant authority expected through mid-2027 to mid-2029.",
     "difficulty": "High: organisation, municipal demand and delivery capability required",
-    "project_match": "Conditional Straddie Disaster Kiosks public-information AI component; fit is an inference",
-    "why_relevant": "Could support a bounded civic/resilience pilot if its actual municipal context qualifies. Not generic kiosk hardware funding, a Genesis study or Geode chamber engineering grant.",
-    "risks": "Frontier AI must be meaningful; city-only scope excludes national-scale projects. Commercial benefit must be incidental. Minjerribah alone must not be treated as a qualifying city; Redland acceptance, partner consent and applicant readiness are unknown. Existing project licensing must not be changed by assumption.",
+    "project_match": "Conditional Straddie Disaster Kiosks AI/software work only; physical equipment purchases prohibited",
+    "why_relevant": "A qualifying municipal AI service could fit, but this is not funding for kiosk hardware, Geode chambers or HBOT. No applicant or partner readiness is established.",
+    "risks": "Physical equipment prohibited; no direct government funding. Transport/traffic/road-safety projects excluded. FAQ and governing Terms differ on city scope and indirect-cost basis; Terms prevail. No eligible lead, Redland acceptance, consent or licence compatibility established.",
     "confidence": "Primary sources reviewed; applicant and geographic fit conditional",
-    "verify": "Resolve city definition, eligible lead, partner commitment, charitable boundary, licence compatibility, currency and agreement. Revised FAQs expected 4 November; recurrence unannounced.",
+    "verify": "Resolve city-definition and indirect-cost discrepancies, eligible lead, partner authority through delivery, licence compatibility, grant currency and final agreement. Revised FAQ read; no partnership-matching service offered.",
     "scores": {
       "elig": 2,
       "value": 5,
@@ -5485,56 +5595,361 @@
       "next_step": "Assess municipal definition, legal vehicle and separable open-licensed work package before any application or contact."
     },
     "verification": {
-      "checked_on": "2026-11-05",
+      "checked_on": "2026-11-09",
+      "result": "partial",
+      "confirmed_fields": [
+        "au_eligible",
+        "closes",
+        "eligibility",
+        "equity",
+        "funding_amount",
+        "ip_conditions",
+        "key_documents",
+        "matching_required",
+        "opens",
+        "other_benefits",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "requires_local"
+      ],
+      "notes": "Additional FAQ now published. Physical equipment prohibited, no match, no direct government grants. Expanded geography examples and indirect-cost basis differ from governing Terms, which prevail. Funded improvements require open licensing; background IP excluded. Currency remains unconfirmed. No new eligibility or partnership assumed.",
+      "sources": [
+        {
+          "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/11/Cities-Deliver-AI-Solutions-for-Public-Services-Additional-Updated-FAQs-Final.pdf",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ]
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-11-05",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "equity",
+          "ip_conditions",
+          "key_documents",
+          "other_benefits"
+        ],
+        "unverified_fields": [
+          "requires_local",
+          "matching_required"
+        ],
+        "notes": "Checked 2 November Brisbane / 1 November UTC. No established applicant or partner; project fit inferred. False recurring flag means no repeat round established, not confirmed one-off. FAQ and terms reviewed without submitting or accepting anything. Rechecked before the FAQ revision deadline: publisher specifies 4 November 20:00 EST, equivalent to 5 November 01:00 UTC / 11:00 Brisbane. At this review the deadline remains future; no revised FAQ version verified. City population/contiguity, municipal letter and open-output licensing gates remain. Grant currency still not explicit.",
+        "sources": [
+          {
+            "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hiig-impact-ai-2027",
+    "name": "HIIG Impact AI Fellowship 2027",
+    "org": "Alexander von Humboldt Institute for Internet and Society",
+    "country": "Germany",
+    "city_region": "Berlin and remote",
+    "source_url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+    "status": "Paused; brief reopening announced after information sessions",
+    "status_class": "soon",
+    "category": "E",
+    "opens": "Short reopening after 10 and 17 November 2026 information sessions; exact dates unannounced",
+    "closes": "Unconfirmed; former 15 January 2027 deadline withdrawn",
+    "recurring": false,
+    "eligibility": "Research experience or relevant professional expertise; master’s degree normally expected, equivalent experience considered",
+    "au_eligible": "No nationality exclusion stated; Australian eligibility and visa feasibility unconfirmed",
+    "requires_local": "Berlin attendance 16-20 August and 4-8 October 2027; mandatory online preparation 11 May",
+    "stage": "Assess a real AI use case; programme runs 16 August-22 October 2027",
+    "themes": [
+      "ai-assistants",
+      "privacy-data",
+      "civic-tech",
+      "sustainable-dev"
+    ],
+    "funding_amount": "EUR 5,000 stipend including applicable taxes",
+    "funding_currency": "EUR",
+    "support_type": "Research fellowship stipend",
+    "equity": "No equity investment advertised; contract unreviewed",
+    "other_benefits": "Training and supervision; discretionary travel/accommodation support",
+    "ip_conditions": "Contract and IP terms unverified",
+    "matching_required": "No fixed match published; additional personal costs possible",
+    "key_documents": "CV, motivation letter; optional proposed AI case description",
+    "difficulty": "Moderate to high",
+    "project_match": "Human-centred AI impact assessment associated with Aura",
+    "why_relevant": "Potential research-method route for societal impacts, not funding validation of Genesis or HBOT therapy.",
+    "risks": "Paused intake; no applicant qualifications, suitable deployed case or clinical readiness assumed.",
+    "confidence": "Partial official source check",
+    "verify": "Check reopening, qualifications, Australian participation and contract/IP.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 4,
+      "early": 2,
+      "infra": 3,
+      "ip": 2,
+      "reloc": 3,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "Aura societal-impact research",
+      "framing": "Bound a research question about personal AI agency and consent.",
+      "next_step": "Consider the information session before deciding whether this research route fits."
+    },
+    "verification": {
+      "checked_on": "2026-11-09",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "eligibility",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "other_benefits",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "opens",
+        "closes",
+        "au_eligible",
+        "equity",
+        "ip_conditions",
+        "matching_required"
+      ],
+      "notes": "Published call is paused. Info sessions: 10 Nov 10:00 CET = 19:00 Brisbane; 17 Nov 15:00 CET = 18 Nov 00:00 Brisbane. Not a grant for clinical validation.",
+      "sources": [
+        {
+          "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "telstra-connected-communities",
+    "name": "Telstra Connected Communities Grant Program",
+    "org": "FRRR and Telstra",
+    "country": "Australia",
+    "city_region": "Remote, rural and regional communities; Minjerribah classification unconfirmed",
+    "source_url": "https://frrr.org.au/funding/telstra-connected-communities-program/",
+    "status": "Round 5 announced; not open",
+    "status_class": "soon",
+    "category": "G",
+    "opens": "2027-02-23; time/timezone unpublished",
+    "closes": "2027-03-25; time/timezone unpublished",
+    "recurring": true,
+    "eligibility": "Published guidance: charitable not-for-profit with ABN/incorporation, or consenting legal organisation; Round 5 rules need recheck",
+    "au_eligible": "Australian community organisations; not a direct sole-trader grant",
+    "requires_local": "Eligible regional Australian community benefit",
+    "stage": "New or existing community digital projects; no pre-award expenditure",
+    "themes": [
+      "smart-communities",
+      "disaster-resilience",
+      "iot"
+    ],
+    "funding_amount": "Up to A$10,000 advertised; final Round 5 guidance pending recheck",
+    "funding_currency": "AUD",
+    "support_type": "Community grant",
+    "equity": "Grant; no equity investment advertised",
+    "other_benefits": "No standard facilities package verified",
+    "ip_conditions": "IP and asset ownership unverified",
+    "matching_required": "Published guidance values contributions; no fixed match shown",
+    "key_documents": "Financials, budget, support/venue permissions, legal-organisation letter where needed",
+    "difficulty": "Moderate",
+    "project_match": "Community-owned kiosk information and digital-access component",
+    "why_relevant": "A bounded community test could fit; not full kiosk-network financing.",
+    "risks": "Page mixes 2027 dates with 2026 rules. No community lead, venue, location eligibility or entity assumed.",
+    "confidence": "Announced dates verified; round-specific terms partial",
+    "verify": "Recheck Round 5 rules, locality, eligible expenditure and asset ownership before application.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 5,
+      "early": 4,
+      "infra": 2,
+      "ip": 2,
+      "reloc": 5,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "Community digital-information pilot",
+      "framing": "Define accessible information, maintenance and public benefit with a consenting community lead.",
+      "next_step": "Establish location/applicant fit; review new guidelines when released."
+    },
+    "verification": {
+      "checked_on": "2026-11-09",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "equity",
+        "other_benefits",
+        "ip_conditions",
+        "matching_required",
+        "key_documents"
+      ],
+      "notes": "Round 5 dates are explicitly announced. Existing eligibility text still excludes 2025 grantees from 2026, so do not treat every page condition as settled 2027 guidance. Exact deadline time/timezone not published.",
+      "sources": [
+        {
+          "url": "https://frrr.org.au/funding/telstra-connected-communities-program/",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://www.telstra.com.au/exchange/telstra-connected-communities-grants",
+          "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ieee-undp-genai-cities-2026",
+    "name": "IEEE HT / UNDP GenAI for Good: Cities Edition",
+    "org": "IEEE Humanitarian Technologies and UNDP",
+    "country": "International",
+    "city_region": "Pristina, Rivne and Skopje pilots",
+    "source_url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+    "status": "Applications open",
+    "status_class": "open",
+    "category": "F",
+    "opens": "2026-11-05 at 00:00 EST",
+    "closes": "2026-12-13 at 23:59 EST; 2026-12-14 at 14:59 Brisbane AEST",
+    "recurring": false,
+    "eligibility": "Informal teams of two or more adults; companies excluded; sanctions and local law apply",
+    "au_eligible": "Global route permits Australians in principle; personal eligibility unestablished",
+    "requires_local": "Designated foreign-city use case; travel requirements unverified",
+    "stage": "Technical assessment and proposal, then prototype and pilot selection",
+    "themes": [
+      "civic-tech",
+      "ai-assistants",
+      "smart-communities",
+      "sustainable-dev"
+    ],
+    "funding_amount": "Nine US$10,000 prototype grants; three winners eligible for up to US$30,000 further pilot funding",
+    "funding_currency": "USD",
+    "support_type": "Prototype grant and conditional pilot award",
+    "equity": "No equity advertised; separate pilot agreement unreviewed",
+    "other_benefits": "Technical support and city collaboration",
+    "ip_conditions": "Rules require Apache 2.0 outputs and fine-tuning data, permissive dependencies, non-confidential submissions and perpetual sponsor use rights. Page also restricts personal financial gain/patent rights.",
+    "matching_required": "No fixed percentage verified; teams bear excess prototype costs",
+    "key_documents": "Narrative application and technical assessment",
+    "difficulty": "High",
+    "project_match": "Approved civic and human-centred AI capabilities",
+    "why_relevant": "A foreign municipal demonstration route, not Australian kiosk deployment or Genesis/Geode funding.",
+    "risks": "Original unpublished-submission rule may conflict with portfolio reuse. GENIE.AI mandatory. One-year commitment. Existing licences unchanged; no team or readiness assumed.",
+    "confidence": "Official rules reviewed; applicant and contract gates unresolved",
+    "verify": "Resolve original-work/background-IP compatibility, teammate, technical capability, pilot costs and travel before applying.",
+    "scores": {
+      "elig": 3,
+      "value": 3,
+      "align": 4,
+      "early": 3,
+      "infra": 4,
+      "ip": 1,
+      "reloc": 3,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "A rights-cleared municipal AI work package",
+      "framing": "Address one actual city need with bounded public benefit.",
+      "next_step": "Review licence and original-work gates before selecting a use case."
+    },
+    "verification": {
+      "checked_on": "2026-11-09",
       "result": "partial",
       "confirmed_fields": [
         "status",
         "opens",
         "closes",
         "eligibility",
-        "au_eligible",
         "stage",
         "funding_amount",
         "support_type",
-        "equity",
+        "other_benefits",
         "ip_conditions",
-        "key_documents",
-        "other_benefits"
+        "key_documents"
       ],
       "unverified_fields": [
+        "au_eligible",
         "requires_local",
+        "equity",
         "matching_required"
       ],
-      "notes": "Checked 2 November Brisbane / 1 November UTC. No established applicant or partner; project fit inferred. False recurring flag means no repeat round established, not confirmed one-off. FAQ and terms reviewed without submitting or accepting anything. Rechecked before the FAQ revision deadline: publisher specifies 4 November 20:00 EST, equivalent to 5 November 01:00 UTC / 11:00 Brisbane. At this review the deadline remains future; no revised FAQ version verified. City population/contiguity, municipal letter and open-output licensing gates remain. Grant currency still not explicit.",
+      "notes": "Full rules reviewed. Separate pilot contract not reviewed. No ownership changes authorised. Source date reflects Brisbane review date.",
       "sources": [
         {
-          "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
-          "checked_on": "2026-11-02",
+          "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+          "checked_on": "2026-11-09",
           "access": "read"
         },
         {
-          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
-          "checked_on": "2026-11-02",
+          "url": "https://ieeeht.org/wp-content/uploads/2026/10/GenAI-for-Good-Challenge_-Cities-Edition-2026-Official-Rules.pdf",
+          "checked_on": "2026-11-09",
           "access": "read"
         },
         {
-          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
-          "checked_on": "2026-11-02",
-          "access": "read"
-        },
-        {
-          "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
-          "checked_on": "2026-11-05",
+          "url": "https://www.undp.org/eurasia/blog/undp-and-ieee-invite-innovators-develop-ai-solutions-urban-challenges",
+          "checked_on": "2026-11-09",
           "access": "read"
         }
       ]
