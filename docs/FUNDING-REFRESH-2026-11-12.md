@@ -1,0 +1,38 @@
+# Funding refresh: 12 November 2026 (Brisbane)
+
+Reviewed 11 November UTC / 12 November Brisbane from freshly fetched `master` at `d95596514c4f3299755ce1eed4f3396d9a0aa4af` in an isolated clean checkout. Builds on the [9 November audit](FUNDING-REFRESH-2026-11-09.md) and [18 October baseline](FUNDING-REFRESH-2026-10-18.md). All 66 existing deadline fields were screened. This is a targeted official-source review, not a full programme, link or agreement verification.
+
+## New conditional research lead
+
+[Open Science Foundation: Verifiable privacy for digital health twins](https://opening.science/apply/health-twin-privacy-2026/) offers up to CHF20,000, worldwide, closing 15 December 23:59:59 CET / 16 December 08:59:59 Brisbane. Potential fit: a separable Aura/Genesis owner-held health-data privacy experiment, not clinical validation or chamber engineering.
+
+Its [terms](https://opening.science/apply/health-twin-privacy-2026/terms/) require a runnable open artefact, public funded outputs and temporary publication of the research question even if unfunded. Peer-review duties apply. Restrictive noncommercial/source-available licences are incompatible; the existing project licence is unchanged. The [privacy notice](https://opening.science/apply/health-twin-privacy-2026/privacy/) describes assessment data processing. Final agreement, licence compatibility and applicant readiness remain unverified. No profile connection, optional own-key service, submission or disclosure was performed.
+
+## Seven existing profiles corrected
+
+- [HIIG Impact AI](https://www.hiig.de/en/impact-ai-call-for-fellows/) now announces a final reopening: 19 November 08:00 CET through 20 November 23:59 CET, or 19 November 17:00 through 21 November 08:59 Brisbane. Remains `soon` today. EUR5,000 stipend, Berlin attendance and qualification gates remain; contract/IP and Australian participation unconfirmed.
+- [Start-Up Chile](https://startupchile.org/en/apply/): current CORFO [Build](https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/), [Ignite](https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-ignite-13/) and [Growth](https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-growth-13/) pages resolve contribution percentages and correct Ignite to CLP30m. [November reference terms](https://startupchile.org/content/uploads/bases-start-up-chile-refundido-no-oficial-nov-2026.pdf) describe Chile-based exclusive work, contributions and IP/publicity. They expressly defer to governing resolutions, not independently checked. Individual/foreign-company wording differs between the call summary and compilation. Only one track may be chosen; no legal eligibility or relocation assumed.
+- [Hello Tomorrow](https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge): advertised cutoff is 30 November 23:59 CET / 1 December 08:59 Brisbane, but the same page says applications closed. Marked `unknown`, excluded from shortlist, not archived. Two-person minimum and EUR200,000 equity-investment prize replace remaining individual-friendly/non-dilutive wording. Terms retrieval and submission availability remain unresolved.
+- [GEF PNG OP8 call](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf): indicative USD25,000-75,000 for this call, not generic strategic-award figures. Local contribution assessed; no fixed percentage. Deadline remains 15 November without exact time/zone. Local lead and PNG delivery required; no Minjerribah eligibility implied.
+- [CSIRO Kick-Start](https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/FAQs): added the distinction between research testing and excluded certification/accreditation testing, plus the 20% external-services cost limit. Existing entity, 1:1 cash-match and negotiated-IP gates remain.
+- [RUIC](https://www.csiro.au/en/work-with-us/funding-programs/sme/ruic/smes): the [accessible-text guidelines](https://www.csiro.au/-/media/SME-Connect/RUIC/RUIC-Program-Eligibility-Guidelines-accessible.txt) also retain older eligibility criteria. Current page/PDF and older FAQ/text still disagree; no favourable resolution assumed.
+- [FRRR Prepare & Recover](https://frrr.org.au/funding/src-prepare-recover/): Round 32 announced for 4 December 2026 to 16 March 2027, time unspecified, awards June 2027. Round 31 remains open until 3 December 17:00 AEDT / 16:00 Brisbane. Applicant, location, kiosk spending and ownership gates remain.
+
+## Rechecked without substantive changes
+
+- NLnet: [form](https://nlnet.nl/propose/) still unavailable, 3 January noon CET cutoff remains; [full AI policy](https://nlnet.nl/foundation/policies/generativeAI/) unreadable. Retain prior policy and European-dimension restrictions.
+- Mozilla [Human-Scale AI](https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/) and [2027 Fellowship](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) retain deadlines and conditions. Fellowship FAQ/RFP idea-stage conflict persists.
+- Innovate UK [Efficient AI](https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89) and [BridgeAI](https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3) retain 18 November and 8 December 11:00 UK deadlines, both 21:00 Brisbane. UK applicant/delivery gates remain.
+- [TRACES](https://www.traces-opencall.ch/) retains 22 November 23:59 CET / 23 November 08:59 Brisbane, with professional-artist and attendance requirements.
+- [NatGeo directory](https://www.nationalgeographic.org/explore/grants-investments) retains Human Thread on 1 December; detailed Human Thread/ocean calls still unreadable. No ocean archive inferred.
+- [Cities Deliver](https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/) retains 29 November 23:59 US Eastern / 30 November 14:59 Brisbane. Existing organisation/municipal-partner, no-equipment and open-output caveats remain.
+
+No qualifying new Geode or kiosk call established. [Industry Growth Program](https://business.gov.au/grants-and-programs/industry-growth-program) is paused, [FRRR Rebuilding Futures](https://frrr.org.au/funding/rebuilding-futures/) omits Redland from its locality list, and Queensland [Disaster Ready Fund Round 4](https://www.qra.qld.gov.au/funding-programs/resilience-funding-programs/disaster-ready-fund/disaster-ready-fund-round-four-2026-27) has already closed. No speculative additions made.
+
+## Preservation and validation
+
+One new record, seven profiles updated, zero newly confirmed closed intakes: 67 retained profiles, 65 active research profiles and 11 unchanged recoverable snapshots. Active profiles include future, recurring and unknown-window leads, not just open applications. Untouched record dates remain unchanged; changed verification history and prior refresh metadata are retained.
+
+Read README, brief, themes, ecosystem, categories, strategy, audits and archive implementation; no repository AGENTS.md or local skill files present. Genesis, Geode and kiosks remain distinct. Approved targets preserved; Project Atlas, VFG and unapproved additions excluded. No applicant entity, partnership or clinical validation invented. Ownership, licence, styling and application code unchanged.
+
+Validation: repository JSON/reference/count/score/archive/link checks; JavaScript syntax; offline card and shortlist rendering; focused changed-record and archive-preservation assertions; Git whitespace/staged-diff checks. No browser visual pass claimed. Exact remote commit, deployment and served data are verified separately after publication.

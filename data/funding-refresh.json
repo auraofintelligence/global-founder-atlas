@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-11-09",
+  "checked_on": "2026-11-12",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 66,
-  "active_programmes": 64,
+  "programmes_after": 67,
+  "active_programmes": 65,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -21,7 +21,8 @@
     "cities-deliver-ai-2026",
     "hiig-impact-ai-2027",
     "telstra-connected-communities",
-    "ieee-undp-genai-cities-2026"
+    "ieee-undp-genai-cities-2026",
+    "open-science-health-twin-privacy-2026"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -43,24 +44,25 @@
   "scope": "Targeted official-source review and all existing deadline fields screened; not full programme, link or agreement verification.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "hiig-impact-ai-2027",
-    "telstra-connected-communities",
-    "ieee-undp-genai-cities-2026"
+    "open-science-health-twin-privacy-2026"
   ],
-  "latest_archived_round_ids": [
-    "mit-solve-2027-health",
-    "mit-solve-2027-climate",
-    "stronger-communities-bowman-eoi-2026"
-  ],
+  "latest_archived_round_ids": [],
   "reviewed_ids": [
-    "mit-solve",
-    "stronger-communities-round-10",
-    "cities-deliver-ai-2026",
-    "eic-accelerator",
-    "nlnet-ngi",
-    "grand-challenges",
+    "startup-chile",
     "hiig-impact-ai-2027",
-    "telstra-connected-communities",
-    "ieee-undp-genai-cities-2026"
+    "hello-tomorrow",
+    "gef-sgp",
+    "csiro-kick-start",
+    "regional-university-industry-collaboration",
+    "frrr-prepare-recover",
+    "mozilla-technology-fund",
+    "mozilla-fellowship-2027",
+    "nlnet-ngi",
+    "innovate-uk-efficient-ai-2026",
+    "innovate-uk-bridgeai-assurance-2026",
+    "natgeo-grants",
+    "traces-art-science",
+    "cities-deliver-ai-2026",
+    "open-science-health-twin-privacy-2026"
   ]
 }

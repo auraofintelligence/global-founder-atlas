@@ -59,16 +59,16 @@
     "country": "Chile",
     "city_region": "Santiago",
     "source_url": "https://startupchile.org/en/apply/",
-    "status": "BIG 13 applications open; track-specific terms require confirmation",
+    "status": "BIG 13 applications open; current CORFO call and November reference terms reviewed",
     "status_class": "open",
     "category": "D",
     "opens": "2026-11-03 at 13:00 Chile time (GMT-3)",
     "closes": "2026-11-24 at 13:00 GMT-3 (2026-11-25 at 02:00 Brisbane AEST)",
     "recurring": true,
-    "eligibility": "Technology-based, scalable ventures from worldwide founders; track-specific eligibility and current BIG 13 legal terms must be checked",
-    "au_eligible": "Foreign founders are welcomed; Australian nationality is not excluded by the public programme pages. Individual BIG 13 eligibility remains subject to its legal terms.",
-    "requires_local": "Chile-based programme participation; current incorporation, residency and time-in-country conditions require the BIG 13 terms",
-    "stage": "Build: early prototype to validated MVP; Ignite: functional product and early validation; Growth: expansion-stage venture",
+    "eligibility": "Global technology founders aged 18+ or qualifying Chilean companies; track-specific commercial-age and sales gates apply. Official call summary and consolidated terms differ on the individual/foreign-company wording; resolve before relying on personal eligibility.",
+    "au_eligible": "Foreign founders accepted; Australian applicants remain subject to track and individual/company conditions, not nationality alone.",
+    "requires_local": "Team leader must work in Chile throughout project execution with exclusive dedication; incorporation and formalisation requirements depend on track and applicant.",
+    "stage": "Build: validated idea/early prototype, under one year commercial development. Ignite: MVP and under three years. Growth: prior 12-month sales of 2,400-25,000 UF.",
     "themes": [
       "ai-assistants",
       "civic-tech",
@@ -77,20 +77,20 @@
       "generative-ai",
       "iot"
     ],
-    "funding_amount": "Advertised track grants: Build CLP 15 million; Ignite CLP 25 million, with a possible CLP 20 million extension; Growth CLP 75 million. Confirm BIG 13 award terms.",
+    "funding_amount": "Build up to CLP15m; Ignite up to CLP30m plus possible CLP20m extension; Growth up to CLP75m. November CORFO guidance supersedes the English Ignite CLP25m headline.",
     "funding_currency": "CLP",
     "support_type": "Grant (equity-free)",
     "equity": "Equity-free programme",
     "other_benefits": "Work visa support, soft-landing, mentor network, Latin American market access",
-    "ip_conditions": "Current BIG 13 IP agreement not verified; no licence change is authorised",
-    "matching_required": "Track-specific co-financing must be confirmed; do not assume a full-cost grant",
-    "key_documents": "Application form and track-specific evidence; current BIG 13 requirements not fully verified",
+    "ip_conditions": "November reference terms assign results to beneficiary/participants as agreed, with publicity duties. Signed governing resolutions and final agreement still require review; no licence change authorised.",
+    "matching_required": "Applicant share: Build at least 10%; Ignite 20% (10% for qualifying female leader); Growth 50% (40% for qualifying female leader). Reference terms permit cash and valued existing contributions; confirm accepted budget.",
+    "key_documents": "One BIG 13 track only; application, technology/market evidence, budget and track-specific video material. Final checklist and legal declarations require review.",
     "difficulty": "Moderate",
     "project_match": "Aura assistants, civic-tech, climate/island systems",
     "why_relevant": "An equity-free international development route for an Aura prototype or adaptable civic-technology venture, if a genuine Chile-based work programme and applicant conditions fit. Not remote funding for an Australian-only pilot.",
-    "risks": "Public English terms link still points to BIG 11. Current legal conditions, contribution, incorporation, residency, expenses and IP need confirmation before a BIG 13 application.",
+    "risks": "Chile-based exclusive work and co-financing required. November compilation is expressly non-official reference text; resolutions prevail. Applicant wording differs between call summary and compilation. No eligible entity or relocation commitment assumed.",
     "confidence": "Partial source check",
-    "verify": "Read the current Spanish BIG 13 legal documents and compare track, applicant, co-financing and Chile participation requirements before preparing an application.",
+    "verify": "Compare current governing resolutions with the November compilation, resolve applicant wording, and check track-specific formalisation, IP and budget before applying.",
     "scores": {
       "elig": 5,
       "value": 4,
@@ -107,27 +107,27 @@
       "next_step": "Choose the track supported by actual prototype evidence, then verify current BIG 13 terms and the Chile-based delivery plan before the 24 November deadline."
     },
     "verification": {
-      "checked_on": "2026-11-05",
+      "checked_on": "2026-11-12",
       "result": "partial",
       "confirmed_fields": [
-        "status",
-        "opens",
         "closes",
-        "stage",
-        "funding_amount",
-        "support_type",
         "equity",
-        "other_benefits"
+        "funding_amount",
+        "matching_required",
+        "opens",
+        "other_benefits",
+        "requires_local",
+        "stage",
+        "status",
+        "support_type"
       ],
       "unverified_fields": [
         "au_eligible",
         "eligibility",
         "ip_conditions",
-        "key_documents",
-        "matching_required",
-        "requires_local"
+        "key_documents"
       ],
-      "notes": "BIG 13 opening/deadline resolved using official application page and CORFO indexed Build 13 notice. Track pages advertise CLP grants and maturity gates; English terms still link to BIG 11 (October 2025), not verified BIG 13 contracts. No automatic Australian eligibility, remote participation, full-cost funding or IP promise is inferred. CORFO direct page retrieval failed after its official search excerpt was read.",
+      "notes": "Current CORFO Build, Ignite and Growth pages and November 2026 consolidated reference terms now readable. Ignite amount and contribution conditions corrected; one-track restriction confirmed. Compilation expressly defers to resolutions 1457/2025 and 1411/2026, which were not independently reviewed. Public summary and compilation differ on individual/foreign-company wording. Detailed legal eligibility, IP and final documents remain unverified.",
       "sources": [
         {
           "url": "https://startupchile.org/",
@@ -163,9 +163,101 @@
           "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
           "checked_on": "2026-11-05",
           "access": "official search excerpt read; direct page inaccessible"
+        },
+        {
+          "url": "https://startupchile.org/en/apply/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-ignite-13/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-growth-13/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://startupchile.org/en/blog/65139-2/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://startupchile.org/content/uploads/bases-start-up-chile-refundido-no-oficial-nov-2026.pdf",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-11-05",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "equity",
+          "other_benefits"
+        ],
+        "unverified_fields": [
+          "au_eligible",
+          "eligibility",
+          "ip_conditions",
+          "key_documents",
+          "matching_required",
+          "requires_local"
+        ],
+        "notes": "BIG 13 opening/deadline resolved using official application page and CORFO indexed Build 13 notice. Track pages advertise CLP grants and maturity gates; English terms still link to BIG 11 (October 2025), not verified BIG 13 contracts. No automatic Australian eligibility, remote participation, full-cost funding or IP promise is inferred. CORFO direct page retrieval failed after its official search excerpt was read.",
+        "sources": [
+          {
+            "url": "https://startupchile.org/",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://startupchile.org/en/apply/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://startupchile.org/en/apply/build/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://startupchile.org/en/apply/ignite/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://startupchile.org/en/apply/growth/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://startupchile.org/content/uploads/terms-conditions-big-11.pdf",
+            "checked_on": "2026-11-05",
+            "access": "read; prior round reference only"
+          },
+          {
+            "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+            "checked_on": "2026-11-05",
+            "access": "official search excerpt read; direct page inaccessible"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "start-qatar",
@@ -1818,26 +1910,33 @@
     "status": "Country-led programmes continue; PNG OP8 call published, closing 15 November 2026",
     "status_class": "recurring",
     "category": "G",
-    "opens": "Varies by country; PNG call announced 14 October 2026",
+    "opens": "PNG announcement dated 14 October 2026; call PDF indicative launch 15 October",
     "closes": "PNG OP8: 15 November 2026; closing time and timezone not stated in announcement",
     "recurring": true,
     "eligibility": "Local civil-society and community organisations; PNG call requires registered status or recognised community legitimacy and local consultation",
     "au_eligible": "No direct Australia-based or Minjerribah route verified. Any overseas collaboration depends on the specific country call and an eligible local applicant",
     "requires_local": "Country-specific local applicant and delivery conditions; PNG call funds work in Papua New Guinea",
     "stage": "Community project stage",
-    "themes": ["climate", "environment-monitoring", "island-biosecurity", "sustainable-dev", "indigenous", "disaster-resilience"],
-    "funding_amount": "Core grants up to USD 75,000; strategic projects up to USD 150,000, subject to country call",
+    "themes": [
+      "climate",
+      "environment-monitoring",
+      "island-biosecurity",
+      "sustainable-dev",
+      "indigenous",
+      "disaster-resilience"
+    ],
+    "funding_amount": "PNG first OP8 call: indicative USD25,000-75,000; strategic grants reserved for possible future targeted calls. Other country amounts vary.",
     "funding_currency": "USD",
     "support_type": "Community environmental grant",
     "equity": "Grant support; detailed award terms unverified",
     "other_benefits": "Country-level support and community environmental networks",
     "ip_conditions": "No blanket founder-ownership guarantee verified",
-    "matching_required": "Check the specific country call; no universal match verified",
+    "matching_required": "PNG: local cash/in-kind contribution assessed and budget/co-financing information required; no fixed percentage stated",
     "key_documents": "Country-call proposal, budget and community legitimacy/support evidence",
     "difficulty": "Moderate",
     "project_match": "Locally led environmental and resilience work in an eligible participating country",
     "why_relevant": "An international community-environment route where a genuine eligible local organisation and locally chosen project exist. No Minjerribah grant route is established.",
-    "risks": "Australian delivery was previously implied without evidence. PNG eligibility is local and no partnership or applicant is assumed.",
+    "risks": "PNG delivery and local applicant gates; principally private-profit commercial activities excluded. Meaningful community participation required. No Australian partnership or applicant assumed.",
     "confidence": "Partial source check",
     "verify": "Read the selected country call and applicant/partner rules; do not treat Australia as a confirmed delivery country",
     "scores": {
@@ -1856,11 +1955,27 @@
       "next_step": "Check the country call and local ownership conditions before considering collaboration."
     },
     "verification": {
-      "checked_on": "2026-10-19",
+      "checked_on": "2026-11-12",
       "result": "partial",
-      "confirmed_fields": ["eligibility", "requires_local", "funding_amount", "support_type"],
-      "unverified_fields": ["status", "opens", "closes", "au_eligible", "stage", "equity", "ip_conditions", "matching_required", "other_benefits", "key_documents"],
-      "notes": "Official GEF overview and UNDP PNG announcement read. They do not substantiate the former Australian-country-programme or Minjerribah claims. PNG deadline lacks a confirmed time/zone; no expiry inferred.",
+      "confirmed_fields": [
+        "eligibility",
+        "funding_amount",
+        "key_documents",
+        "matching_required",
+        "requires_local",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "au_eligible",
+        "closes",
+        "equity",
+        "ip_conditions",
+        "opens",
+        "other_benefits",
+        "stage",
+        "status"
+      ],
+      "notes": "PNG announcement and detailed first OP8 call read. The current call band replaces generic strategic-grant amounts. Contribution assessed, but no fixed ratio published. Deadline remains 15 November with no exact time/zone. No Australian or Minjerribah delivery route, and no closure inferred.",
       "sources": [
         {
           "url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
@@ -1876,9 +1991,61 @@
           "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
           "checked_on": "2026-10-19",
           "access": "read"
+        },
+        {
+          "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-10-19",
+        "result": "partial",
+        "confirmed_fields": [
+          "eligibility",
+          "requires_local",
+          "funding_amount",
+          "support_type"
+        ],
+        "unverified_fields": [
+          "status",
+          "opens",
+          "closes",
+          "au_eligible",
+          "stage",
+          "equity",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits",
+          "key_documents"
+        ],
+        "notes": "Official GEF overview and UNDP PNG announcement read. They do not substantiate the former Australian-country-programme or Minjerribah claims. PNG deadline lacks a confirmed time/zone; no expiry inferred.",
+        "sources": [
+          {
+            "url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          },
+          {
+            "url": "https://www.thegef.org/newsroom/news/spotlight-gef-small-grants-programs-new-phase",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          },
+          {
+            "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "grand-challenges",
@@ -3608,52 +3775,121 @@
     "org": "Hello Tomorrow",
     "country": "France (global entrants)",
     "city_region": "Paris, with the Summit in Amsterdam",
-    "source_url": "https://hello-tomorrow.org/global-challenge/",
-    "status": "12th edition applications open for the 2027 Summit",
-    "status_class": "open",
+    "source_url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
+    "status": "Future 2027-cycle deadline advertised, but page also says applications closed; submission availability unresolved",
+    "status_class": "unknown",
     "category": "I",
     "opens": "2026-09-23",
-    "closes": "2026-11-30; closing time not verified",
+    "closes": "Advertised deadline: 2026-11-30 at 23:59 CET (2026-12-01 at 08:59 Brisbane AEST); contradictory intake status",
     "recurring": true,
-    "eligibility": "Deep-tech founders from 120+ countries turning science into solutions",
+    "eligibility": "Science-based venture; team of at least two; pre-seed through Series D. Research/PhD teams can enter Spinout Breakthroughs before incorporation.",
     "au_eligible": "Yes, open globally",
     "requires_local": "No; remote entry, travel only for the Summit",
-    "stage": "Prototype to early, science-based",
-    "themes": ["generative-ai", "ai-assistants", "health", "climate", "iot", "digital-twin"],
+    "stage": "Science-based innovation with credible commercialisation pathway; track-specific",
+    "themes": [
+      "generative-ai",
+      "ai-assistants",
+      "health",
+      "climate",
+      "iot",
+      "digital-twin"
+    ],
     "funding_amount": "EUR 200,000 equity prize advertised; other awards and conditions need verification",
     "funding_currency": "EUR",
     "support_type": "Equity prize and deep-tech network access",
-    "equity": "Headline prize is equity investment, not an equity-free cash grant",
+    "equity": "Free application takes no equity; EUR200,000 Grand Prize is equity investment from Deepbright Ventures",
     "other_benefits": "Deep Tech Pioneers network, Investor Day with 300+ VCs, Summit pitch, visibility",
-    "ip_conditions": "You keep your IP",
-    "matching_required": "No",
+    "ip_conditions": "Current terms unverified; no blanket retained-IP assurance",
+    "matching_required": "Investment conditions unverified",
     "key_documents": "Application describing the deep-tech innovation and science",
     "difficulty": "Moderate to high",
     "project_match": "Deep-tech Aura, spatial/embodied AI, health, digital twins",
-    "why_relevant": "The world's largest deep-tech competition, equity-free, individual-friendly and global. Being named a Deep Tech Pioneer alone opens an investor and peer network aligned with your most ambitious work.",
-    "risks": "Investment terms require review. The published timeline also contains an inconsistent April 2026 finalist date; that milestone is not relied on.",
+    "why_relevant": "Potential deep-tech network and investment route for a demonstrated Geode engineering innovation or science-grounded Aura component; not non-dilutive grant funding.",
+    "risks": "Team and technical-evidence gates; contradictory intake status; investment and IP terms unread. No closure inferred from conflicting page text.",
     "confidence": "Partial source check",
-    "verify": "Confirm the current cycle's application window and Summit dates",
-    "scores": { "elig": 5, "value": 1, "align": 5, "early": 3, "infra": 4, "ip": 3, "reloc": 4, "cred": 3 },
+    "verify": "Resolve actual submission availability and inspect current investment/IP terms.",
+    "scores": {
+      "elig": 2,
+      "value": 1,
+      "align": 4,
+      "early": 3,
+      "infra": 4,
+      "ip": 2,
+      "reloc": 4,
+      "cred": 2
+    },
     "pitch": {
-      "project": "The most science-grounded Aura component (spatial/embodied AI or digital twin)",
-      "framing": "A deep-tech breakthrough turning a scientific insight into a human-centred tool.",
-      "next_step": "Enter before the early-feedback deadline to join the Deep Tech Pioneers pool."
+      "project": "A demonstrated Geode engineering innovation or science-grounded Aura component",
+      "framing": "A measured technical advance with a credible market and qualified team.",
+      "next_step": "Resolve submission availability and current terms before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-10-18",
+      "checked_on": "2026-11-12",
       "result": "partial",
-      "confirmed_fields": ["status", "opens", "closes", "funding_amount", "support_type", "equity"],
-      "unverified_fields": ["eligibility", "au_eligible", "requires_local", "stage", "ip_conditions", "matching_required", "other_benefits", "key_documents"],
-      "notes": "Corrected the old EUR 100,000 equity-free claim. Official application deadline is 30 November, not the previous unverified October estimate.",
+      "confirmed_fields": [
+        "eligibility",
+        "equity",
+        "funding_amount",
+        "other_benefits",
+        "stage",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "au_eligible",
+        "closes",
+        "ip_conditions",
+        "key_documents",
+        "matching_required",
+        "opens",
+        "requires_local",
+        "status"
+      ],
+      "notes": "New official URL confirms exact advertised cutoff, two-person minimum and equity investment. It also displays applications closed beside a future deadline and apply links. Mark window unknown and exclude from executive shortlist, without archiving. Current terms retrieval failed and application portal had no readable text; neither establishes closure.",
       "sources": [
         {
           "url": "https://hello-tomorrow.org/global-challenge/",
           "checked_on": "2026-10-18",
           "access": "read"
+        },
+        {
+          "url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-10-18",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "funding_amount",
+          "support_type",
+          "equity"
+        ],
+        "unverified_fields": [
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits",
+          "key_documents"
+        ],
+        "notes": "Corrected the old EUR 100,000 equity-free claim. Official application deadline is 30 November, not the previous unverified October estimate.",
+        "sources": [
+          {
+            "url": "https://hello-tomorrow.org/global-challenge/",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "foresight-fellowship",
@@ -4646,8 +4882,13 @@
     "eligibility": "Australian ACN/ICN entity, GST registered; turnover and operating expenditure below A$10m OR trading under three years; cash match",
     "au_eligible": "Australian entities meeting the criteria; international companies and their Australian subsidiaries excluded",
     "requires_local": "Australian entity and research with CSIRO",
-    "stage": "Early R&D with defined technical uncertainty and CSIRO capability fit",
-    "themes": ["health", "iot", "compute", "digital-twin"],
+    "stage": "Defined early R&D with technical uncertainty and CSIRO capability fit; projects of 2-12 months",
+    "themes": [
+      "health",
+      "iot",
+      "compute",
+      "digital-twin"
+    ],
     "funding_amount": "A$20,000-60,000 CSIRO contribution per voucher; possible second sequential project",
     "funding_currency": "AUD",
     "support_type": "Matched research voucher, not unrestricted cash",
@@ -4659,7 +4900,7 @@
     "difficulty": "Moderate",
     "project_match": "A defined Aura Geode sensing, accessibility or hardware research question",
     "why_relevant": "An Australian laboratory route for a bounded component study.",
-    "risks": "Entity and cash-match gates unresolved. Routine commercial prototyping, equipment buying and general app development are not research eligibility.",
+    "risks": "Entity and cash-match gates unresolved. Equipment buying and testing for accreditation/certification are ineligible; R&D testing may qualify. External-service costs above the 20% project-cost limit can require extra business cash. Routine commercial prototyping and general app development are not research eligibility.",
     "confidence": "Partial source check",
     "verify": "Check entity, cash budget and CSIRO research fit; human research requires ethics review",
     "scores": {
@@ -4678,11 +4919,27 @@
       "next_step": "Assess eligible entity and matching cash before any EOI."
     },
     "verification": {
-      "checked_on": "2026-10-19",
+      "checked_on": "2026-11-12",
       "result": "partial",
-      "confirmed_fields": ["status", "opens", "closes", "eligibility", "au_eligible", "requires_local", "stage", "funding_amount", "support_type", "ip_conditions", "matching_required", "key_documents"],
-      "unverified_fields": ["equity", "other_benefits"],
-      "notes": "Official eligibility and FAQ reviewed. No entity, award, research partner or clinical validation is assumed.",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "ip_conditions",
+        "matching_required",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "other_benefits"
+      ],
+      "notes": "Eligibility and FAQ rechecked. Added certification/testing distinction and external-service cost limit relevant to Geode engineering. Core voucher, entity, cash-match and negotiated-IP conditions retained. No applicant, research partner, award or clinical validation assumed.",
       "sources": [
         {
           "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/Eligibility-and-funding",
@@ -4693,9 +4950,56 @@
           "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/FAQs",
           "checked_on": "2026-10-19",
           "access": "read"
+        },
+        {
+          "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/Eligibility-and-funding",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/FAQs",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-10-19",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "ip_conditions",
+          "matching_required",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "equity",
+          "other_benefits"
+        ],
+        "notes": "Official eligibility and FAQ reviewed. No entity, award, research partner or clinical validation is assumed.",
+        "sources": [
+          {
+            "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/Eligibility-and-funding",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          },
+          {
+            "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/CSIRO-Kick-Start/FAQs",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "frrr-prepare-recover",
@@ -4704,17 +5008,21 @@
     "country": "Australia",
     "city_region": "Remote, rural and regional communities; specific Minjerribah eligibility unconfirmed",
     "source_url": "https://frrr.org.au/funding/src-prepare-recover/",
-    "status": "Round 31 open",
+    "status": "Round 31 open; Round 32 announced",
     "status_class": "open",
     "category": "G",
-    "opens": "Round 31 currently open; exact opening date not confirmed",
-    "closes": "2026-12-03 at 17:00 AEDT (16:00 Brisbane AEST)",
+    "opens": "Round 31 currently open, original opening date unverified; Round 32 opens 4 December 2026",
+    "closes": "Round 31: 2026-12-03 at 17:00 AEDT (16:00 Brisbane AEST). Round 32: 2027-03-16, exact time/timezone unverified.",
     "recurring": true,
     "eligibility": "Australian not-for-profit with ABN or incorporation, or eligible auspice; charitable public benefit",
     "au_eligible": "Eligible Australian community organisations; individuals, sole traders and commercial businesses excluded",
     "requires_local": "Benefit a remote, rural or regional Australian community",
     "stage": "Community-planned activity not underway before the award announcement",
-    "themes": ["disaster-resilience", "smart-communities", "sustainable-dev"],
+    "themes": [
+      "disaster-resilience",
+      "smart-communities",
+      "sustainable-dev"
+    ],
     "funding_amount": "Up to A$25,000",
     "funding_currency": "AUD",
     "support_type": "Community grant",
@@ -4745,19 +5053,72 @@
       "next_step": "Check community lead, eligible location and auspice."
     },
     "verification": {
-      "checked_on": "2026-10-19",
+      "checked_on": "2026-11-12",
       "result": "partial",
-      "confirmed_fields": ["status", "closes", "eligibility", "au_eligible", "requires_local", "stage", "funding_amount", "support_type", "key_documents"],
-      "unverified_fields": ["opens", "equity", "ip_conditions", "matching_required", "other_benefits"],
-      "notes": "Current Round31 page and eligibility reviewed. Grant agreement/IP and specific Minjerribah location eligibility remain unresolved.",
+      "confirmed_fields": [
+        "status",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "opens",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "notes": "Round 31 terms unchanged. Round 32 now announced: opens 4 December, closes 16 March, funding announced June 2027. No precise Round 32 cutoff inferred. Grant agreement, kiosk expenditure/ownership and specific Minjerribah location eligibility remain unresolved.",
       "sources": [
         {
           "url": "https://frrr.org.au/funding/src-prepare-recover/",
           "checked_on": "2026-10-19",
           "access": "read"
+        },
+        {
+          "url": "https://frrr.org.au/funding/src-prepare-recover/",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-10-19",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "equity",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits"
+        ],
+        "notes": "Current Round31 page and eligibility reviewed. Grant agreement/IP and specific Minjerribah location eligibility remain unresolved.",
+        "sources": [
+          {
+            "url": "https://frrr.org.au/funding/src-prepare-recover/",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "stronger-communities-round-10",
@@ -5304,7 +5665,7 @@
       "next_step": "Check the applicant and cash-match gates, then identify a suitable university capability."
     },
     "verification": {
-      "checked_on": "2026-10-26",
+      "checked_on": "2026-11-12",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -5324,7 +5685,7 @@
         "eligibility",
         "equity"
       ],
-      "notes": "Main page, October 2025 v1.2 guidelines and older FAQ reviewed. Eligibility is marked unverified because official pages differ on business age, entity types and turnover limits. The grant portal returned a JavaScript shell; no application was tested. No applicant, partnership, award or clinical validation is assumed. Final contract terms remain unreviewed.",
+      "notes": "Current main page and October 2025 v1.2 PDF retain broader eligibility than the May 2025 FAQ. Accessible-text guidelines also retain older May 2025 criteria. Business age, entity and turnover conflict remains unresolved; do not choose the more favourable version. Existing cash match, negotiated IP and applicant caveats retained.",
       "sources": [
         {
           "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/ruic/smes",
@@ -5345,9 +5706,76 @@
           "url": "https://ruicprogram.grantplatform.com/",
           "checked_on": "2026-10-26",
           "access": "JavaScript shell; submission not tested"
+        },
+        {
+          "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/ruic/smes",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.csiro.au/-/media/SME-Connect/RUIC/RUIC-Program-Eligibility-Guidelines.pdf",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/RUIC/Frequently-Asked-Questions",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://www.csiro.au/-/media/SME-Connect/RUIC/RUIC-Program-Eligibility-Guidelines-accessible.txt",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-10-26",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "eligibility",
+          "equity"
+        ],
+        "notes": "Main page, October 2025 v1.2 guidelines and older FAQ reviewed. Eligibility is marked unverified because official pages differ on business age, entity types and turnover limits. The grant portal returned a JavaScript shell; no application was tested. No applicant, partnership, award or clinical validation is assumed. Final contract terms remain unreviewed.",
+        "sources": [
+          {
+            "url": "https://www.csiro.au/en/work-with-us/funding-programs/sme/ruic/smes",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://www.csiro.au/-/media/SME-Connect/RUIC/RUIC-Program-Eligibility-Guidelines.pdf",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://www.csiro.au/en/work-with-us/funding-programs/SME/RUIC/Frequently-Asked-Questions",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://ruicprogram.grantplatform.com/",
+            "checked_on": "2026-10-26",
+            "access": "JavaScript shell; submission not tested"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "traces-art-science",
@@ -5699,11 +6127,11 @@
     "country": "Germany",
     "city_region": "Berlin and remote",
     "source_url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
-    "status": "Paused; brief reopening announced after information sessions",
+    "status": "Paused today; exact final reopening window announced",
     "status_class": "soon",
     "category": "E",
-    "opens": "Short reopening after 10 and 17 November 2026 information sessions; exact dates unannounced",
-    "closes": "Unconfirmed; former 15 January 2027 deadline withdrawn",
+    "opens": "2026-11-19 at 08:00 CET (17:00 Brisbane AEST)",
+    "closes": "2026-11-20 at 23:59 CET (2026-11-21 at 08:59 Brisbane AEST); replaces former January deadline",
     "recurring": false,
     "eligibility": "Research experience or relevant professional expertise; master’s degree normally expected, equivalent experience considered",
     "au_eligible": "No nationality exclusion stated; Australian eligibility and visa feasibility unconfirmed",
@@ -5722,13 +6150,13 @@
     "other_benefits": "Training and supervision; discretionary travel/accommodation support",
     "ip_conditions": "Contract and IP terms unverified",
     "matching_required": "No fixed match published; additional personal costs possible",
-    "key_documents": "CV, motivation letter; optional proposed AI case description",
+    "key_documents": "CV up to four pages; motivation letter up to two pages; optional proposed AI case up to two pages, combined in one file",
     "difficulty": "Moderate to high",
     "project_match": "Human-centred AI impact assessment associated with Aura",
     "why_relevant": "Potential research-method route for societal impacts, not funding validation of Genesis or HBOT therapy.",
-    "risks": "Paused intake; no applicant qualifications, suitable deployed case or clinical readiness assumed.",
+    "risks": "Short final reopening; no applicant qualifications, eligible participation or clinical readiness assumed. An applicant-proposed case is optional.",
     "confidence": "Partial official source check",
-    "verify": "Check reopening, qualifications, Australian participation and contract/IP.",
+    "verify": "Check qualifications, Australian participation, attendance costs and contract/IP before the short final application window.",
     "scores": {
       "elig": 2,
       "value": 2,
@@ -5745,35 +6173,72 @@
       "next_step": "Consider the information session before deciding whether this research route fits."
     },
     "verification": {
-      "checked_on": "2026-11-09",
+      "checked_on": "2026-11-12",
       "result": "partial",
       "confirmed_fields": [
-        "status",
+        "closes",
         "eligibility",
+        "funding_amount",
+        "key_documents",
+        "opens",
+        "other_benefits",
         "requires_local",
         "stage",
-        "funding_amount",
-        "support_type",
-        "other_benefits",
-        "key_documents"
+        "status",
+        "support_type"
       ],
       "unverified_fields": [
-        "opens",
-        "closes",
         "au_eligible",
         "equity",
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Published call is paused. Info sessions: 10 Nov 10:00 CET = 19:00 Brisbane; 17 Nov 15:00 CET = 18 Nov 00:00 Brisbane. Not a grant for clinical validation.",
+      "notes": "Exact reopening and final deadline now announced. Remaining information session is 17 November 15:00 CET, equivalent to 18 November 00:00 Brisbane. Stipend and mandatory Berlin/online commitments remain. Applicant need not provide a case. No contract, Australian visa feasibility or clinical validation verified.",
       "sources": [
         {
           "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
           "checked_on": "2026-11-09",
           "access": "read"
+        },
+        {
+          "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+          "checked_on": "2026-11-12",
+          "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-11-09",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "eligibility",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "other_benefits",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "closes",
+          "au_eligible",
+          "equity",
+          "ip_conditions",
+          "matching_required"
+        ],
+        "notes": "Published call is paused. Info sessions: 10 Nov 10:00 CET = 19:00 Brisbane; 17 Nov 15:00 CET = 18 Nov 00:00 Brisbane. Not a grant for clinical validation.",
+        "sources": [
+          {
+            "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+            "checked_on": "2026-11-09",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "telstra-connected-communities",
@@ -5950,6 +6415,104 @@
         {
           "url": "https://www.undp.org/eurasia/blog/undp-and-ieee-invite-innovators-develop-ai-solutions-urban-challenges",
           "checked_on": "2026-11-09",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "open-science-health-twin-privacy-2026",
+    "name": "Open Science Foundation: Verifiable privacy for digital health twins",
+    "org": "Open Science Stiftung (Open Science Foundation)",
+    "country": "Switzerland; worldwide applicants",
+    "city_region": "Research location not restricted on reviewed call",
+    "source_url": "https://opening.science/apply/health-twin-privacy-2026/",
+    "status": "Open; conditional research lead with licensing and disclosure gates",
+    "status_class": "open",
+    "category": "E",
+    "opens": "Published 1 November 2026; currently labelled open",
+    "closes": "2026-12-15 at 23:59:59 CET (2026-12-16 at 08:59:59 Brisbane AEST)",
+    "recurring": false,
+    "eligibility": "Independent or institution-based researchers worldwide, individually or in small teams; one application per person; existing runnable open-source artefact required",
+    "au_eligible": "Australians included by worldwide scope; legal compliance and award checks remain",
+    "requires_local": "No Swiss incorporation or relocation requirement stated; agreement unreviewed",
+    "stage": "Testable privacy research question and existing open artefact; 6, 9 or 12 months from 1 February 2027",
+    "themes": [
+      "privacy-data",
+      "digital-twin",
+      "health",
+      "ai-assistants"
+    ],
+    "funding_amount": "Up to CHF20,000; CHF200,000 total call pool",
+    "funding_currency": "CHF",
+    "support_type": "Research grant covering personnel, compute and data access",
+    "equity": "No equity investment advertised; final agreement unreviewed",
+    "other_benefits": "Written assessment feedback; no facilities or residency package established",
+    "ip_conditions": "Rights retained, but code must be public from first commit under an OSI-approved licence; reports and eligible non-personal research data openly licensed; personal research data must not be published. Noncommercial, source-available and field-of-use restrictions excluded. Patent/background rights require agreement. Existing project licences are unchanged.",
+    "matching_required": "No fixed matching contribution published; award agreement unreviewed",
+    "key_documents": "Proposal up to 800 words, question/claim/measurement, budget, data/ethics and AI-use answers, runnable repository, introduction video up to 90 seconds and connected ORCID/LinkedIn/Bluesky profile",
+    "difficulty": "High: research artefact, open licensing and peer-review commitment",
+    "project_match": "A separable Aura or Genesis owner-held health-data privacy research component",
+    "why_relevant": "Potential fit for a verifiable consent/privacy experiment using synthetic data. Not clinical validation, HBOT treatment funding or Geode chamber construction.",
+    "risks": "Research question/reference published through 14 April 2027 even if unfunded. Up to four peer reviews within 14 days after deadline. Official assessment sends research context through AI/search providers; optional own-key practice is separate. No applicant, ethics clearance or licence compatibility established.",
+    "confidence": "Partial official source check; conditional fit",
+    "verify": "Check separable open-licensed scope, publication and data handling, researcher readiness, legal/ethics requirements and final grant agreement. Call rules may change.",
+    "scores": {
+      "elig": 4,
+      "value": 3,
+      "align": 5,
+      "early": 3,
+      "infra": 1,
+      "ip": 2,
+      "reloc": 5,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "Owner-verifiable personal health-data privacy",
+      "framing": "A bounded question with a falsifiable measurement and reproducible synthetic-data experiment.",
+      "next_step": "Decide whether disclosure and open-output conditions fit a genuinely separable research component before preparing an application."
+    },
+    "verification": {
+      "checked_on": "2026-11-12",
+      "result": "partial",
+      "confirmed_fields": [
+        "au_eligible",
+        "closes",
+        "eligibility",
+        "funding_amount",
+        "ip_conditions",
+        "key_documents",
+        "opens",
+        "other_benefits",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "equity",
+        "matching_required",
+        "requires_local"
+      ],
+      "notes": "Call, terms, privacy notice and legal notice read. New lead only; no licence changes, account connections, API keys, application or data disclosure made. Rules are provisional; final agreement unreviewed. False recurring flag means no repeat call established.",
+      "sources": [
+        {
+          "url": "https://opening.science/apply/health-twin-privacy-2026/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://opening.science/apply/health-twin-privacy-2026/terms/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://opening.science/apply/health-twin-privacy-2026/privacy/",
+          "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://opening.science/impressum/",
+          "checked_on": "2026-11-12",
           "access": "read"
         }
       ]
