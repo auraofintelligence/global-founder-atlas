@@ -1812,6 +1812,636 @@
           }
         ]
       }
+    },
+    {
+      "id": "gef-png-op8-2026",
+      "programme_id": "gef-sgp",
+      "round_name": "GEF SGP Papua New Guinea OP8 first call",
+      "closed_on": "2026-11-15 (time and timezone unstated)",
+      "archived_on": "2026-11-23",
+      "reason": "Published deadline has elapsed in all timezones; no extension verified. Country programmes continue.",
+      "snapshot_commit": "518266c39b6763cf8299f2366d2869e85521a6bd",
+      "sources": [
+        {
+          "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "gef-sgp",
+        "name": "GEF Small Grants Programme",
+        "org": "Global Environment Facility; UNDP, FAO and Conservation International core implementing agencies",
+        "country": "Participating country programmes; no Australian delivery route established",
+        "city_region": "Community-level, country by country",
+        "source_url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
+        "status": "Country-led programmes continue; PNG OP8 call published, closing 15 November 2026",
+        "status_class": "recurring",
+        "category": "G",
+        "opens": "PNG announcement dated 14 October 2026; call PDF indicative launch 15 October",
+        "closes": "PNG OP8: 15 November 2026; closing time and timezone not stated in announcement",
+        "recurring": true,
+        "eligibility": "Local civil-society and community organisations; PNG call requires registered status or recognised community legitimacy and local consultation",
+        "au_eligible": "No direct Australia-based or Minjerribah route verified. Any overseas collaboration depends on the specific country call and an eligible local applicant",
+        "requires_local": "Country-specific local applicant and delivery conditions; PNG call funds work in Papua New Guinea",
+        "stage": "Community project stage",
+        "themes": [
+          "climate",
+          "environment-monitoring",
+          "island-biosecurity",
+          "sustainable-dev",
+          "indigenous",
+          "disaster-resilience"
+        ],
+        "funding_amount": "PNG first OP8 call: indicative USD25,000-75,000; strategic grants reserved for possible future targeted calls. Other country amounts vary.",
+        "funding_currency": "USD",
+        "support_type": "Community environmental grant",
+        "equity": "Grant support; detailed award terms unverified",
+        "other_benefits": "Country-level support and community environmental networks",
+        "ip_conditions": "No blanket founder-ownership guarantee verified",
+        "matching_required": "PNG: local cash/in-kind contribution assessed and budget/co-financing information required; no fixed percentage stated",
+        "key_documents": "Country-call proposal, budget and community legitimacy/support evidence",
+        "difficulty": "Moderate",
+        "project_match": "Locally led environmental and resilience work in an eligible participating country",
+        "why_relevant": "An international community-environment route where a genuine eligible local organisation and locally chosen project exist. No Minjerribah grant route is established.",
+        "risks": "PNG delivery and local applicant gates; principally private-profit commercial activities excluded. Meaningful community participation required. No Australian partnership or applicant assumed.",
+        "confidence": "Partial source check",
+        "verify": "Read the selected country call and applicant/partner rules; do not treat Australia as a confirmed delivery country",
+        "scores": {
+          "elig": 1,
+          "value": 3,
+          "align": 3,
+          "early": 4,
+          "infra": 3,
+          "ip": 2,
+          "reloc": 2,
+          "cred": 1
+        },
+        "pitch": {
+          "project": "Locally led environmental resilience in an eligible country",
+          "framing": "A community-selected environmental outcome with a legitimate local applicant.",
+          "next_step": "Check the country call and local ownership conditions before considering collaboration."
+        },
+        "verification": {
+          "checked_on": "2026-11-12",
+          "result": "partial",
+          "confirmed_fields": [
+            "eligibility",
+            "funding_amount",
+            "key_documents",
+            "matching_required",
+            "requires_local",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "au_eligible",
+            "closes",
+            "equity",
+            "ip_conditions",
+            "opens",
+            "other_benefits",
+            "stage",
+            "status"
+          ],
+          "notes": "PNG announcement and detailed first OP8 call read. The current call band replaces generic strategic-grant amounts. Contribution assessed, but no fixed ratio published. Deadline remains 15 November with no exact time/zone. No Australian or Minjerribah delivery route, and no closure inferred.",
+          "sources": [
+            {
+              "url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
+              "checked_on": "2026-10-19",
+              "access": "read"
+            },
+            {
+              "url": "https://www.thegef.org/newsroom/news/spotlight-gef-small-grants-programs-new-phase",
+              "checked_on": "2026-10-19",
+              "access": "read"
+            },
+            {
+              "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
+              "checked_on": "2026-10-19",
+              "access": "read"
+            },
+            {
+              "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-19",
+            "result": "partial",
+            "confirmed_fields": [
+              "eligibility",
+              "requires_local",
+              "funding_amount",
+              "support_type"
+            ],
+            "unverified_fields": [
+              "status",
+              "opens",
+              "closes",
+              "au_eligible",
+              "stage",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "other_benefits",
+              "key_documents"
+            ],
+            "notes": "Official GEF overview and UNDP PNG announcement read. They do not substantiate the former Australian-country-programme or Minjerribah claims. PNG deadline lacks a confirmed time/zone; no expiry inferred.",
+            "sources": [
+              {
+                "url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
+                "checked_on": "2026-10-19",
+                "access": "read"
+              },
+              {
+                "url": "https://www.thegef.org/newsroom/news/spotlight-gef-small-grants-programs-new-phase",
+                "checked_on": "2026-10-19",
+                "access": "read"
+              },
+              {
+                "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
+                "checked_on": "2026-10-19",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "innovate-uk-efficient-ai-phase-1-november-2026",
+      "programme_id": "innovate-uk-efficient-ai-2026",
+      "round_name": "Efficient, Structured and Controllable AI Systems Phase 1",
+      "closed_on": "2026-11-18 11:00 GMT",
+      "archived_on": "2026-11-23",
+      "reason": "The official competition page confirms closure.",
+      "snapshot_commit": "518266c39b6763cf8299f2366d2869e85521a6bd",
+      "sources": [
+        {
+          "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "innovate-uk-efficient-ai-2026",
+        "name": "Innovate UK: Efficient, Structured and Controllable AI Systems",
+        "org": "Innovate UK / UK Research and Innovation",
+        "country": "United Kingdom",
+        "city_region": "Project work and exploitation in the UK",
+        "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89",
+        "status": "2026 Phase 1 application window open",
+        "status_class": "open",
+        "category": "E",
+        "opens": "2026-10-12",
+        "closes": "2026-11-18 at 11:00 UK time",
+        "recurring": false,
+        "eligibility": "Single UK-registered SME; no subcontractors; one lead application per organisation",
+        "au_eligible": "Only through an eligible UK-registered SME and UK project; Australian residence alone does not qualify",
+        "requires_local": "UK-registered SME, UK delivery and UK exploitation; most funding spent in the UK",
+        "stage": "TRL 1-3 at application; experimental validation of new reusable core AI or ML mechanisms",
+        "themes": [
+          "ai-assistants",
+          "generative-ai",
+          "privacy-data"
+        ],
+        "funding_amount": "Eligible project costs GBP 50,000-150,000; total competition budget up to GBP 1.66 million",
+        "funding_currency": "GBP",
+        "support_type": "Industrial research grant",
+        "equity": "Grant, not advertised as equity investment",
+        "other_benefits": "No second-phase funding currently allocated",
+        "ip_conditions": "Defensible technology expected; detailed award IP conditions require review",
+        "matching_required": "Up to 70% of eligible costs for micro/small firms or 60% for medium firms; applicant funds the balance",
+        "key_documents": "Technical validation proposal, project costs, commercial case and SME eligibility evidence",
+        "difficulty": "Moderate",
+        "project_match": "A technically novel core Aura mechanism with experimental evidence",
+        "why_relevant": "A current grant for a reusable AI research component, conditional on a substantive UK applicant and project.",
+        "risks": "UK entity and co-funding are hard gates. General AI applications and routine integrations do not establish scope fit.",
+        "confidence": "Partial source check",
+        "verify": "Check novelty, UK delivery, financial viability and the contribution before considering an application.",
+        "scores": {
+          "elig": 1,
+          "value": 4,
+          "align": 4,
+          "early": 3,
+          "infra": 2,
+          "ip": 3,
+          "reloc": 1,
+          "cred": 1
+        },
+        "pitch": {
+          "project": "A novel core AI research component",
+          "framing": "Experimental evidence for a new architecture, learning process, representation or control mechanism.",
+          "next_step": "Assess eligibility and technical scope first; no UK company or application is being created."
+        },
+        "verification": {
+          "checked_on": "2026-10-18",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "requires_local",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "matching_required"
+          ],
+          "unverified_fields": [
+            "equity",
+            "ip_conditions",
+            "other_benefits",
+            "key_documents"
+          ],
+          "notes": "Current official programme page and application route reviewed; award agreement details still need checking.",
+          "sources": [
+            {
+              "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mozilla-human-scale-ai-november-2026",
+      "programme_id": "mozilla-technology-fund",
+      "round_name": "Mozilla Human-Scale AI Incubator 2026",
+      "closed_on": "2026-11-20 23:59 PST",
+      "archived_on": "2026-11-23",
+      "reason": "Published application deadline has elapsed; no extension verified. Keep the Mozilla programme profile and separate Fellowship.",
+      "snapshot_commit": "518266c39b6763cf8299f2366d2869e85521a6bd",
+      "sources": [
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "mozilla-technology-fund",
+        "name": "Mozilla Foundation Human-Scale AI Incubator",
+        "org": "Mozilla Foundation",
+        "country": "United States (funds globally)",
+        "city_region": "Distributed / remote",
+        "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/",
+        "status": "Human-Scale AI applications open",
+        "status_class": "open",
+        "category": "G",
+        "opens": "Open at source check; opening date not confirmed",
+        "closes": "2026-11-20 at 23:59 PST (2026-11-21 at 17:59 Brisbane AEST)",
+        "recurring": true,
+        "eligibility": "Individuals, informal groups, nonprofits and companies with a charitable project; functioning deployed AI technology and early community evidence required",
+        "au_eligible": "Worldwide applicants including Australians, subject to legal receipt of US charitable funds and programme review",
+        "requires_local": "Global cohort; virtual sessions advertised, travel obligations not fully verified",
+        "stage": "Working deployed technology with users or other community evidence; not concept-only research or a generic chatbot",
+        "themes": [
+          "privacy-data",
+          "ai-assistants",
+          "generative-ai",
+          "civic-tech"
+        ],
+        "funding_amount": "USD 300,000 initially; up to USD 200,000 conditional follow-on over two further years",
+        "funding_currency": "USD",
+        "support_type": "Grant / award (non-dilutive)",
+        "equity": "None",
+        "other_benefits": "Twelve months of coaching and cohort support from April 2027",
+        "ip_conditions": "Ownership retained; public outputs expected. Detailed grant licence terms remain unreviewed; existing project licence unchanged.",
+        "matching_required": "No matching requirement identified; award agreement not reviewed",
+        "key_documents": "English initial proposal, technical/community evidence, public-benefit case, team, milestones and repository/demo; optional two-minute video",
+        "difficulty": "Moderate",
+        "project_match": "Aura of Intelligence; community-controlled local AI where working deployment exists",
+        "why_relevant": "Potential fit for a proven privacy-first Aura or local AI component, not evidence that any current concept meets the maturity gate.",
+        "risks": "Charitable purpose required. For-profit equipment spending is restricted, including valuable servers and GPUs. Do not assume this funds a kiosk rack or chamber. AI-assisted applications still need the applicant’s own ideas and voice.",
+        "confidence": "Partial source check",
+        "verify": "Confirm actual deployment evidence, grant agreement and permitted expenditure before preparing an application.",
+        "scores": {
+          "elig": 4,
+          "value": 5,
+          "align": 5,
+          "early": 2,
+          "infra": 3,
+          "ip": 3,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A working privacy-first, purpose-built Aura component",
+          "framing": "Demonstrable local AI that serves a defined community with meaningful user control.",
+          "next_step": "Assess deployed technology and community evidence against the call; concepts alone are ineligible."
+        },
+        "verification": {
+          "checked_on": "2026-10-22",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "equity",
+            "other_benefits",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "opens",
+            "requires_local",
+            "ip_conditions",
+            "matching_required"
+          ],
+          "notes": "Specific call and eligibility PDF reviewed; follow-on funding is conditional, not a USD 500,000 upfront award. This replaces a generic Mozilla directory entry without duplicating the programme. Opening date, complete IP agreement, matching and travel remain unresolved.",
+          "sources": [
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://assets.mofoprod.net/network/documents/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://mozillafoundation.tfaforms.net/f/humanscaleai",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hiig-impact-ai-fellowship-2027",
+      "programme_id": "hiig-impact-ai-2027",
+      "round_name": "HIIG Impact AI Fellowship 2027",
+      "closed_on": "2026-11-20 23:59 CET",
+      "archived_on": "2026-11-23",
+      "reason": "Published final reopening cutoff has elapsed.",
+      "snapshot_commit": "518266c39b6763cf8299f2366d2869e85521a6bd",
+      "sources": [
+        {
+          "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "hiig-impact-ai-2027",
+        "name": "HIIG Impact AI Fellowship 2027",
+        "org": "Alexander von Humboldt Institute for Internet and Society",
+        "country": "Germany",
+        "city_region": "Berlin and remote",
+        "source_url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+        "status": "Paused today; exact final reopening window announced",
+        "status_class": "soon",
+        "category": "E",
+        "opens": "2026-11-19 at 08:00 CET (17:00 Brisbane AEST)",
+        "closes": "2026-11-20 at 23:59 CET (2026-11-21 at 08:59 Brisbane AEST); replaces former January deadline",
+        "recurring": false,
+        "eligibility": "Research experience or relevant professional expertise; master’s degree normally expected, equivalent experience considered",
+        "au_eligible": "No nationality exclusion stated; Australian eligibility and visa feasibility unconfirmed",
+        "requires_local": "Berlin attendance 16-20 August and 4-8 October 2027; mandatory online preparation 11 May",
+        "stage": "Assess a real AI use case; programme runs 16 August-22 October 2027",
+        "themes": [
+          "ai-assistants",
+          "privacy-data",
+          "civic-tech",
+          "sustainable-dev"
+        ],
+        "funding_amount": "EUR 5,000 stipend including applicable taxes",
+        "funding_currency": "EUR",
+        "support_type": "Research fellowship stipend",
+        "equity": "No equity investment advertised; contract unreviewed",
+        "other_benefits": "Training and supervision; discretionary travel/accommodation support",
+        "ip_conditions": "Contract and IP terms unverified",
+        "matching_required": "No fixed match published; additional personal costs possible",
+        "key_documents": "CV up to four pages; motivation letter up to two pages; optional proposed AI case up to two pages, combined in one file",
+        "difficulty": "Moderate to high",
+        "project_match": "Human-centred AI impact assessment associated with Aura",
+        "why_relevant": "Potential research-method route for societal impacts, not funding validation of Genesis or HBOT therapy.",
+        "risks": "Short final reopening; no applicant qualifications, eligible participation or clinical readiness assumed. An applicant-proposed case is optional.",
+        "confidence": "Partial official source check",
+        "verify": "Check qualifications, Australian participation, attendance costs and contract/IP before the short final application window.",
+        "scores": {
+          "elig": 2,
+          "value": 2,
+          "align": 4,
+          "early": 2,
+          "infra": 3,
+          "ip": 2,
+          "reloc": 3,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "Aura societal-impact research",
+          "framing": "Bound a research question about personal AI agency and consent.",
+          "next_step": "Consider the information session before deciding whether this research route fits."
+        },
+        "verification": {
+          "checked_on": "2026-11-12",
+          "result": "partial",
+          "confirmed_fields": [
+            "closes",
+            "eligibility",
+            "funding_amount",
+            "key_documents",
+            "opens",
+            "other_benefits",
+            "requires_local",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "au_eligible",
+            "equity",
+            "ip_conditions",
+            "matching_required"
+          ],
+          "notes": "Exact reopening and final deadline now announced. Remaining information session is 17 November 15:00 CET, equivalent to 18 November 00:00 Brisbane. Stipend and mandatory Berlin/online commitments remain. Applicant need not provide a case. No contract, Australian visa feasibility or clinical validation verified.",
+          "sources": [
+            {
+              "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            },
+            {
+              "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-11-09",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "eligibility",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "other_benefits",
+              "key_documents"
+            ],
+            "unverified_fields": [
+              "opens",
+              "closes",
+              "au_eligible",
+              "equity",
+              "ip_conditions",
+              "matching_required"
+            ],
+            "notes": "Published call is paused. Info sessions: 10 Nov 10:00 CET = 19:00 Brisbane; 17 Nov 15:00 CET = 18 Nov 00:00 Brisbane. Not a grant for clinical validation.",
+            "sources": [
+              {
+                "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
+                "checked_on": "2026-11-09",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "traces-art-science-pilot-2027",
+      "programme_id": "traces-art-science",
+      "round_name": "TRACES Art & Science Residency pilot",
+      "closed_on": "2026-11-22 23:59 CET",
+      "archived_on": "2026-11-23",
+      "reason": "The official call states no submissions are accepted after the deadline, which elapsed at 08:59 Brisbane on 23 November.",
+      "snapshot_commit": "518266c39b6763cf8299f2366d2869e85521a6bd",
+      "sources": [
+        {
+          "url": "https://www.traces-opencall.ch/web/content/750?download=true&unique=94c58622fac1340b03156003735ffbc7b087e004",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "traces-art-science",
+        "name": "TRACES Art & Science residency",
+        "org": "FDDM with EPFL-Valais and Energypolis",
+        "country": "Switzerland",
+        "city_region": "Sion",
+        "source_url": "https://www.traces-opencall.ch/",
+        "status": "2027 pilot call open",
+        "status_class": "open",
+        "category": "H",
+        "opens": "2026-10-05",
+        "closes": "2026-11-22 at 23:59 CET (2026-11-23 at 08:59 Brisbane)",
+        "recurring": false,
+        "eligibility": "International professional visual artists aged 25+, two years of practice and completed studies at least two years earlier; specialised training or equivalent experience and public recognition required",
+        "au_eligible": "International call includes Australians; professional criteria still apply",
+        "requires_local": "Full attendance, 11 January-18 April 2027; travel documents and insurance required",
+        "stage": "Artistic proposal may be exploratory",
+        "themes": [
+          "creative-tech",
+          "immersive-media",
+          "environment-monitoring",
+          "climate"
+        ],
+        "funding_amount": "CHF 6,000 stipend; accommodation; travel capped at CHF 1,500; separate negotiated production budget",
+        "funding_currency": "CHF",
+        "support_type": "Artist residency and stipend",
+        "equity": "No equity offer identified; contract unreviewed",
+        "other_benefits": "Studio and agreed laboratory access; scientific collaboration; public presentation",
+        "ip_conditions": "IP, use of work and obligations negotiated in a specific contract",
+        "matching_required": "Living/local costs and travel beyond the cap remain personal expenses",
+        "key_documents": "Cover letter, intent statement, recent portfolio and artistic CV via https://www.traces-opencall.ch/postuler",
+        "difficulty": "Moderate; professional portfolio gate",
+        "project_match": "Existing immersive-media and creative-technology work, potentially an Infinity Engine visual study",
+        "why_relevant": "An inferred route for translating light, materials and energy research into an original public artwork. This is not Geode engineering procurement or Genesis clinical research.",
+        "risks": "Competitive single-artist pilot; actual portfolio eligibility, availability and contract suitability unestablished.",
+        "confidence": "Partial source check",
+        "verify": "Assess portfolio, total travel cost and contract before any application.",
+        "scores": {
+          "elig": 3,
+          "value": 3,
+          "align": 3,
+          "early": 4,
+          "infra": 4,
+          "ip": 2,
+          "reloc": 1,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "Immersive art informed by energy materials",
+          "framing": "Develop a visual encounter between scientific phenomena and public imagination.",
+          "next_step": "Check professional eligibility and a focused artistic concept."
+        },
+        "verification": {
+          "checked_on": "2026-10-26",
+          "result": "partial",
+          "confirmed_fields": [
+            "au_eligible",
+            "closes",
+            "eligibility",
+            "funding_amount",
+            "ip_conditions",
+            "key_documents",
+            "matching_required",
+            "opens",
+            "other_benefits",
+            "requires_local",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "equity"
+          ],
+          "notes": "Official call, English PDF and submission page reviewed. Contract outcome remains unknown; no application or partnership assumed.",
+          "sources": [
+            {
+              "url": "https://www.traces-opencall.ch/",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://www.traces-opencall.ch/web/content/750?download=true&unique=94c58622fac1340b03156003735ffbc7b087e004",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://www.traces-opencall.ch/postuler",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            }
+          ]
+        }
+      }
     }
   ]
 }

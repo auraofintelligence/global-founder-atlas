@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-11-12",
+  "checked_on": "2026-11-23",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 67,
-  "active_programmes": 65,
+  "programmes_after": 71,
+  "active_programmes": 66,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -22,7 +22,11 @@
     "hiig-impact-ai-2027",
     "telstra-connected-communities",
     "ieee-undp-genai-cities-2026",
-    "open-science-health-twin-privacy-2026"
+    "open-science-health-twin-privacy-2026",
+    "dementia-australia-community-2026-27",
+    "amcrc-starter",
+    "unity-fellowship-2026",
+    "screen-australia-games-feb-2027"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -35,34 +39,44 @@
     "eic-accelerator-2026-final",
     "mit-solve-2027-health",
     "mit-solve-2027-climate",
-    "stronger-communities-bowman-eoi-2026"
+    "stronger-communities-bowman-eoi-2026",
+    "gef-png-op8-2026",
+    "innovate-uk-efficient-ai-phase-1-november-2026",
+    "mozilla-human-scale-ai-november-2026",
+    "hiig-impact-ai-fellowship-2027",
+    "traces-art-science-pilot-2027"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
-    "ehf-giv"
+    "ehf-giv",
+    "innovate-uk-efficient-ai-2026",
+    "traces-art-science",
+    "hiig-impact-ai-2027"
   ],
-  "scope": "Targeted official-source review and all existing deadline fields screened; not full programme, link or agreement verification.",
+  "scope": "All existing deadline fields screened; targeted official-source review. Not a full verification of programmes, links, agreements or applicant eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "open-science-health-twin-privacy-2026"
+    "dementia-australia-community-2026-27",
+    "amcrc-starter",
+    "unity-fellowship-2026",
+    "screen-australia-games-feb-2027"
   ],
-  "latest_archived_round_ids": [],
+  "latest_archived_round_ids": [
+    "gef-png-op8-2026",
+    "innovate-uk-efficient-ai-phase-1-november-2026",
+    "mozilla-human-scale-ai-november-2026",
+    "hiig-impact-ai-fellowship-2027",
+    "traces-art-science-pilot-2027"
+  ],
   "reviewed_ids": [
-    "startup-chile",
-    "hiig-impact-ai-2027",
-    "hello-tomorrow",
     "gef-sgp",
-    "csiro-kick-start",
-    "regional-university-industry-collaboration",
-    "frrr-prepare-recover",
-    "mozilla-technology-fund",
-    "mozilla-fellowship-2027",
-    "nlnet-ngi",
     "innovate-uk-efficient-ai-2026",
-    "innovate-uk-bridgeai-assurance-2026",
-    "natgeo-grants",
+    "mozilla-technology-fund",
+    "hiig-impact-ai-2027",
     "traces-art-science",
-    "cities-deliver-ai-2026",
-    "open-science-health-twin-privacy-2026"
+    "dementia-australia-community-2026-27",
+    "amcrc-starter",
+    "unity-fellowship-2026",
+    "screen-australia-games-feb-2027"
   ]
 }

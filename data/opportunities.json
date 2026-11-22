@@ -1523,8 +1523,8 @@
     "country": "United States (funds globally)",
     "city_region": "Distributed / remote",
     "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/",
-    "status": "Human-Scale AI applications open",
-    "status_class": "open",
+    "status": "Human-Scale AI call closed; next intake not announced",
+    "status_class": "recurring",
     "category": "G",
     "opens": "Open at source check; opening date not confirmed",
     "closes": "2026-11-20 at 23:59 PST (2026-11-21 at 17:59 Brisbane AEST)",
@@ -1552,7 +1552,7 @@
     "why_relevant": "Potential fit for a proven privacy-first Aura or local AI component, not evidence that any current concept meets the maturity gate.",
     "risks": "Charitable purpose required. For-profit equipment spending is restricted, including valuable servers and GPUs. Do not assume this funds a kiosk rack or chamber. AI-assisted applications still need the applicant’s own ideas and voice.",
     "confidence": "Partial source check",
-    "verify": "Confirm actual deployment evidence, grant agreement and permitted expenditure before preparing an application.",
+    "verify": "Published application deadline has elapsed; no extension verified. Keep the Mozilla programme profile and separate Fellowship.",
     "scores": {
       "elig": 4,
       "value": 5,
@@ -1566,10 +1566,10 @@
     "pitch": {
       "project": "A working privacy-first, purpose-built Aura component",
       "framing": "Demonstrable local AI that serves a defined community with meaningful user control.",
-      "next_step": "Assess deployed technology and community evidence against the call; concepts alone are ineligible."
+      "next_step": "Check Mozilla’s grantmaking directory for a subsequent intake."
     },
     "verification": {
-      "checked_on": "2026-10-22",
+      "checked_on": "2026-11-23",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -1589,8 +1589,13 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Specific call and eligibility PDF reviewed; follow-on funding is conditional, not a USD 500,000 upfront award. This replaces a generic Mozilla directory entry without duplicating the programme. Opening date, complete IP agreement, matching and travel remain unresolved.",
+      "notes": "Published application deadline has elapsed; no extension verified. Keep the Mozilla programme profile and separate Fellowship. Other previously recorded terms were not rechecked in this pass.",
       "sources": [
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        },
         {
           "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/",
           "checked_on": "2026-10-18",
@@ -1598,11 +1603,6 @@
         },
         {
           "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
           "checked_on": "2026-10-22",
           "access": "read"
         },
@@ -1907,7 +1907,7 @@
     "country": "Participating country programmes; no Australian delivery route established",
     "city_region": "Community-level, country by country",
     "source_url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
-    "status": "Country-led programmes continue; PNG OP8 call published, closing 15 November 2026",
+    "status": "PNG OP8 first call closed; other country programmes retained",
     "status_class": "recurring",
     "category": "G",
     "opens": "PNG announcement dated 14 October 2026; call PDF indicative launch 15 October",
@@ -1938,7 +1938,7 @@
     "why_relevant": "An international community-environment route where a genuine eligible local organisation and locally chosen project exist. No Minjerribah grant route is established.",
     "risks": "PNG delivery and local applicant gates; principally private-profit commercial activities excluded. Meaningful community participation required. No Australian partnership or applicant assumed.",
     "confidence": "Partial source check",
-    "verify": "Read the selected country call and applicant/partner rules; do not treat Australia as a confirmed delivery country",
+    "verify": "Published deadline has elapsed in all timezones; no extension verified. Country programmes continue.",
     "scores": {
       "elig": 1,
       "value": 3,
@@ -1952,10 +1952,10 @@
     "pitch": {
       "project": "Locally led environmental resilience in an eligible country",
       "framing": "A community-selected environmental outcome with a legitimate local applicant.",
-      "next_step": "Check the country call and local ownership conditions before considering collaboration."
+      "next_step": "Check current call notices only in countries where an eligible local partner wants to lead."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-11-23",
       "result": "partial",
       "confirmed_fields": [
         "eligibility",
@@ -1963,7 +1963,8 @@
         "key_documents",
         "matching_required",
         "requires_local",
-        "support_type"
+        "support_type",
+        "status"
       ],
       "unverified_fields": [
         "au_eligible",
@@ -1972,11 +1973,15 @@
         "ip_conditions",
         "opens",
         "other_benefits",
-        "stage",
-        "status"
+        "stage"
       ],
-      "notes": "PNG announcement and detailed first OP8 call read. The current call band replaces generic strategic-grant amounts. Contribution assessed, but no fixed ratio published. Deadline remains 15 November with no exact time/zone. No Australian or Minjerribah delivery route, and no closure inferred.",
+      "notes": "Published deadline has elapsed in all timezones; no extension verified. Country programmes continue. Other previously recorded terms were not rechecked in this pass.",
       "sources": [
+        {
+          "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        },
         {
           "url": "https://www.thegef.org/what-we-do/topics/gef-small-grants-program",
           "checked_on": "2026-10-19",
@@ -1994,11 +1999,6 @@
         },
         {
           "url": "https://www.undp.org/papua-new-guinea/news/undp-launches-call-proposals-under-gef-small-grants-programme-papua-new-guinea",
-          "checked_on": "2026-11-12",
-          "access": "read"
-        },
-        {
-          "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/concept_note_launch_call_for_proposal.pdf",
           "checked_on": "2026-11-12",
           "access": "read"
         }
@@ -4691,8 +4691,8 @@
     "country": "United Kingdom",
     "city_region": "Project work and exploitation in the UK",
     "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89",
-    "status": "2026 Phase 1 application window open",
-    "status_class": "open",
+    "status": "Phase 1 competition closed",
+    "status_class": "closed",
     "category": "E",
     "opens": "2026-10-12",
     "closes": "2026-11-18 at 11:00 UK time",
@@ -4701,7 +4701,11 @@
     "au_eligible": "Only through an eligible UK-registered SME and UK project; Australian residence alone does not qualify",
     "requires_local": "UK-registered SME, UK delivery and UK exploitation; most funding spent in the UK",
     "stage": "TRL 1-3 at application; experimental validation of new reusable core AI or ML mechanisms",
-    "themes": ["ai-assistants", "generative-ai", "privacy-data"],
+    "themes": [
+      "ai-assistants",
+      "generative-ai",
+      "privacy-data"
+    ],
     "funding_amount": "Eligible project costs GBP 50,000-150,000; total competition budget up to GBP 1.66 million",
     "funding_currency": "GBP",
     "support_type": "Industrial research grant",
@@ -4715,23 +4719,48 @@
     "why_relevant": "A current grant for a reusable AI research component, conditional on a substantive UK applicant and project.",
     "risks": "UK entity and co-funding are hard gates. General AI applications and routine integrations do not establish scope fit.",
     "confidence": "Partial source check",
-    "verify": "Check novelty, UK delivery, financial viability and the contribution before considering an application.",
-    "scores": { "elig": 1, "value": 4, "align": 4, "early": 3, "infra": 2, "ip": 3, "reloc": 1, "cred": 1 },
+    "verify": "The official competition page confirms closure.",
+    "scores": {
+      "elig": 1,
+      "value": 4,
+      "align": 4,
+      "early": 3,
+      "infra": 2,
+      "ip": 3,
+      "reloc": 1,
+      "cred": 1
+    },
     "pitch": {
       "project": "A novel core AI research component",
       "framing": "Experimental evidence for a new architecture, learning process, representation or control mechanism.",
-      "next_step": "Assess eligibility and technical scope first; no UK company or application is being created."
+      "next_step": "This intake has closed. Retain the archived terms for comparison only."
     },
     "verification": {
-      "checked_on": "2026-10-18",
+      "checked_on": "2026-11-23",
       "result": "partial",
-      "confirmed_fields": ["status", "opens", "closes", "eligibility", "au_eligible", "requires_local", "stage", "funding_amount", "support_type", "matching_required"],
-      "unverified_fields": ["equity", "ip_conditions", "other_benefits", "key_documents"],
-      "notes": "Current official programme page and application route reviewed; award agreement details still need checking.",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "matching_required"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "other_benefits",
+        "key_documents"
+      ],
+      "notes": "The official competition page confirms closure. Other previously recorded terms were not rechecked in this pass.",
       "sources": [
         {
           "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2582/overview/9fdb47a5-011c-4c47-ac5e-c426e295fe89",
-          "checked_on": "2026-10-18",
+          "checked_on": "2026-11-23",
           "access": "read"
         }
       ]
@@ -5784,8 +5813,8 @@
     "country": "Switzerland",
     "city_region": "Sion",
     "source_url": "https://www.traces-opencall.ch/",
-    "status": "2027 pilot call open",
-    "status_class": "open",
+    "status": "2027 pilot intake closed",
+    "status_class": "closed",
     "category": "H",
     "opens": "2026-10-05",
     "closes": "2026-11-22 at 23:59 CET (2026-11-23 at 08:59 Brisbane)",
@@ -5813,7 +5842,7 @@
     "why_relevant": "An inferred route for translating light, materials and energy research into an original public artwork. This is not Geode engineering procurement or Genesis clinical research.",
     "risks": "Competitive single-artist pilot; actual portfolio eligibility, availability and contract suitability unestablished.",
     "confidence": "Partial source check",
-    "verify": "Assess portfolio, total travel cost and contract before any application.",
+    "verify": "The official call states no submissions are accepted after the deadline, which elapsed at 08:59 Brisbane on 23 November.",
     "scores": {
       "elig": 3,
       "value": 3,
@@ -5827,10 +5856,10 @@
     "pitch": {
       "project": "Immersive art informed by energy materials",
       "framing": "Develop a visual encounter between scientific phenomena and public imagination.",
-      "next_step": "Check professional eligibility and a focused artistic concept."
+      "next_step": "This intake has closed. Retain the archived terms for comparison only."
     },
     "verification": {
-      "checked_on": "2026-10-26",
+      "checked_on": "2026-11-23",
       "result": "partial",
       "confirmed_fields": [
         "au_eligible",
@@ -5850,15 +5879,15 @@
       "unverified_fields": [
         "equity"
       ],
-      "notes": "Official call, English PDF and submission page reviewed. Contract outcome remains unknown; no application or partnership assumed.",
+      "notes": "The official call states no submissions are accepted after the deadline, which elapsed at 08:59 Brisbane on 23 November. Other previously recorded terms were not rechecked in this pass.",
       "sources": [
         {
-          "url": "https://www.traces-opencall.ch/",
-          "checked_on": "2026-10-26",
+          "url": "https://www.traces-opencall.ch/web/content/750?download=true&unique=94c58622fac1340b03156003735ffbc7b087e004",
+          "checked_on": "2026-11-23",
           "access": "read"
         },
         {
-          "url": "https://www.traces-opencall.ch/web/content/750?download=true&unique=94c58622fac1340b03156003735ffbc7b087e004",
+          "url": "https://www.traces-opencall.ch/",
           "checked_on": "2026-10-26",
           "access": "read"
         },
@@ -6127,8 +6156,8 @@
     "country": "Germany",
     "city_region": "Berlin and remote",
     "source_url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
-    "status": "Paused today; exact final reopening window announced",
-    "status_class": "soon",
+    "status": "2027 fellowship intake closed",
+    "status_class": "closed",
     "category": "E",
     "opens": "2026-11-19 at 08:00 CET (17:00 Brisbane AEST)",
     "closes": "2026-11-20 at 23:59 CET (2026-11-21 at 08:59 Brisbane AEST); replaces former January deadline",
@@ -6156,7 +6185,7 @@
     "why_relevant": "Potential research-method route for societal impacts, not funding validation of Genesis or HBOT therapy.",
     "risks": "Short final reopening; no applicant qualifications, eligible participation or clinical readiness assumed. An applicant-proposed case is optional.",
     "confidence": "Partial official source check",
-    "verify": "Check qualifications, Australian participation, attendance costs and contract/IP before the short final application window.",
+    "verify": "Published final reopening cutoff has elapsed.",
     "scores": {
       "elig": 2,
       "value": 2,
@@ -6170,10 +6199,10 @@
     "pitch": {
       "project": "Aura societal-impact research",
       "framing": "Bound a research question about personal AI agency and consent.",
-      "next_step": "Consider the information session before deciding whether this research route fits."
+      "next_step": "This intake has closed. Retain the archived terms for comparison only."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-11-23",
       "result": "partial",
       "confirmed_fields": [
         "closes",
@@ -6193,16 +6222,11 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Exact reopening and final deadline now announced. Remaining information session is 17 November 15:00 CET, equivalent to 18 November 00:00 Brisbane. Stipend and mandatory Berlin/online commitments remain. Applicant need not provide a case. No contract, Australian visa feasibility or clinical validation verified.",
+      "notes": "Published final reopening cutoff has elapsed. Other previously recorded terms were not rechecked in this pass.",
       "sources": [
         {
           "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
-          "checked_on": "2026-11-09",
-          "access": "read"
-        },
-        {
-          "url": "https://www.hiig.de/en/impact-ai-call-for-fellows/",
-          "checked_on": "2026-11-12",
+          "checked_on": "2026-11-23",
           "access": "read"
         }
       ]
@@ -6513,6 +6537,349 @@
         {
           "url": "https://opening.science/impressum/",
           "checked_on": "2026-11-12",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dementia-australia-community-2026-27",
+    "name": "Dementia Australia Community Engagement Program 2026-27",
+    "org": "Dementia Australia",
+    "country": "Australia",
+    "city_region": "Australia",
+    "source_url": "https://www.dementia.org.au/get-involved/dementia-friendly-communities/community-engagement-program-grants",
+    "status": "Announced; opens 27 November",
+    "status_class": "soon",
+    "category": "G",
+    "opens": "2026-11-27; opening time not stated",
+    "closes": "2027-01-08 at 17:00 AWST (19:00 Brisbane)",
+    "recurring": true,
+    "eligibility": "Independent community-led dementia-friendly working group and associated activities. A group member may apply but a legal entity or auspice receives funding. Aged-care providers and prior recipients are excluded.",
+    "au_eligible": "Australian community-led groups with an eligible entity or auspice",
+    "requires_local": "Local community working group with lived-experience participation",
+    "stage": "Community engagement activities from 1 April 2027, not technology R&D",
+    "themes": [
+      "dementia",
+      "health",
+      "smart-communities"
+    ],
+    "funding_amount": "Up to A$15,000",
+    "funding_currency": "AUD",
+    "support_type": "Community engagement grant",
+    "equity": "Grant, not equity",
+    "other_benefits": "No dedicated facilities package verified",
+    "ip_conditions": "Final agreement and IP terms not independently verified",
+    "matching_required": "No cash match verified",
+    "key_documents": "Application guide, activity plan and budget; entity or auspice arrangements",
+    "difficulty": "Moderate",
+    "project_match": "Aura Adaptive Whole-of-Life Support / optional Verse Box participation aid",
+    "why_relevant": "Young-onset dementia and younger carers are priorities. A community-led social participation proposal is plausible; no clinical or technology-development funding inferred.",
+    "risks": "No consenting independent working group, host, eligible payee or participant agreement verified.",
+    "confidence": "Partial source check",
+    "verify": "Published programme matched to a community programme only. Confirm independent working-group eligibility and award terms before committing.",
+    "scores": {
+      "elig": 3,
+      "value": 3,
+      "align": 4,
+      "early": 3,
+      "infra": 2,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Aura Adaptive Whole-of-Life Support / optional Verse Box participation aid",
+      "framing": "People with lived experience co-design local dementia-friendly social activities. Any digital aid stays secondary.",
+      "next_step": "If wanted locally, review the guide with a consenting community-led group and verify the payee and allowable expenses."
+    },
+    "verification": {
+      "checked_on": "2026-11-23",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "equity",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "opens",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "notes": "Published programme matched to a community programme only. Confirm independent working-group eligibility and award terms before committing.",
+      "sources": [
+        {
+          "url": "https://www.dementia.org.au/get-involved/dementia-friendly-communities/community-engagement-program-grants",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dementia.org.au/sites/default/files/2026-11/181126_Application%20Guide_26-27.pdf",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "amcrc-starter",
+    "name": "AMCRC STARTER research funding",
+    "org": "Additive Manufacturing Cooperative Research Centre",
+    "country": "Australia",
+    "city_region": "Australia",
+    "source_url": "https://www.amcrc.com.au/starter-funding/",
+    "status": "Rolling enquiries, subject to programme capacity and funding",
+    "status_class": "open",
+    "category": "E",
+    "opens": "Rolling",
+    "closes": "No fixed cutoff published; subject to capacity and funds",
+    "recurring": true,
+    "eligibility": "Australian business with an AMCRC research partner and a genuine additive manufacturing challenge. MRL 3-8, advancing at least one level.",
+    "au_eligible": "Australian businesses; verify entity structure and partner readiness",
+    "requires_local": "AMCRC research partner; listed options include Griffith, UQ and CSIRO",
+    "stage": "3-12 months of external research; no internal costs",
+    "themes": [
+      "creative-tech",
+      "iot",
+      "compute"
+    ],
+    "funding_amount": "A$20,000-75,000 matched 1:1 with industry cash",
+    "funding_currency": "AUD",
+    "support_type": "Matched research funding",
+    "equity": "No AMCRC equity",
+    "other_benefits": "Access through an AMCRC research partner",
+    "ip_conditions": "Foreground generally with industry lead under agreed terms; background and improvements generally remain with contributor. Check final agreement.",
+    "matching_required": "At least A$20,000 industry cash; in-kind contribution also expected, typically about twice cash",
+    "key_documents": "Research scope, milestones, contribution budget and partner details",
+    "difficulty": "Moderate",
+    "project_match": "Aura Geode hardware and accessible materials prototyping",
+    "why_relevant": "Potential route for a testable additive-manufacturing question on a repairable enclosure, mount or tactile access component, not generic 3D printing.",
+    "risks": "Cash, organisation, partner and manufacturing readiness unverified. Not for firmware, a complete kiosk purchase or clinical claims.",
+    "confidence": "Partial source check",
+    "verify": "Published fund conditions are not an individual eligibility or award determination.",
+    "scores": {
+      "elig": 3,
+      "value": 3,
+      "align": 5,
+      "early": 3,
+      "infra": 4,
+      "ip": 3,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Aura Geode hardware and accessible materials prototyping",
+      "framing": "Compare a measurable accessible component against conventional fabrication for durability, manufacturability and repair.",
+      "next_step": "Define the component and compare cost and test methods before pursuing a research partner."
+    },
+    "verification": {
+      "checked_on": "2026-11-23",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "unverified_fields": [
+        "key_documents"
+      ],
+      "notes": "Published fund conditions are not an individual eligibility or award determination.",
+      "sources": [
+        {
+          "url": "https://www.amcrc.com.au/starter-funding/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unity-fellowship-2026",
+    "name": "Unity Fellowship 2026",
+    "org": "Unity Technologies",
+    "country": "International",
+    "city_region": "Remote; check participation terms",
+    "source_url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
+    "status": "Applications open",
+    "status_class": "open",
+    "category": "H",
+    "opens": "2026-11-16 at 08:00 US Eastern",
+    "closes": "2026-12-18 at 17:00 US Eastern (2026-12-19 at 08:00 Brisbane)",
+    "recurring": false,
+    "eligibility": "Independent developer or studio with a playable Unity game and a public commercial release planned before 1 March 2028; check full terms.",
+    "au_eligible": "Potential Australian route, subject to all entrant and project terms",
+    "requires_local": "No relocation requirement verified",
+    "stage": "Playable Unity demo and commercial release plan required",
+    "themes": [
+      "creative-tech",
+      "immersive-media",
+      "xr-spatial"
+    ],
+    "funding_amount": "US$50,000 each for ten selected projects",
+    "funding_currency": "USD",
+    "support_type": "Game development award and programme support",
+    "equity": "Non-dilutive award",
+    "other_benefits": "Unity programme support; check exact obligations",
+    "ip_conditions": "Review application-content and publicity terms before sharing proprietary artefacts.",
+    "matching_required": "No cash match identified",
+    "key_documents": "Playable build, game pitch and development/release plan",
+    "difficulty": "Competitive",
+    "project_match": "Standalone Aura Genesis Protocol game in Unity",
+    "why_relevant": "Possible only as a playable commercial game; broad Aura platform, research or training development is not the funded project.",
+    "risks": "Playable build and timeline not verified. Do not upload confidential material or assume eligibility.",
+    "confidence": "Partial source check",
+    "verify": "Terms confirm dates and award; no submission or project readiness check.",
+    "scores": {
+      "elig": 3,
+      "value": 4,
+      "align": 4,
+      "early": 1,
+      "infra": 3,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Standalone Aura Genesis Protocol game in Unity",
+      "framing": "Present a playable standalone digital game with its own audience and release plan.",
+      "next_step": "Review the actual Unity build and obligations before deciding whether to apply."
+    },
+    "verification": {
+      "checked_on": "2026-11-23",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "equity",
+        "other_benefits",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "requires_local",
+        "ip_conditions",
+        "matching_required"
+      ],
+      "notes": "Terms confirm dates and award; no submission or project readiness check.",
+      "sources": [
+        {
+          "url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "screen-australia-games-feb-2027",
+    "name": "Screen Australia digital games funds: February 2027 round",
+    "org": "Screen Australia",
+    "country": "Australia",
+    "city_region": "Australia",
+    "source_url": "https://www.screenaustralia.gov.au/funding-deadlines/",
+    "status": "Announced; both streams open 14 December",
+    "status_class": "soon",
+    "category": "H",
+    "opens": "2026-12-14; opening time not stated",
+    "closes": "2027-02-25 at 17:00 AEDT (16:00 Brisbane)",
+    "recurring": true,
+    "eligibility": "Emerging: eligible Australian individual or company, project budget no more than A$500,000. Production: eligible incorporated Australian company. One application across the two funds in this round.",
+    "au_eligible": "Australian routes differ by fund",
+    "requires_local": "Check applicant residency and Australian production requirements by stream",
+    "stage": "Emerging: prototype or micro-scale release, beyond ideas only. Production: playable early prototype.",
+    "themes": [
+      "creative-tech",
+      "xr-spatial",
+      "immersive-media"
+    ],
+    "funding_amount": "Emerging up to A$30,000; Production up to A$100,000",
+    "funding_currency": "AUD",
+    "support_type": "Competitive game development funding",
+    "equity": "Grant funding; check funding agreement",
+    "other_benefits": "No dedicated facility or hardware package verified",
+    "ip_conditions": "Check chain of title, Screen Australia agreement and any applicable reporting terms.",
+    "matching_required": "Not independently verified across both funds",
+    "key_documents": "See each fund for application documents and build requirements",
+    "difficulty": "Competitive",
+    "project_match": "Standalone digital Aura Genesis Protocol game",
+    "why_relevant": "A discrete public digital game may fit. Digital VR can qualify in Emerging if other gates are met.",
+    "risks": "Hybrid physical/digital, teaching-first, business/training, middleware or research-tied proposals are not substitutes for an eligible game. Read precise exclusions.",
+    "confidence": "Partial source check",
+    "verify": "Official deadlines and stream pages were checked; no project readiness or contract determination.",
+    "scores": {
+      "elig": 3,
+      "value": 4,
+      "align": 4,
+      "early": 3,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Standalone digital Aura Genesis Protocol game",
+      "framing": "Develop the standalone playable game on its own merits.",
+      "next_step": "Compare the two streams against the actual build, entity and audience before choosing one."
+    },
+    "verification": {
+      "checked_on": "2026-11-23",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "equity",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "opens",
+        "requires_local",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "notes": "Official deadlines and stream pages were checked; no project readiness or contract determination.",
+      "sources": [
+        {
+          "url": "https://www.screenaustralia.gov.au/funding-deadlines/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        },
+        {
+          "url": "https://www.screenaustralia.gov.au/fund/emerging-gamemakers-fund-2/",
+          "checked_on": "2026-11-23",
+          "access": "read"
+        },
+        {
+          "url": "https://www.screenaustralia.gov.au/fund/games-production-fund/",
+          "checked_on": "2026-11-23",
           "access": "read"
         }
       ]
