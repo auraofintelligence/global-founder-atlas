@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-11-23",
+  "checked_on": "2026-11-26",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 71,
-  "active_programmes": 66,
+  "programmes_after": 73,
+  "active_programmes": 68,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -26,7 +26,9 @@
     "dementia-australia-community-2026-27",
     "amcrc-starter",
     "unity-fellowship-2026",
-    "screen-australia-games-feb-2027"
+    "screen-australia-games-feb-2027",
+    "anat-map-mima-2027",
+    "queensland-ready-to-launch-2026"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -44,7 +46,8 @@
     "innovate-uk-efficient-ai-phase-1-november-2026",
     "mozilla-human-scale-ai-november-2026",
     "hiig-impact-ai-fellowship-2027",
-    "traces-art-science-pilot-2027"
+    "traces-art-science-pilot-2027",
+    "startup-chile-big-13"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
@@ -56,27 +59,17 @@
   "scope": "All existing deadline fields screened; targeted official-source review. Not a full verification of programmes, links, agreements or applicant eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "dementia-australia-community-2026-27",
-    "amcrc-starter",
-    "unity-fellowship-2026",
-    "screen-australia-games-feb-2027"
+    "anat-map-mima-2027",
+    "queensland-ready-to-launch-2026"
   ],
   "latest_archived_round_ids": [
-    "gef-png-op8-2026",
-    "innovate-uk-efficient-ai-phase-1-november-2026",
-    "mozilla-human-scale-ai-november-2026",
-    "hiig-impact-ai-fellowship-2027",
-    "traces-art-science-pilot-2027"
+    "startup-chile-big-13"
   ],
   "reviewed_ids": [
-    "gef-sgp",
-    "innovate-uk-efficient-ai-2026",
-    "mozilla-technology-fund",
-    "hiig-impact-ai-2027",
-    "traces-art-science",
-    "dementia-australia-community-2026-27",
-    "amcrc-starter",
-    "unity-fellowship-2026",
-    "screen-australia-games-feb-2027"
+    "startup-chile",
+    "frrr-prepare-recover",
+    "natgeo-grants",
+    "anat-map-mima-2027",
+    "queensland-ready-to-launch-2026"
   ]
 }

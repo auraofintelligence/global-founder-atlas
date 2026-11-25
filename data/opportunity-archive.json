@@ -2442,6 +2442,239 @@
           ]
         }
       }
+    },
+    {
+      "id": "startup-chile-big-13",
+      "programme_id": "startup-chile",
+      "round_name": "Start-Up Chile BIG 13 (Build, Ignite and Growth)",
+      "closed_on": "2026-11-24 13:00 GMT-3",
+      "archived_on": "2026-11-26",
+      "reason": "Official common deadline elapsed at 02:00 Brisbane on 25 November. CORFO Build and Growth show applications closed. The recurring programme remains listed between rounds.",
+      "snapshot_commit": "5e61beac8a19de655efb91a5e1a9a3ef0e36aec5",
+      "sources": [
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-growth-13/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://startupchile.org/en/apply/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "startup-chile",
+        "name": "Start-Up Chile",
+        "org": "CORFO (Chilean Economic Development Agency)",
+        "country": "Chile",
+        "city_region": "Santiago",
+        "source_url": "https://startupchile.org/en/apply/",
+        "status": "BIG 13 applications open; current CORFO call and November reference terms reviewed",
+        "status_class": "open",
+        "category": "D",
+        "opens": "2026-11-03 at 13:00 Chile time (GMT-3)",
+        "closes": "2026-11-24 at 13:00 GMT-3 (2026-11-25 at 02:00 Brisbane AEST)",
+        "recurring": true,
+        "eligibility": "Global technology founders aged 18+ or qualifying Chilean companies; track-specific commercial-age and sales gates apply. Official call summary and consolidated terms differ on the individual/foreign-company wording; resolve before relying on personal eligibility.",
+        "au_eligible": "Foreign founders accepted; Australian applicants remain subject to track and individual/company conditions, not nationality alone.",
+        "requires_local": "Team leader must work in Chile throughout project execution with exclusive dedication; incorporation and formalisation requirements depend on track and applicant.",
+        "stage": "Build: validated idea/early prototype, under one year commercial development. Ignite: MVP and under three years. Growth: prior 12-month sales of 2,400-25,000 UF.",
+        "themes": [
+          "ai-assistants",
+          "civic-tech",
+          "climate",
+          "health",
+          "generative-ai",
+          "iot"
+        ],
+        "funding_amount": "Build up to CLP15m; Ignite up to CLP30m plus possible CLP20m extension; Growth up to CLP75m. November CORFO guidance supersedes the English Ignite CLP25m headline.",
+        "funding_currency": "CLP",
+        "support_type": "Grant (equity-free)",
+        "equity": "Equity-free programme",
+        "other_benefits": "Work visa support, soft-landing, mentor network, Latin American market access",
+        "ip_conditions": "November reference terms assign results to beneficiary/participants as agreed, with publicity duties. Signed governing resolutions and final agreement still require review; no licence change authorised.",
+        "matching_required": "Applicant share: Build at least 10%; Ignite 20% (10% for qualifying female leader); Growth 50% (40% for qualifying female leader). Reference terms permit cash and valued existing contributions; confirm accepted budget.",
+        "key_documents": "One BIG 13 track only; application, technology/market evidence, budget and track-specific video material. Final checklist and legal declarations require review.",
+        "difficulty": "Moderate",
+        "project_match": "Aura assistants, civic-tech, climate/island systems",
+        "why_relevant": "An equity-free international development route for an Aura prototype or adaptable civic-technology venture, if a genuine Chile-based work programme and applicant conditions fit. Not remote funding for an Australian-only pilot.",
+        "risks": "Chile-based exclusive work and co-financing required. November compilation is expressly non-official reference text; resolutions prevail. Applicant wording differs between call summary and compilation. No eligible entity or relocation commitment assumed.",
+        "confidence": "Partial source check",
+        "verify": "Compare current governing resolutions with the November compilation, resolve applicant wording, and check track-specific formalisation, IP and budget before applying.",
+        "scores": {
+          "elig": 5,
+          "value": 4,
+          "align": 4,
+          "early": 4,
+          "infra": 4,
+          "ip": 3,
+          "reloc": 2,
+          "cred": 4
+        },
+        "pitch": {
+          "project": "Aura personal AI or a decentralised civic infrastructure prototype",
+          "framing": "A working prototype with a clear Latin American public-sector or community use case.",
+          "next_step": "Choose the track supported by actual prototype evidence, then verify current BIG 13 terms and the Chile-based delivery plan before the 24 November deadline."
+        },
+        "verification": {
+          "checked_on": "2026-11-12",
+          "result": "partial",
+          "confirmed_fields": [
+            "closes",
+            "equity",
+            "funding_amount",
+            "matching_required",
+            "opens",
+            "other_benefits",
+            "requires_local",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "au_eligible",
+            "eligibility",
+            "ip_conditions",
+            "key_documents"
+          ],
+          "notes": "Current CORFO Build, Ignite and Growth pages and November 2026 consolidated reference terms now readable. Ignite amount and contribution conditions corrected; one-track restriction confirmed. Compilation expressly defers to resolutions 1457/2025 and 1411/2026, which were not independently reviewed. Public summary and compilation differ on individual/foreign-company wording. Detailed legal eligibility, IP and final documents remain unverified.",
+          "sources": [
+            {
+              "url": "https://startupchile.org/",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/en/apply/",
+              "checked_on": "2026-11-05",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/en/apply/build/",
+              "checked_on": "2026-11-05",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/en/apply/ignite/",
+              "checked_on": "2026-11-05",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/en/apply/growth/",
+              "checked_on": "2026-11-05",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/content/uploads/terms-conditions-big-11.pdf",
+              "checked_on": "2026-11-05",
+              "access": "read; prior round reference only"
+            },
+            {
+              "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+              "checked_on": "2026-11-05",
+              "access": "official search excerpt read; direct page inaccessible"
+            },
+            {
+              "url": "https://startupchile.org/en/apply/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-ignite-13/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-growth-13/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/en/blog/65139-2/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://startupchile.org/content/uploads/bases-start-up-chile-refundido-no-oficial-nov-2026.pdf",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-11-05",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "opens",
+              "closes",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "equity",
+              "other_benefits"
+            ],
+            "unverified_fields": [
+              "au_eligible",
+              "eligibility",
+              "ip_conditions",
+              "key_documents",
+              "matching_required",
+              "requires_local"
+            ],
+            "notes": "BIG 13 opening/deadline resolved using official application page and CORFO indexed Build 13 notice. Track pages advertise CLP grants and maturity gates; English terms still link to BIG 11 (October 2025), not verified BIG 13 contracts. No automatic Australian eligibility, remote participation, full-cost funding or IP promise is inferred. CORFO direct page retrieval failed after its official search excerpt was read.",
+            "sources": [
+              {
+                "url": "https://startupchile.org/",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              },
+              {
+                "url": "https://startupchile.org/en/apply/",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://startupchile.org/en/apply/build/",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://startupchile.org/en/apply/ignite/",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://startupchile.org/en/apply/growth/",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://startupchile.org/content/uploads/terms-conditions-big-11.pdf",
+                "checked_on": "2026-11-05",
+                "access": "read; prior round reference only"
+              },
+              {
+                "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+                "checked_on": "2026-11-05",
+                "access": "official search excerpt read; direct page inaccessible"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

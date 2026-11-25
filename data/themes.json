@@ -149,7 +149,8 @@
         "frrr-prepare-recover",
         "awesome-foundation",
         "stronger-communities-round-10",
-        "redland-community-support"
+        "redland-community-support",
+        "queensland-ready-to-launch-2026"
       ],
       "stage": "Public planning pages and pitch material. No operational kiosk network, venue agreement or emergency-warning service is established.",
       "funding_types": [
@@ -209,7 +210,7 @@
       "title": "Best creative and immersive-media",
       "blurb": "Immersive storytelling, the Infinity Engine music-visuals pipeline, cultural archives and festivals.",
       "themes": ["film-music", "immersive-media", "creative-tech", "museums-archives", "xr-spatial"],
-      "ids": ["epic-megagrants", "natgeo-grants", "sundance-institute", "immersive-festival-labs", "french-tech-ticket", "traces-art-science"]
+      "ids": ["epic-megagrants", "natgeo-grants", "sundance-institute", "immersive-festival-labs", "french-tech-ticket", "traces-art-science", "anat-map-mima-2027"]
     },
     {
       "key": "gajra",
@@ -223,7 +224,7 @@
       "title": "Could fund an on-island Minjerribah pilot",
       "blurb": "Programs that could support a pilot or research facility on North Stradbroke Island / Minjerribah through a community-led, culturally appropriate vehicle.",
       "themes": ["island-biosecurity", "environment-monitoring", "indigenous", "climate"],
-      "ids": ["stronger-communities-round-10", "redland-community-support", "frrr-prepare-recover", "natgeo-grants", "earthshot-prize", "xprize"]
+      "ids": ["stronger-communities-round-10", "redland-community-support", "frrr-prepare-recover", "natgeo-grants", "earthshot-prize", "xprize", "queensland-ready-to-launch-2026"]
     }
   ]
 }

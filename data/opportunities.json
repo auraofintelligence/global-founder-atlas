@@ -59,16 +59,16 @@
     "country": "Chile",
     "city_region": "Santiago",
     "source_url": "https://startupchile.org/en/apply/",
-    "status": "BIG 13 applications open; current CORFO call and November reference terms reviewed",
-    "status_class": "open",
+    "status": "BIG 13 closed; recurring programme retained, next intake not confirmed",
+    "status_class": "recurring",
     "category": "D",
-    "opens": "2026-11-03 at 13:00 Chile time (GMT-3)",
-    "closes": "2026-11-24 at 13:00 GMT-3 (2026-11-25 at 02:00 Brisbane AEST)",
+    "opens": "Next intake not announced on the sources checked",
+    "closes": "BIG 13 closed 2026-11-24 at 13:00 GMT-3 (2026-11-25 at 02:00 Brisbane AEST). No next cutoff verified.",
     "recurring": true,
     "eligibility": "Global technology founders aged 18+ or qualifying Chilean companies; track-specific commercial-age and sales gates apply. Official call summary and consolidated terms differ on the individual/foreign-company wording; resolve before relying on personal eligibility.",
     "au_eligible": "Foreign founders accepted; Australian applicants remain subject to track and individual/company conditions, not nationality alone.",
     "requires_local": "Team leader must work in Chile throughout project execution with exclusive dedication; incorporation and formalisation requirements depend on track and applicant.",
-    "stage": "Build: validated idea/early prototype, under one year commercial development. Ignite: MVP and under three years. Growth: prior 12-month sales of 2,400-25,000 UF.",
+    "stage": "BIG 13 reference only: Build: validated idea/early prototype, under one year commercial development. Ignite: MVP and under three years. Growth: prior 12-month sales of 2,400-25,000 UF.",
     "themes": [
       "ai-assistants",
       "civic-tech",
@@ -77,20 +77,20 @@
       "generative-ai",
       "iot"
     ],
-    "funding_amount": "Build up to CLP15m; Ignite up to CLP30m plus possible CLP20m extension; Growth up to CLP75m. November CORFO guidance supersedes the English Ignite CLP25m headline.",
+    "funding_amount": "BIG 13 reference only: Build up to CLP15m; Ignite up to CLP30m plus possible CLP20m extension; Growth up to CLP75m. November CORFO guidance supersedes the English Ignite CLP25m headline.",
     "funding_currency": "CLP",
     "support_type": "Grant (equity-free)",
     "equity": "Equity-free programme",
     "other_benefits": "Work visa support, soft-landing, mentor network, Latin American market access",
-    "ip_conditions": "November reference terms assign results to beneficiary/participants as agreed, with publicity duties. Signed governing resolutions and final agreement still require review; no licence change authorised.",
-    "matching_required": "Applicant share: Build at least 10%; Ignite 20% (10% for qualifying female leader); Growth 50% (40% for qualifying female leader). Reference terms permit cash and valued existing contributions; confirm accepted budget.",
-    "key_documents": "One BIG 13 track only; application, technology/market evidence, budget and track-specific video material. Final checklist and legal declarations require review.",
+    "ip_conditions": "BIG 13 reference only: November reference terms assign results to beneficiary/participants as agreed, with publicity duties. Signed governing resolutions and final agreement still require review; no licence change authorised.",
+    "matching_required": "BIG 13 reference only: Applicant share: Build at least 10%; Ignite 20% (10% for qualifying female leader); Growth 50% (40% for qualifying female leader). Reference terms permit cash and valued existing contributions; confirm accepted budget.",
+    "key_documents": "BIG 13 reference only: One BIG 13 track only; application, technology/market evidence, budget and track-specific video material. Final checklist and legal declarations require review.",
     "difficulty": "Moderate",
     "project_match": "Aura assistants, civic-tech, climate/island systems",
     "why_relevant": "An equity-free international development route for an Aura prototype or adaptable civic-technology venture, if a genuine Chile-based work programme and applicant conditions fit. Not remote funding for an Australian-only pilot.",
     "risks": "Chile-based exclusive work and co-financing required. November compilation is expressly non-official reference text; resolutions prevail. Applicant wording differs between call summary and compilation. No eligible entity or relocation commitment assumed.",
     "confidence": "Partial source check",
-    "verify": "Compare current governing resolutions with the November compilation, resolve applicant wording, and check track-specific formalisation, IP and budget before applying.",
+    "verify": "BIG 13 is closed. Prior track figures and terms are historical; recheck next-call rules, applicant structure and contract.",
     "scores": {
       "elig": 5,
       "value": 4,
@@ -104,31 +104,46 @@
     "pitch": {
       "project": "Aura personal AI or a decentralised civic infrastructure prototype",
       "framing": "A working prototype with a clear Latin American public-sector or community use case.",
-      "next_step": "Choose the track supported by actual prototype evidence, then verify current BIG 13 terms and the Chile-based delivery plan before the 24 November deadline."
+      "next_step": "Await the next official call and recheck track eligibility, relocation and matching commitments."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-11-26",
       "result": "partial",
       "confirmed_fields": [
         "closes",
+        "status"
+      ],
+      "unverified_fields": [
+        "au_eligible",
+        "eligibility",
         "equity",
         "funding_amount",
+        "ip_conditions",
+        "key_documents",
         "matching_required",
         "opens",
         "other_benefits",
         "requires_local",
         "stage",
-        "status",
         "support_type"
       ],
-      "unverified_fields": [
-        "au_eligible",
-        "eligibility",
-        "ip_conditions",
-        "key_documents"
-      ],
-      "notes": "Current CORFO Build, Ignite and Growth pages and November 2026 consolidated reference terms now readable. Ignite amount and contribution conditions corrected; one-track restriction confirmed. Compilation expressly defers to resolutions 1457/2025 and 1411/2026, which were not independently reviewed. Public summary and compilation differ on individual/foreign-company wording. Detailed legal eligibility, IP and final documents remain unverified.",
+      "notes": "CORFO Build and Growth show closed and the programme application page gives the elapsed common BIG 13 cutoff despite retaining open banner copy. Ignite direct page timed out. Prior legal and track terms remain in the archived snapshot.",
       "sources": [
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-build-13/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-growth-13/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://startupchile.org/en/apply/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
         {
           "url": "https://startupchile.org/",
           "checked_on": "2026-10-18",
@@ -193,6 +208,11 @@
           "url": "https://startupchile.org/content/uploads/bases-start-up-chile-refundido-no-oficial-nov-2026.pdf",
           "checked_on": "2026-11-12",
           "access": "read"
+        },
+        {
+          "url": "https://www.corfo.gob.cl/sites/cpp/convocatoria/start-up-chile-ignite-13/",
+          "checked_on": "2026-11-26",
+          "access": "direct page timed out on this check"
         }
       ]
     },
@@ -6881,6 +6901,196 @@
           "url": "https://www.screenaustralia.gov.au/fund/games-production-fund/",
           "checked_on": "2026-11-23",
           "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "anat-map-mima-2027",
+    "name": "2027 ANAT + MAP mima Residency & Commission",
+    "org": "ANAT and Lake Macquarie City Council",
+    "country": "Australia",
+    "city_region": "Lake Macquarie, NSW",
+    "source_url": "https://www.anat.org.au/program/2027-anat-map-mima-residency-commission/",
+    "status": "Expressions of interest open",
+    "status_class": "open",
+    "category": "H",
+    "opens": "2026-11-12; opening time not stated",
+    "closes": "2027-04-09 at midnight end of day AEST (Brisbane time)",
+    "recurring": false,
+    "eligibility": "Creative individual, group or company proposing an artist-scientist collaboration. National and international applicants; council and ANAT staff excluded.",
+    "au_eligible": "Australian artists and scientists can apply subject to the collaboration and other rules.",
+    "requires_local": "One-week Lake House residency and installation for the MAP mima Cube in NSW; installation 28 August 2027, opening 17 September.",
+    "stage": "Concept EOI with relevant practice evidence. New work or work adapted for the Cube.",
+    "themes": [
+      "film-music",
+      "immersive-media",
+      "creative-tech",
+      "digital-twin"
+    ],
+    "funding_amount": "A$7,500 commission budget plus A$1,000 residency stipend",
+    "funding_currency": "AUD",
+    "support_type": "Immersive artwork commission and residency",
+    "equity": "No equity offer described; review the contract",
+    "other_benefits": "Lake House residency, venue testing and installation support. Commission paid in two instalments at concept approval and installation.",
+    "ip_conditions": "Permanent loan to the Council collection is disclosed. Copyright, reuse, licensing, maintenance and loan terms need contract review.",
+    "matching_required": "No matching percentage verified. Budget all costs including fees, insurance and equipment.",
+    "key_documents": "Contact details, CV up to two pages, relevant work examples and a concept of up to 500 words or an alternative visual submission. Shortlisted teams supply refined concept, budget and schedule.",
+    "difficulty": "Competitive",
+    "project_match": "Infinity Engine immersive storytelling, with a rights-cleared place-based digital twin as a possible subject.",
+    "why_relevant": "A venue-specific projection and sound piece could draw on an existing audiovisual practice, paired with a scientist. Not funding for kiosk installation, pressure hardware or a clinical study.",
+    "risks": "No collaborating scientist, source-media rights, cultural permissions, travel budget or technical delivery readiness assumed.",
+    "confidence": "Partial source check",
+    "verify": "Official call, EOI page, form preview and Council portal deadline reviewed. Full commission and loan agreements not verified.",
+    "scores": {
+      "elig": 4,
+      "value": 3,
+      "align": 4,
+      "early": 3,
+      "infra": 4,
+      "ip": 1,
+      "reloc": 4,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "An immersive place-based artwork for the Cube",
+      "framing": "Distinguish documented place and observations from illustration.",
+      "next_step": "Find a willing scientist and check source rights, permanent loan terms and all-in costs."
+    },
+    "verification": {
+      "checked_on": "2026-11-26",
+      "result": "partial",
+      "confirmed_fields": [
+        "au_eligible",
+        "closes",
+        "eligibility",
+        "funding_amount",
+        "key_documents",
+        "opens",
+        "other_benefits",
+        "requires_local",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "matching_required"
+      ],
+      "notes": "Official call, EOI page, form preview and Council portal deadline reviewed. Full commission and loan agreements not verified.",
+      "sources": [
+        {
+          "url": "https://www.anat.org.au/program/2027-anat-map-mima-residency-commission/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://lakemac.smartygrants.com.au/ANAT-residency-2027",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://lakemac.smartygrants.com.au/ANAT-residency-2027/462172/download.pdf",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://lakemac.smartygrants.com.au/",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "queensland-ready-to-launch-2026",
+    "name": "Queensland Ready to Launch Fund: Round 1",
+    "org": "Social Impact Hub Foundation for Queensland Government",
+    "country": "Australia",
+    "city_region": "Social outcomes for Queenslanders",
+    "source_url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+    "status": "Expressions of interest open",
+    "status_class": "open",
+    "category": "G",
+    "opens": "2026-11-19; opening time not stated",
+    "closes": "2026-12-18 at 17:00 AEST (Brisbane time)",
+    "recurring": false,
+    "eligibility": "Early-stage impact-driven organisations with a core eligible Queensland social outcome and innovation or technology focus. Eligible structures include co-operatives, companies and sole traders with an incorporation plan. Genuine social enterprise evidence is required for relevant structures.",
+    "au_eligible": "Australian structures can apply where all six programme criteria are met; physical Queensland headquarters are not essential.",
+    "requires_local": "Queenslanders must be a target beneficiary group of the business model and social impact.",
+    "stage": "Early-stage model with credible plan for sustainable revenue and repayment; stage gates after the EOI.",
+    "themes": [
+      "smart-communities",
+      "disaster-resilience",
+      "sustainable-dev"
+    ],
+    "funding_amount": "A$50,000 at zero interest, repayable, plus A$50,000 in capability support (not cash)",
+    "funding_currency": "AUD",
+    "support_type": "Repayable grant and advisory support, not a non-repayable grant",
+    "equity": "No equity purchase described; repayment still required and agreement not reviewed",
+    "other_benefits": "Diagnostic and financial modelling support, then tailored advisory support if invited through the gates.",
+    "ip_conditions": "Grant agreement and IP or disclosure obligations not independently verified.",
+    "matching_required": "No applicant match percentage verified. Repayment generally begins after one year and is due within three years on agreed terms.",
+    "key_documents": "EOI setting out core purpose, Queensland impact, enterprise structure, stage, and technology or innovation. Financial model and readiness diagnostic at later stages.",
+    "difficulty": "Competitive",
+    "project_match": "Conditional pathway for a trading, place-based Straddie Disaster Kiosks service.",
+    "why_relevant": "A local social enterprise could test a buyer-funded installation and maintenance model if it delivers measurable public benefit and can repay from earned revenue. Not a straightforward capital grant for a free public display.",
+    "risks": "No trading entity, eligible venue, customer, impact outcome, or repayment capacity confirmed. Capability support is valued services and the cash is repayable.",
+    "confidence": "Partial source check",
+    "verify": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 4,
+      "early": 3,
+      "infra": 3,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Community noticeboard and resilience service",
+      "framing": "Define who benefits, who buys the service and who maintains it.",
+      "next_step": "Test an actual buyer and a three-year repayment case before treating this as finance."
+    },
+    "verification": {
+      "checked_on": "2026-11-26",
+      "result": "partial",
+      "confirmed_fields": [
+        "au_eligible",
+        "closes",
+        "eligibility",
+        "funding_amount",
+        "key_documents",
+        "opens",
+        "other_benefits",
+        "requires_local",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "matching_required"
+      ],
+      "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified.",
+      "sources": [
+        {
+          "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://static1.squarespace.com/static/5f1a5be573ad9470f2ad8b29/t/6afbf69a492e7613521bbb0f/1794897562894/Ready%2Bto%2BLaunch%2BFund_Guidelines.pdf",
+          "checked_on": "2026-11-26",
+          "access": "read"
+        },
+        {
+          "url": "https://sih.grantplatform.com/",
+          "checked_on": "2026-11-26",
+          "access": "landing page read; authenticated application not tested"
         }
       ]
     }
