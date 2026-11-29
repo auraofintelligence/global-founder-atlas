@@ -5102,7 +5102,7 @@
       "next_step": "Check community lead, eligible location and auspice."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-11-30",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -5122,16 +5122,11 @@
         "matching_required",
         "other_benefits"
       ],
-      "notes": "Round 31 terms unchanged. Round 32 now announced: opens 4 December, closes 16 March, funding announced June 2027. No precise Round 32 cutoff inferred. Grant agreement, kiosk expenditure/ownership and specific Minjerribah location eligibility remain unresolved.",
+      "notes": "FRRR still publishes Round 31 closing 3 December at 17:00 AEDT, and separately lists Round 32 for 4 December to 16 March with June decisions and no closing time. Minjerribah, kiosk costs and asset ownership still need confirmation.",
       "sources": [
         {
           "url": "https://frrr.org.au/funding/src-prepare-recover/",
-          "checked_on": "2026-10-19",
-          "access": "read"
-        },
-        {
-          "url": "https://frrr.org.au/funding/src-prepare-recover/",
-          "checked_on": "2026-11-12",
+          "checked_on": "2026-11-30",
           "access": "read"
         }
       ]
@@ -5163,6 +5158,41 @@
           {
             "url": "https://frrr.org.au/funding/src-prepare-recover/",
             "checked_on": "2026-10-19",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-12",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "equity",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits"
+        ],
+        "notes": "Round 31 terms unchanged. Round 32 now announced: opens 4 December, closes 16 March, funding announced June 2027. No precise Round 32 cutoff inferred. Grant agreement, kiosk expenditure/ownership and specific Minjerribah location eligibility remain unresolved.",
+        "sources": [
+          {
+            "url": "https://frrr.org.au/funding/src-prepare-recover/",
+            "checked_on": "2026-10-19",
+            "access": "read"
+          },
+          {
+            "url": "https://frrr.org.au/funding/src-prepare-recover/",
+            "checked_on": "2026-11-12",
             "access": "read"
           }
         ]
@@ -6569,8 +6599,8 @@
     "country": "Australia",
     "city_region": "Australia",
     "source_url": "https://www.dementia.org.au/get-involved/dementia-friendly-communities/community-engagement-program-grants",
-    "status": "Announced; opens 27 November",
-    "status_class": "soon",
+    "status": "Open from 27 November; application form linked by Dementia Australia",
+    "status_class": "open",
     "category": "G",
     "opens": "2026-11-27; opening time not stated",
     "closes": "2027-01-08 at 17:00 AWST (19:00 Brisbane)",
@@ -6614,7 +6644,7 @@
       "next_step": "If wanted locally, review the guide with a consenting community-led group and verify the payee and allowable expenses."
     },
     "verification": {
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-11-30",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -6634,20 +6664,57 @@
         "matching_required",
         "other_benefits"
       ],
-      "notes": "Published programme matched to a community programme only. Confirm independent working-group eligibility and award terms before committing.",
+      "notes": "Official 2026-27 programme page now links the application form and confirms the dates and amount. The form was not submitted. Eligibility constraints and community participation focus remain.",
       "sources": [
         {
           "url": "https://www.dementia.org.au/get-involved/dementia-friendly-communities/community-engagement-program-grants",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "access": "read"
         },
         {
           "url": "https://www.dementia.org.au/sites/default/files/2026-11/181126_Application%20Guide_26-27.pdf",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-11-23",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "equity",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits"
+        ],
+        "notes": "Published programme matched to a community programme only. Confirm independent working-group eligibility and award terms before committing.",
+        "sources": [
+          {
+            "url": "https://www.dementia.org.au/get-involved/dementia-friendly-communities/community-engagement-program-grants",
+            "checked_on": "2026-11-23",
+            "access": "read"
+          },
+          {
+            "url": "https://www.dementia.org.au/sites/default/files/2026-11/181126_Application%20Guide_26-27.pdf",
+            "checked_on": "2026-11-23",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "amcrc-starter",
@@ -7091,6 +7158,113 @@
           "url": "https://sih.grantplatform.com/",
           "checked_on": "2026-11-26",
           "access": "landing page read; authenticated application not tested"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dfat-caar-2026-27",
+    "name": "Council for Australian-Arab Relations 2026-27",
+    "org": "Department of Foreign Affairs and Trade",
+    "country": "Australia / Middle East and North Africa",
+    "city_region": "Australia and eligible MENA countries, including Oman",
+    "source_url": "https://dfat.smartygrants.com.au/caar2026-27",
+    "status": "Open; lead applicant eligibility unresolved",
+    "status_class": "open",
+    "category": "H",
+    "opens": "2026-11-26 at 09:00 AEDT (08:00 Brisbane)",
+    "closes": "2027-01-06 at 23:00 AEDT (22:00 Brisbane) per DFAT page and portal; PDF cover says AEST. Work to the earlier deadline.",
+    "recurring": true,
+    "eligibility": "PDF sections 4.1-4.2 list ABN, GST, Australian bank account, legal entity and specific Indigenous organisation criteria and exclude individuals and overseas organisations. The form separately offers an Australian individual route. Do not assume either applicant type is accepted.",
+    "au_eligible": "Conditional only. Confirm a specific Australian lead against the current rules; citizenship alone does not establish eligibility.",
+    "requires_local": "Reciprocal Australia-MENA public diplomacy activity in eligible locations; no permanent relocation assumed.",
+    "stage": "Defined project for one priority sector, delivered between 1 May 2027 and 30 April 2028.",
+    "themes": [
+      "film-music",
+      "immersive-media",
+      "creative-tech"
+    ],
+    "funding_amount": "A$50,000 to A$100,000; up to A$440,000 programme pool",
+    "funding_currency": "AUD",
+    "support_type": "Competitive public diplomacy project grant",
+    "equity": "Project grant, no equity investment offered; agreement not reviewed.",
+    "other_benefits": "No standard facilities or advisory package verified.",
+    "ip_conditions": "Grant agreement and film, screening, music and translation rights require separate review.",
+    "matching_required": "Co-contributions permitted under PDF section 3.1; confirm any cost-sharing terms.",
+    "key_documents": "Project and communications plan, budget, evidence of genuine partners and supporting letters, including referee letters.",
+    "difficulty": "Competitive; eligibility and delivery partners are gates",
+    "project_match": "Infinity Engine: reciprocal Australian-Omani short-film screenings and artist discussion using rights-cleared material.",
+    "why_relevant": "The cultural-exchange priority can support a public, two-way activity. Equipment purchase, infrastructure buildout and commercially viable activities are excluded.",
+    "risks": "No eligible lead, Omani partner, rights clearance or venue verified. The portal text links to a prior-year guideline; use the current DFAT page and PDF.",
+    "confidence": "Partial source check; conflicting eligibility",
+    "verify": "Resolve the conflict about eligible lead entities and apply to the earlier portal deadline only if eligible. Review agreement and permissions.",
+    "scores": {
+      "elig": 1,
+      "value": 4,
+      "align": 4,
+      "early": 2,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 4,
+      "cred": 3
+    },
+    "pitch": {
+      "project": "Reciprocal Australia-Oman short-film exchange",
+      "framing": "Show two-way cultural participation, accessible screenings and named local partners, not capital purchases or an export promotion.",
+      "next_step": "Resolve lead eligibility and identify a willing counterpart and rights-cleared programme before preparing a bid."
+    },
+    "verification": {
+      "checked_on": "2026-11-30",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "notes": "Current DFAT PDF and live round portal checked. PDF cover says AEST while DFAT page and portal agree on AEDT. PDF applicant exclusions conflict with the form. GrantConnect returned HTTP 403; amount and project period verified from PDF.",
+      "sources": [
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
+          "checked_on": "2026-11-30",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dfat.gov.au/sites/default/files/caar-grant-guidelines-2026-27.pdf",
+          "checked_on": "2026-11-30",
+          "access": "read"
+        },
+        {
+          "url": "https://dfat.smartygrants.com.au/caar2026-27",
+          "checked_on": "2026-11-30",
+          "access": "read"
+        },
+        {
+          "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/view",
+          "checked_on": "2026-11-30",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/mena-countries-funding",
+          "checked_on": "2026-11-30",
+          "access": "read"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+          "checked_on": "2026-11-30",
+          "access": "blocked"
         }
       ]
     }
