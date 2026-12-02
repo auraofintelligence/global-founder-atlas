@@ -2675,6 +2675,178 @@
           }
         ]
       }
+    },
+    {
+      "id": "cities-deliver-ai-2026-round-1",
+      "programme_id": "cities-deliver-ai-2026",
+      "round_name": "Cities Deliver AI for Public Services: Round 1 public intake",
+      "closed_on": "2026-11-29 23:59 EST",
+      "archived_on": "2026-12-03",
+      "reason": "Official public intake ended at 14:59 Brisbane on 30 November. The March 2027 stage is by invitation only.",
+      "snapshot_commit": "090dcdeb2a27c1361415dd8160a30535346dcb0e",
+      "sources": [
+        {
+          "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+          "checked_on": "2026-12-03",
+          "access": "read"
+        },
+        {
+          "url": "https://citiesdeliver.rockefellerfoundation.org/",
+          "checked_on": "2026-12-03",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "cities-deliver-ai-2026",
+        "name": "Cities Deliver: AI Solutions for Public Services",
+        "org": "The Rockefeller Foundation and OpenAI Foundation; managed by RF Catalytic Capital",
+        "country": "Global, including Oceania",
+        "city_region": "Qualifying municipal partner required; Minjerribah/Redland eligibility unestablished",
+        "source_url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+        "status": "Open; conditional partnership-development lead, not application-ready",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-10-14",
+        "closes": "Round 1: 2026-11-29 23:59 US Eastern (2026-11-30 14:59 Brisbane); invited Round 2: 2027-03-01 23:59 US Eastern",
+        "recurring": false,
+        "eligibility": "Eligible nonprofit, university, fiscal sponsor, mission-locked corporation or conditionally charitable for-profit, with committed municipal partner. Individuals and government leads excluded. City definition requires 50,000+ population and contiguous dense urban settlement. Updated FAQ broadens geographic examples, but governing Terms retain a stricter city definition; acceptance must be resolved.",
+        "au_eligible": "Oceania expressly included; Australian organisation eligibility remains conditional on legal receipt, organisational and city-partner requirements",
+        "requires_local": "Municipal collaboration required, not US incorporation; no relocation package established",
+        "stage": "Seed: concept ready for first city pilot; Scale: previously piloted with results",
+        "themes": [
+          "civic-tech",
+          "smart-communities",
+          "disaster-resilience",
+          "generative-ai",
+          "climate"
+        ],
+        "funding_amount": "Seed $500,000 to below $1 million; Scale $1-2 million over 24 months, paid 50% initially and 50% at milestone",
+        "funding_currency": "Dollar denomination; currency not explicitly stated in reviewed award passages",
+        "support_type": "Grant plus cohort and technical support",
+        "equity": "None; terms exclude equity, revenue share and royalties",
+        "other_benefits": "Peer learning, conditional technical assistance, networks and convening; no guaranteed follow-on funding",
+        "ip_conditions": "Funded software, models and documentation require acceptable open licensing. Partner agreements determine ownership; funders acquire none. Pre-existing IP and specified sensitive/security material excluded. Application reuse/publicity licence applies; final grant terms govern scope and release.",
+        "matching_required": "Updated FAQ: no matching funds required",
+        "key_documents": "Round 1 eligibility screen, legal-status documentation, proposal, short video and municipal LOI; later budget, financials, biographies, evidence, compliance and municipal MOU; sponsorship agreement if applicable Municipal signatory requires relevant authority expected through mid-2027 to mid-2029.",
+        "difficulty": "High: organisation, municipal demand and delivery capability required",
+        "project_match": "Conditional Straddie Disaster Kiosks AI/software work only; physical equipment purchases prohibited",
+        "why_relevant": "A qualifying municipal AI service could fit, but this is not funding for kiosk hardware, Geode chambers or HBOT. No applicant or partner readiness is established.",
+        "risks": "Physical equipment prohibited; no direct government funding. Transport/traffic/road-safety projects excluded. FAQ and governing Terms differ on city scope and indirect-cost basis; Terms prevail. No eligible lead, Redland acceptance, consent or licence compatibility established.",
+        "confidence": "Primary sources reviewed; applicant and geographic fit conditional",
+        "verify": "Resolve city-definition and indirect-cost discrepancies, eligible lead, partner authority through delivery, licence compatibility, grant currency and final agreement. Revised FAQ read; no partnership-matching service offered.",
+        "scores": {
+          "elig": 2,
+          "value": 5,
+          "align": 3,
+          "early": 4,
+          "infra": 4,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 1
+        },
+        "pitch": {
+          "project": "Straddie Disaster Kiosks, only within a qualifying city-service pilot",
+          "framing": "Trusted accessible public information with a justified AI function and measured community benefit, not invented operational deployment.",
+          "next_step": "Assess municipal definition, legal vehicle and separable open-licensed work package before any application or contact."
+        },
+        "verification": {
+          "checked_on": "2026-11-09",
+          "result": "partial",
+          "confirmed_fields": [
+            "au_eligible",
+            "closes",
+            "eligibility",
+            "equity",
+            "funding_amount",
+            "ip_conditions",
+            "key_documents",
+            "matching_required",
+            "opens",
+            "other_benefits",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "requires_local"
+          ],
+          "notes": "Additional FAQ now published. Physical equipment prohibited, no match, no direct government grants. Expanded geography examples and indirect-cost basis differ from governing Terms, which prevail. Funded improvements require open licensing; background IP excluded. Currency remains unconfirmed. No new eligibility or partnership assumed.",
+          "sources": [
+            {
+              "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            },
+            {
+              "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/11/Cities-Deliver-AI-Solutions-for-Public-Services-Additional-Updated-FAQs-Final.pdf",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            },
+            {
+              "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-11-05",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "equity",
+              "ip_conditions",
+              "key_documents",
+              "other_benefits"
+            ],
+            "unverified_fields": [
+              "requires_local",
+              "matching_required"
+            ],
+            "notes": "Checked 2 November Brisbane / 1 November UTC. No established applicant or partner; project fit inferred. False recurring flag means no repeat round established, not confirmed one-off. FAQ and terms reviewed without submitting or accepting anything. Rechecked before the FAQ revision deadline: publisher specifies 4 November 20:00 EST, equivalent to 5 November 01:00 UTC / 11:00 Brisbane. At this review the deadline remains future; no revised FAQ version verified. City population/contiguity, municipal letter and open-output licensing gates remain. Grant currency still not explicit.",
+            "sources": [
+              {
+                "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+                "checked_on": "2026-11-02",
+                "access": "read"
+              },
+              {
+                "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
+                "checked_on": "2026-11-02",
+                "access": "read"
+              },
+              {
+                "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+                "checked_on": "2026-11-02",
+                "access": "read"
+              },
+              {
+                "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              },
+              {
+                "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
+                "checked_on": "2026-11-05",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

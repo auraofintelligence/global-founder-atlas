@@ -91,6 +91,7 @@
         "digital-twin"
       ],
       "ids": [
+        "genesys-medtech-2026-27",
         "csiro-kick-start",
         "regional-university-industry-collaboration",
         "astera-residency",
@@ -146,6 +147,7 @@
         "civic-tech"
       ],
       "ids": [
+        "queensland-innovation-pathway",
         "frrr-prepare-recover",
         "awesome-foundation",
         "stronger-communities-round-10",
@@ -224,7 +226,7 @@
       "title": "Could fund an on-island Minjerribah pilot",
       "blurb": "Programs that could support a pilot or research facility on North Stradbroke Island / Minjerribah through a community-led, culturally appropriate vehicle.",
       "themes": ["island-biosecurity", "environment-monitoring", "indigenous", "climate"],
-      "ids": ["stronger-communities-round-10", "redland-community-support", "frrr-prepare-recover", "natgeo-grants", "earthshot-prize", "xprize", "queensland-ready-to-launch-2026"]
+      "ids": ["queensland-innovation-pathway", "stronger-communities-round-10", "redland-community-support", "frrr-prepare-recover", "natgeo-grants", "earthshot-prize", "xprize", "queensland-ready-to-launch-2026"]
     }
   ]
 }

@@ -3796,11 +3796,11 @@
     "country": "France (global entrants)",
     "city_region": "Paris, with the Summit in Amsterdam",
     "source_url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
-    "status": "Future 2027-cycle deadline advertised, but page also says applications closed; submission availability unresolved",
+    "status": "Revised deadline advertised; page also says applications are closed and portal acceptance could not be verified",
     "status_class": "unknown",
     "category": "I",
     "opens": "2026-09-23",
-    "closes": "Advertised deadline: 2026-11-30 at 23:59 CET (2026-12-01 at 08:59 Brisbane AEST); contradictory intake status",
+    "closes": "Advertised revised deadline: 2027-01-04 at 23:59 CET (2027-01-05 at 08:59 Brisbane); application status unresolved.",
     "recurring": true,
     "eligibility": "Science-based venture; team of at least two; pre-seed through Series D. Research/PhD teams can enter Spinout Breakthroughs before incorporation.",
     "au_eligible": "Yes, open globally",
@@ -3814,10 +3814,10 @@
       "iot",
       "digital-twin"
     ],
-    "funding_amount": "EUR 200,000 equity prize advertised; other awards and conditions need verification",
+    "funding_amount": "EUR 200,000 grand-winner investment, not a cash grant; investment terms unverified",
     "funding_currency": "EUR",
-    "support_type": "Equity prize and deep-tech network access",
-    "equity": "Free application takes no equity; EUR200,000 Grand Prize is equity investment from Deepbright Ventures",
+    "support_type": "Deep-tech competition, matchmaking and possible investment",
+    "equity": "No equity to apply; final investment terms unverified.",
     "other_benefits": "Deep Tech Pioneers network, Investor Day with 300+ VCs, Summit pitch, visibility",
     "ip_conditions": "Current terms unverified; no blanket retained-IP assurance",
     "matching_required": "Investment conditions unverified",
@@ -3827,7 +3827,7 @@
     "why_relevant": "Potential deep-tech network and investment route for a demonstrated Geode engineering innovation or science-grounded Aura component; not non-dilutive grant funding.",
     "risks": "Team and technical-evidence gates; contradictory intake status; investment and IP terms unread. No closure inferred from conflicting page text.",
     "confidence": "Partial source check",
-    "verify": "Resolve actual submission availability and inspect current investment/IP terms.",
+    "verify": "Check actual portal availability and the investment instrument, dilution, IP and attendance terms before treating the prize as non-dilutive.",
     "scores": {
       "elig": 2,
       "value": 1,
@@ -3844,7 +3844,7 @@
       "next_step": "Resolve submission availability and current terms before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-12-03",
       "result": "partial",
       "confirmed_fields": [
         "eligibility",
@@ -3864,17 +3864,17 @@
         "requires_local",
         "status"
       ],
-      "notes": "New official URL confirms exact advertised cutoff, two-person minimum and equity investment. It also displays applications closed beside a future deadline and apply links. Mark window unknown and exclude from executive shortlist, without archiving. Current terms retrieval failed and application portal had no readable text; neither establishes closure.",
+      "notes": "The primary challenge page replaced the November date with a January deadline, displays both closed text and an Apply link, and describes the top award as an investment. The portal does not expose usable text in this check.",
       "sources": [
         {
-          "url": "https://hello-tomorrow.org/global-challenge/",
-          "checked_on": "2026-10-18",
+          "url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
+          "checked_on": "2026-12-03",
           "access": "read"
         },
         {
-          "url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
-          "checked_on": "2026-11-12",
-          "access": "read"
+          "url": "https://apply.hello-tomorrow.org/",
+          "checked_on": "2026-12-03",
+          "access": "limited"
         }
       ]
     },
@@ -6055,11 +6055,11 @@
     "country": "Global, including Oceania",
     "city_region": "Qualifying municipal partner required; Minjerribah/Redland eligibility unestablished",
     "source_url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
-    "status": "Open; conditional partnership-development lead, not application-ready",
-    "status_class": "open",
+    "status": "Round 1 public intake closed; Round 2 is by invitation only",
+    "status_class": "closed",
     "category": "G",
     "opens": "2026-10-14",
-    "closes": "Round 1: 2026-11-29 23:59 US Eastern (2026-11-30 14:59 Brisbane); invited Round 2: 2027-03-01 23:59 US Eastern",
+    "closes": "Round 1 closed 2026-11-29 at 23:59 EST (2026-11-30 at 14:59 Brisbane). Invited Round 2 closes 2027-03-01 at 23:59 EST (2027-03-02 at 14:59 Brisbane).",
     "recurring": false,
     "eligibility": "Eligible nonprofit, university, fiscal sponsor, mission-locked corporation or conditionally charitable for-profit, with committed municipal partner. Individuals and government leads excluded. City definition requires 50,000+ population and contiguous dense urban settlement. Updated FAQ broadens geographic examples, but governing Terms retain a stricter city definition; acceptance must be resolved.",
     "au_eligible": "Oceania expressly included; Australian organisation eligibility remains conditional on legal receipt, organisational and city-partner requirements",
@@ -6099,10 +6099,10 @@
     "pitch": {
       "project": "Straddie Disaster Kiosks, only within a qualifying city-service pilot",
       "framing": "Trusted accessible public information with a justified AI function and measured community benefit, not invented operational deployment.",
-      "next_step": "Assess municipal definition, legal vehicle and separable open-licensed work package before any application or contact."
+      "next_step": "No new public application. Retain the fit as a future reference or follow official instructions only if already invited."
     },
     "verification": {
-      "checked_on": "2026-11-09",
+      "checked_on": "2026-12-03",
       "result": "partial",
       "confirmed_fields": [
         "au_eligible",
@@ -6122,7 +6122,7 @@
       "unverified_fields": [
         "requires_local"
       ],
-      "notes": "Additional FAQ now published. Physical equipment prohibited, no match, no direct government grants. Expanded geography examples and indirect-cost basis differ from governing Terms, which prevail. Funded improvements require open licensing; background IP excluded. Currency remains unconfirmed. No new eligibility or partnership assumed.",
+      "notes": "Official call and portal guidance confirm the end of the public intake and the invitation-only stage. Other terms are carried forward from the previous review.",
       "sources": [
         {
           "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
@@ -6137,6 +6137,16 @@
         {
           "url": "https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf",
           "checked_on": "2026-11-09",
+          "access": "read"
+        },
+        {
+          "url": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+          "checked_on": "2026-12-03",
+          "access": "read"
+        },
+        {
+          "url": "https://citiesdeliver.rockefellerfoundation.org/",
+          "checked_on": "2026-12-03",
           "access": "read"
         }
       ]
@@ -7268,5 +7278,169 @@
         }
       ]
     }
+  },
+  {
+    "id": "queensland-innovation-pathway",
+    "name": "Queensland Government Innovation Pathway",
+    "org": "Queensland Government",
+    "country": "Australia",
+    "city_region": "Queensland",
+    "source_url": "https://www.business.qld.gov.au/running-business/marketing-sales/tendering/supply-queensland-government/innovation-pathway",
+    "status": "Procurement pathway takes effect 1 January 2027; no grant round or live contract advertised",
+    "status_class": "soon",
+    "category": "F",
+    "opens": "2027-01-01",
+    "closes": "No programme-wide closing date or separate application form published",
+    "recurring": true,
+    "eligibility": "Business with fewer than 200 staff and an ABN with a Queensland main business address. An agency or statutory body must identify a defined need and assess the solution as genuinely innovative, feasible and value for money.",
+    "au_eligible": "Yes for qualifying Queensland businesses; buyer acceptance is separate.",
+    "requires_local": "Main business address on the Australian Business Register must be in Queensland.",
+    "stage": "Feasible and ready to implement; a paid pilot is possible if the buyer agrees.",
+    "themes": [
+      "smart-communities",
+      "civic-tech",
+      "iot",
+      "disaster-resilience"
+    ],
+    "funding_amount": "Up to A$1 million including GST in procurement value; not an award amount or budget commitment",
+    "funding_currency": "AUD",
+    "support_type": "Direct procurement route; possible paid pilot",
+    "equity": "Equity not specified; this is procurement, not investment.",
+    "other_benefits": "A route to discuss a pilot or novel use of technology with the relevant buyer.",
+    "ip_conditions": "No universal IP or data-sharing terms published; negotiate and check the proposed contract.",
+    "matching_required": "No grant match applies; commercial costs and liability depend on the contract.",
+    "key_documents": "Outline the need, innovation, benefits, timing, indicative cost, risks, dependencies and supplier capability.",
+    "difficulty": "High",
+    "project_match": "Straddie Disaster Kiosks: a community information and resilience pilot across the island, subject to a Queensland agency need.",
+    "why_relevant": "Potential route for a buyer to test a proposal across Dunwich, Amity Point and Point Lookout without claiming any procurement commitment.",
+    "risks": "No buyer, deployment, data feed, safety or site permissions established. Procurement approvals, probity, accessibility and value for money still apply.",
+    "verify": "Confirm agency ownership, scope, public-display data permissions, fallback operation and contract terms before pricing a live deployment.",
+    "scores": {
+      "elig": 4,
+      "value": 3,
+      "align": 5,
+      "early": 3,
+      "infra": 4,
+      "ip": 2,
+      "reloc": 5,
+      "cred": 3
+    },
+    "pitch": {
+      "project": "Straddie Disaster Kiosks",
+      "framing": "Island-wide public information with accessible screens, clearly labelled simulated disruptions and offline fallback.",
+      "next_step": "Identify the responsible buyer and agree the test, permissions and success measures before any proposal."
+    },
+    "verification": {
+      "checked_on": "2026-12-03",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "other_benefits",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "matching_required"
+      ],
+      "notes": "Official supplier guidance confirms the route, not a particular solicitation, award or contract terms.",
+      "sources": [
+        {
+          "url": "https://www.business.qld.gov.au/running-business/marketing-sales/tendering/supply-queensland-government/innovation-pathway",
+          "checked_on": "2026-12-03",
+          "access": "read"
+        }
+      ]
+    },
+    "confidence": "Partial source check"
+  },
+  {
+    "id": "genesys-medtech-2026-27",
+    "name": "Genesys Medtech Grant 2026/2027",
+    "org": "Genesys Electronics Design",
+    "country": "Australia and New Zealand",
+    "city_region": "Australia and New Zealand",
+    "source_url": "https://www.genesysdesign.com.au/apply-genesys-medtech-grant-2026-2027",
+    "status": "Applications advertised open; portal submission not tested",
+    "status_class": "open",
+    "category": "E",
+    "opens": "2026-11-01",
+    "closes": "2027-01-24; hour and timezone not published on the programme page",
+    "recurring": false,
+    "eligibility": "Australian or New Zealand medtech founders, researchers or startups working on a physical medical device, wearable or device-connected software.",
+    "au_eligible": "Australian applicants are in geographic scope. The proposed Geode is not shown to meet the medtech or readiness criteria.",
+    "requires_local": "Australian or New Zealand applicants; local entity requirement not published in the reviewed page.",
+    "stage": "Existing proof of concept, prototype or preliminary research strengthens the case; a commercialisation and clinical development pathway is expected.",
+    "themes": [
+      "health",
+      "iot"
+    ],
+    "funding_amount": "Up to A$20,000 in engineering services, not cash",
+    "funding_currency": "AUD (in-kind)",
+    "support_type": "Provider-delivered engineering support",
+    "equity": "Not published in the reviewed page.",
+    "other_benefits": "Hardware, embedded systems or connected software engineering, depending on fit.",
+    "ip_conditions": "Background and new IP ownership, confidentiality and deliverable rights are not published.",
+    "matching_required": "Matching or paid follow-on obligations not verified.",
+    "key_documents": "Be ready to explain the technical milestone, healthcare need, market, team and roadmap; full form requirements unverified.",
+    "difficulty": "High",
+    "project_match": "Aura Geode hardware only, and only if a genuine medical-device use case, prototype evidence and an appropriate pathway exist.",
+    "why_relevant": "A narrowly scoped electronics or sensing concept could fit the engineering services; the broader workspace concept and Aura Genesis self-reflection protocol do not qualify on this evidence.",
+    "risks": "No clinical validation, registration or eligibility established. Do not recast a nonmedical workspace as a device solely to fit this programme.",
+    "verify": "Verify the deadline hour and timezone, device-stage fit, applicant structure, IP and any obligations before sharing technical details.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 3,
+      "early": 2,
+      "infra": 4,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "Aura Geode (conditional hardware route only)",
+      "framing": "If independently justified as medtech, define an engineering deliverable with evidence and appropriate oversight.",
+      "next_step": "Resolve device purpose, current readiness and IP terms before considering an application."
+    },
+    "verification": {
+      "checked_on": "2026-12-03",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "other_benefits"
+      ],
+      "unverified_fields": [
+        "requires_local",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "key_documents"
+      ],
+      "notes": "The programme page advertises open and links a form; detailed terms and portal acceptance were not checked.",
+      "sources": [
+        {
+          "url": "https://www.genesysdesign.com.au/apply-genesys-medtech-grant-2026-2027",
+          "checked_on": "2026-12-03",
+          "access": "read"
+        }
+      ]
+    },
+    "confidence": "Partial source check"
   }
 ]
