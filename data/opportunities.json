@@ -5056,12 +5056,12 @@
     "org": "Foundation for Rural & Regional Renewal",
     "country": "Australia",
     "city_region": "Remote, rural and regional communities; specific Minjerribah eligibility unconfirmed",
-    "source_url": "https://frrr.org.au/funding/src-prepare-recover/",
-    "status": "Round 31 open; Round 32 announced",
+    "source_url": "https://frrr.org.au/funding/strengthening-rural-communities-prepare-recover/",
+    "status": "Round 32 open; Round 31 closed",
     "status_class": "open",
     "category": "G",
-    "opens": "Round 31 currently open, original opening date unverified; Round 32 opens 4 December 2026",
-    "closes": "Round 31: 2026-12-03 at 17:00 AEDT (16:00 Brisbane AEST). Round 32: 2027-03-16, exact time/timezone unverified.",
+    "opens": "2026-12-04",
+    "closes": "2027-03-16 at 17:00 AEDT (16:00 Brisbane AEST)",
     "recurring": true,
     "eligibility": "Australian not-for-profit with ABN or incorporation, or eligible auspice; charitable public benefit",
     "au_eligible": "Eligible Australian community organisations; individuals, sole traders and commercial businesses excluded",
@@ -5083,7 +5083,7 @@
     "difficulty": "Moderate",
     "project_match": "Community-led disaster kiosk preparedness and information-sharing pilot",
     "why_relevant": "A potential small pilot route where community priorities, location and applicant fit are established.",
-    "risks": "No applicant or venue assumed. Private benefit, core government functions and activities begun before award are excluded; results expected mid-March 2027.",
+    "risks": "Early June 2027 decisions; do not begin the funded activity before the outcome. No applicant, venue or locality eligibility assumed. Only one SRC stream per organisation this round.",
     "confidence": "Partial source check",
     "verify": "Check Minjerribah location, kiosk expenditure, community ownership and auspice; equipment eligibility is not established",
     "scores": {
@@ -5102,10 +5102,11 @@
       "next_step": "Check community lead, eligible location and auspice."
     },
     "verification": {
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "result": "partial",
       "confirmed_fields": [
         "status",
+        "opens",
         "closes",
         "eligibility",
         "au_eligible",
@@ -5116,17 +5117,16 @@
         "key_documents"
       ],
       "unverified_fields": [
-        "opens",
         "equity",
         "ip_conditions",
         "matching_required",
         "other_benefits"
       ],
-      "notes": "FRRR still publishes Round 31 closing 3 December at 17:00 AEDT, and separately lists Round 32 for 4 December to 16 March with June decisions and no closing time. Minjerribah, kiosk costs and asset ownership still need confirmation.",
+      "notes": "Round 32 status, cutoff and value confirmed on the current FRRR page. Check target locality, equipment budget, ownership and grant terms before committing.",
       "sources": [
         {
-          "url": "https://frrr.org.au/funding/src-prepare-recover/",
-          "checked_on": "2026-11-30",
+          "url": "https://frrr.org.au/funding/strengthening-rural-communities-prepare-recover/",
+          "checked_on": "2026-12-07",
           "access": "read"
         }
       ]
@@ -5193,6 +5193,36 @@
           {
             "url": "https://frrr.org.au/funding/src-prepare-recover/",
             "checked_on": "2026-11-12",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-30",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "equity",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits"
+        ],
+        "notes": "FRRR still publishes Round 31 closing 3 December at 17:00 AEDT, and separately lists Round 32 for 4 December to 16 March with June decisions and no closing time. Minjerribah, kiosk costs and asset ownership still need confirmation.",
+        "sources": [
+          {
+            "url": "https://frrr.org.au/funding/src-prepare-recover/",
+            "checked_on": "2026-11-30",
             "access": "read"
           }
         ]
@@ -7442,5 +7472,92 @@
       ]
     },
     "confidence": "Partial source check"
+  },
+  {
+    "id": "frrr-small-vital",
+    "name": "FRRR Strengthening Rural Communities: Small & Vital",
+    "org": "Foundation for Rural & Regional Renewal",
+    "country": "Australia",
+    "city_region": "Remote, rural and regional communities; specific Minjerribah eligibility unconfirmed",
+    "source_url": "https://frrr.org.au/funding/strengthening-rural-communities-small-vital/",
+    "status": "Round 32 open",
+    "status_class": "open",
+    "category": "G",
+    "opens": "2026-12-04",
+    "closes": "2027-03-16 at 17:00 AEDT (16:00 Brisbane AEST)",
+    "recurring": true,
+    "eligibility": "Australian not-for-profit with ABN or incorporation, or documented eligible auspice where applicable; project benefits the wider community",
+    "au_eligible": "Eligible Australian community organisations; individuals, sole traders and commercial businesses excluded",
+    "requires_local": "Benefit a remote, rural or regional Australian community",
+    "stage": "Community-designed activity not underway before the funding announcement",
+    "themes": [
+      "disaster-resilience",
+      "smart-communities",
+      "sustainable-dev"
+    ],
+    "funding_amount": "Up to A$10,000 Small Grants; up to A$50,000 for eligible targeted Larger Leverage projects",
+    "funding_currency": "AUD",
+    "support_type": "Community grant",
+    "equity": "Grant rather than equity investment; agreement review remains",
+    "other_benefits": "No standard facilities package published",
+    "ip_conditions": "IP and asset ownership conditions not verified",
+    "matching_required": "Cash/in-kind support valued; no fixed mandatory matching percentage published",
+    "key_documents": "Organisation financials, project budget, community support and auspice letter if relevant",
+    "difficulty": "Moderate",
+    "project_match": "Straddie Disaster Kiosks: public information access and adult digital skills",
+    "why_relevant": "Small Grants could support a locally hosted access and learning project. The adult digital skills and online safety focus in Larger Leverage requires genuine learning and support, not just buying or installing screens.",
+    "risks": "Not a direct sole-trader grant. Minjerribah catchment and costs unconfirmed. Only one SRC stream per organisation this round; choose Prepare & Recover instead if disaster resilience is the primary purpose. No spend before grant outcome.",
+    "confidence": "Partial source check",
+    "verify": "Confirm eligible locality, locally led host, full agreement and fit of proposed activities. Use the current Round 32 page and PDF for the 17:00 AEDT deadline, not the older AEST listing.",
+    "scores": {
+      "elig": 2,
+      "value": 3,
+      "align": 4,
+      "early": 3,
+      "infra": 2,
+      "ip": 2,
+      "reloc": 5,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "An island digital access and learning pilot",
+      "framing": "Pair the information screen with accessible, supported practice for adults who need it.",
+      "next_step": "Check eligible catchment and willing local lead before choosing an SRC stream."
+    },
+    "verification": {
+      "checked_on": "2026-12-07",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "other_benefits"
+      ],
+      "notes": "Current Round 32 programme page and guidelines confirm 17:00 AEDT; older Round 31 page announced the later round with conflicting AEST text. No account, portal submission or offer terms verified.",
+      "sources": [
+        {
+          "url": "https://frrr.org.au/funding/strengthening-rural-communities-small-vital/",
+          "checked_on": "2026-12-07",
+          "access": "read"
+        },
+        {
+          "url": "https://frrr.org.au/wp-content/uploads/src-small-vital-program-guidelines.pdf",
+          "checked_on": "2026-12-07",
+          "access": "read"
+        }
+      ]
+    }
   }
 ]

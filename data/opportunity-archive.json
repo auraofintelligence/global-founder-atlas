@@ -2847,6 +2847,176 @@
           }
         ]
       }
+    },
+    {
+      "id": "frrr-prepare-recover-round-31",
+      "programme_id": "frrr-prepare-recover",
+      "round_name": "FRRR Prepare & Recover Round 31",
+      "closed_on": "2026-12-03 17:00 Australia/Melbourne",
+      "archived_on": "2026-12-07",
+      "reason": "Round 31 closed on 3 December at 17:00 AEDT (16:00 Brisbane). FRRR now lists Round 32 open; preserve Round 31 and retain the programme.",
+      "sources": [
+        {
+          "url": "https://frrr.org.au/funding/src-prepare-recover/",
+          "checked_on": "2026-12-07",
+          "access": "read"
+        },
+        {
+          "url": "https://frrr.org.au/funding/strengthening-rural-communities-prepare-recover/",
+          "checked_on": "2026-12-07",
+          "access": "read"
+        }
+      ],
+      "record": {
+        "id": "frrr-prepare-recover",
+        "name": "FRRR Strengthening Rural Communities: Prepare & Recover",
+        "org": "Foundation for Rural & Regional Renewal",
+        "country": "Australia",
+        "city_region": "Remote, rural and regional communities; specific Minjerribah eligibility unconfirmed",
+        "source_url": "https://frrr.org.au/funding/src-prepare-recover/",
+        "status": "Round 31 open; Round 32 announced",
+        "status_class": "open",
+        "category": "G",
+        "opens": "Round 31 currently open, original opening date unverified; Round 32 opens 4 December 2026",
+        "closes": "Round 31: 2026-12-03 at 17:00 AEDT (16:00 Brisbane AEST). Round 32: 2027-03-16, exact time/timezone unverified.",
+        "recurring": true,
+        "eligibility": "Australian not-for-profit with ABN or incorporation, or eligible auspice; charitable public benefit",
+        "au_eligible": "Eligible Australian community organisations; individuals, sole traders and commercial businesses excluded",
+        "requires_local": "Benefit a remote, rural or regional Australian community",
+        "stage": "Community-planned activity not underway before the award announcement",
+        "themes": [
+          "disaster-resilience",
+          "smart-communities",
+          "sustainable-dev"
+        ],
+        "funding_amount": "Up to A$25,000",
+        "funding_currency": "AUD",
+        "support_type": "Community grant",
+        "equity": "Grant rather than equity investment; agreement review remains",
+        "other_benefits": "No standard facilities package published",
+        "ip_conditions": "IP and asset ownership conditions not verified",
+        "matching_required": "Cash/in-kind support valued; no fixed mandatory matching percentage published",
+        "key_documents": "Organisation financials, project budget, community support and auspice letter if relevant",
+        "difficulty": "Moderate",
+        "project_match": "Community-led disaster kiosk preparedness and information-sharing pilot",
+        "why_relevant": "A potential small pilot route where community priorities, location and applicant fit are established.",
+        "risks": "No applicant or venue assumed. Private benefit, core government functions and activities begun before award are excluded; results expected mid-March 2027.",
+        "confidence": "Partial source check",
+        "verify": "Check Minjerribah location, kiosk expenditure, community ownership and auspice; equipment eligibility is not established",
+        "scores": {
+          "elig": 2,
+          "value": 3,
+          "align": 5,
+          "early": 4,
+          "infra": 2,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A community-owned preparedness pilot",
+          "framing": "Define local information needs and who maintains the kiosk.",
+          "next_step": "Check community lead, eligible location and auspice."
+        },
+        "verification": {
+          "checked_on": "2026-11-30",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "requires_local",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "opens",
+            "equity",
+            "ip_conditions",
+            "matching_required",
+            "other_benefits"
+          ],
+          "notes": "FRRR still publishes Round 31 closing 3 December at 17:00 AEDT, and separately lists Round 32 for 4 December to 16 March with June decisions and no closing time. Minjerribah, kiosk costs and asset ownership still need confirmation.",
+          "sources": [
+            {
+              "url": "https://frrr.org.au/funding/src-prepare-recover/",
+              "checked_on": "2026-11-30",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-19",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "key_documents"
+            ],
+            "unverified_fields": [
+              "opens",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "other_benefits"
+            ],
+            "notes": "Current Round31 page and eligibility reviewed. Grant agreement/IP and specific Minjerribah location eligibility remain unresolved.",
+            "sources": [
+              {
+                "url": "https://frrr.org.au/funding/src-prepare-recover/",
+                "checked_on": "2026-10-19",
+                "access": "read"
+              }
+            ]
+          },
+          {
+            "checked_on": "2026-11-12",
+            "result": "partial",
+            "confirmed_fields": [
+              "status",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "key_documents"
+            ],
+            "unverified_fields": [
+              "opens",
+              "equity",
+              "ip_conditions",
+              "matching_required",
+              "other_benefits"
+            ],
+            "notes": "Round 31 terms unchanged. Round 32 now announced: opens 4 December, closes 16 March, funding announced June 2027. No precise Round 32 cutoff inferred. Grant agreement, kiosk expenditure/ownership and specific Minjerribah location eligibility remain unresolved.",
+            "sources": [
+              {
+                "url": "https://frrr.org.au/funding/src-prepare-recover/",
+                "checked_on": "2026-10-19",
+                "access": "read"
+              },
+              {
+                "url": "https://frrr.org.au/funding/src-prepare-recover/",
+                "checked_on": "2026-11-12",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      },
+      "snapshot_commit": "46677718f67bc7edd9186e617e19c06ff741ca3d"
     }
   ]
 }

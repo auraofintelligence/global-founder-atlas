@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-03",
+  "checked_on": "2026-12-07",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 76,
-  "active_programmes": 70,
+  "programmes_after": 77,
+  "active_programmes": 71,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -31,7 +31,8 @@
     "queensland-ready-to-launch-2026",
     "dfat-caar-2026-27",
     "queensland-innovation-pathway",
-    "genesys-medtech-2026-27"
+    "genesys-medtech-2026-27",
+    "frrr-small-vital"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -51,7 +52,8 @@
     "hiig-impact-ai-fellowship-2027",
     "traces-art-science-pilot-2027",
     "startup-chile-big-13",
-    "cities-deliver-ai-2026-round-1"
+    "cities-deliver-ai-2026-round-1",
+    "frrr-prepare-recover-round-31"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
@@ -61,22 +63,17 @@
     "hiig-impact-ai-2027",
     "cities-deliver-ai-2026"
   ],
-  "scope": "All existing deadline fields screened; targeted official-source review. Not a full verification of programmes, links, agreements or applicant eligibility.",
+  "scope": "Screened existing deadline fields and selected current official sources. Not a full review of programmes, agreements or eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "queensland-innovation-pathway",
-    "genesys-medtech-2026-27"
+    "frrr-small-vital"
   ],
   "latest_archived_round_ids": [
-    "cities-deliver-ai-2026-round-1"
+    "frrr-prepare-recover-round-31"
   ],
   "reviewed_ids": [
-    "queensland-innovation-pathway",
-    "genesys-medtech-2026-27",
-    "cities-deliver-ai-2026",
-    "hello-tomorrow",
-    "natgeo-grants",
+    "frrr-small-vital",
     "frrr-prepare-recover",
-    "telstra-connected-communities"
+    "hello-tomorrow"
   ]
 }
