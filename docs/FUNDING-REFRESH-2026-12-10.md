@@ -1,0 +1,11 @@
+# Funding refresh: 10 December 2026 (Brisbane)
+
+Targeted source check from clean master `d0a3539d48ea08e3b6aaefe7a19569d2065ef1e1`. See the [7 December audit](FUNDING-REFRESH-2026-12-07.md) for prior checks. This is not a full eligibility or award-agreement review.
+
+- Added [The Resilience Canopy Activation Grants](https://www.resiliencecanopy.com.au/canopy-communities/activation-grants) as a watch lead for Straddie Disaster Kiosks community planning. Up to A$25,000, but new decisions are paused. The funder accepts submissions for later consideration from trained practitioners on behalf of suitable communities. No local applicant, actionable cutoff or kiosk hardware eligibility confirmed.
+- Corrected [Innovate UK BridgeAI Assurance and Compliance](https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3) to 10 December, 11 am GMT (9 pm Brisbane), superseding the previous 8 December date. No qualified UK lead or deployment partner established. The official overview still has an application link; the form was not tested.
+- Archived National Geographic's previously dated Human Thread intake. Its [grant directory](https://www.nationalgeographic.org/explore/grants-investments) explicitly says no opportunities are open. The recurring programme remains in the Atlas; the exact historic cutoff time and ocean call-specific details are not confirmed.
+- [Ready to Launch](https://www.socialimpacthub.org/ready-to-launch-fund) still lists its EOI deadline as 18 December at 5 pm Brisbane. Its A$50,000 cash component is repayable, plus up to A$50,000 in capability support; not a direct fit without an eligible entity and a viable repayment case.
+- Screened [ACMD Pitch](https://acmd.org.au/acmd-pitch-2027), [Harvestworks](https://www.harvestworks.org/event/open-call-2027-artists-in-residence-program/) and [NEMA's Round 5 consultation](https://www.nema.gov.au/our-work/key-programs/disaster-ready-fund). ACMD has a partner-led requirement, Harvestworks specifies American artists or legal US residents, and NEMA is asking for programme feedback rather than grant applications. No verified new direct Genesis or Geode route in this pass.
+
+One conditional watch lead added, one deadline corrected, one intake archived. No applications, outreach, spend or portfolio expansion.

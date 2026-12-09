@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-10",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 77,
-  "active_programmes": 71,
+  "programmes_after": 78,
+  "active_programmes": 72,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -32,7 +32,8 @@
     "dfat-caar-2026-27",
     "queensland-innovation-pathway",
     "genesys-medtech-2026-27",
-    "frrr-small-vital"
+    "frrr-small-vital",
+    "resilience-canopy-activation"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -53,7 +54,8 @@
     "traces-art-science-pilot-2027",
     "startup-chile-big-13",
     "cities-deliver-ai-2026-round-1",
-    "frrr-prepare-recover-round-31"
+    "frrr-prepare-recover-round-31",
+    "natgeo-human-thread-2026"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
@@ -63,17 +65,18 @@
     "hiig-impact-ai-2027",
     "cities-deliver-ai-2026"
   ],
-  "scope": "Screened existing deadline fields and selected current official sources. Not a full review of programmes, agreements or eligibility.",
+  "scope": "Screened existing deadlines and selected official sources. One conditional watch lead, one corrected cutoff and one confirmed closed intake. Not a full review of programmes, agreements or eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "frrr-small-vital"
+    "resilience-canopy-activation"
   ],
   "latest_archived_round_ids": [
-    "frrr-prepare-recover-round-31"
+    "natgeo-human-thread-2026"
   ],
   "reviewed_ids": [
-    "frrr-small-vital",
-    "frrr-prepare-recover",
-    "hello-tomorrow"
+    "innovate-uk-bridgeai-assurance-2026",
+    "natgeo-grants",
+    "queensland-ready-to-launch-2026",
+    "resilience-canopy-activation"
   ]
 }

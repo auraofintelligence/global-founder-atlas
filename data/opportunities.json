@@ -2221,11 +2221,11 @@
     "country": "United States (funds globally)",
     "city_region": "Remote / fieldwork worldwide",
     "source_url": "https://www.nationalgeographic.org/explore/grants-investments",
-    "status": "Human Thread remains listed; Trebek 2027 call has closed and its original record is archived. Ocean closure evidence remains unresolved.",
-    "status_class": "open",
+    "status": "Official directory reports no open opportunities; recurring programme retained. Human Thread and Trebek records are archived.",
+    "status_class": "recurring",
     "category": "H",
-    "opens": "Human Thread opening date not verified",
-    "closes": "Human Thread: 2026-12-01; exact time and timezone unverified. Trebek closed 2026-10-28 at 23:59 ET. Ocean detailed closure evidence remains unresolved.",
+    "opens": "Next RFP not announced in the public directory",
+    "closes": "No open RFP listed; next deadline not published in the directory",
     "recurring": true,
     "eligibility": "Individual project leader aged 18 or older; one proposal at a time and prior grant reporting complete. Project starts should be at least six months after submission deadline; additional RFP rules apply.",
     "au_eligible": "Human Thread Australian nationality eligibility remains unverified; check the detailed RFP. Closed Trebek terms are preserved in the archive.",
@@ -2249,11 +2249,11 @@
     "matching_required": "Not verified for a selected RFP",
     "key_documents": "Project, budget and collaborator information through the Funding Portal; additional requirements are RFP-specific",
     "difficulty": "Moderate",
-    "project_match": "Human Thread is a potential storytelling lead within approved cultural or immersive-media areas, subject to detailed RFP and permission checks",
-    "why_relevant": "Human Thread is a possible individual storytelling lead within approved cultural and immersive-media work, subject to its detailed call, community consent and portfolio requirements.",
+    "project_match": "Future RFP-specific storytelling, education or immersive-media work",
+    "why_relevant": "Future storytelling calls may fit approved cultural and immersive-media work, subject to detailed wording, permissions and portfolio requirements.",
     "risks": "Human Thread and ocean detailed RFPs remain unreadable or inaccessible. No eligibility, cultural permissions or suitable portfolio assumed. Trebek has closed; directory disappearance alone does not establish closure of other calls.",
     "confidence": "Partial source check",
-    "verify": "Review Human Thread detailed RFP for cutoff, amount, criteria, rights and budget rules; retain ocean closure uncertainty. Trebek award/IP terms remain unverified.",
+    "verify": "Monitor the official directory for the next RFP. Ocean-specific closure evidence and historical award terms remain unverified.",
     "scores": {
       "elig": 2,
       "value": 3,
@@ -2267,10 +2267,10 @@
     "pitch": {
       "project": "A community-led human-experience story within approved cultural or immersive-media work",
       "framing": "A specific story with an evidenced community relationship, consent and a suitable storytelling portfolio.",
-      "next_step": "Review the Human Thread RFP before assessing fit or preparing a proposal; no account, application or cultural permission is assumed."
+      "next_step": "Wait for a current RFP and read its conditions before evaluating fit."
     },
     "verification": {
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-10",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -2290,7 +2290,7 @@
         "requires_local",
         "stage"
       ],
-      "notes": "Trebek official cutoff has elapsed and its full pre-refresh programme record is archived as a dated round. Current directory lists Human Thread for 1 December; detailed terms and exact cutoff remain unresolved. Ocean source access failures are not treated as closure.",
+      "notes": "The official directory explicitly states there are no open opportunities; no general application route. Human Thread dated record archived without asserting its exact cutoff. No ocean archive created from missing call-specific details.",
       "sources": [
         {
           "url": "https://www.nationalgeographic.org/explore/grants-investments",
@@ -2396,6 +2396,11 @@
           "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
           "checked_on": "2026-11-02",
           "access": "unavailable"
+        },
+        {
+          "url": "https://www.nationalgeographic.org/explore/grants-investments",
+          "checked_on": "2026-12-10",
+          "access": "read"
         }
       ]
     },
@@ -2626,6 +2631,136 @@
           {
             "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
             "checked_on": "2026-10-29",
+            "access": "unavailable"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-02",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "eligibility",
+          "support_type",
+          "other_benefits",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "au_eligible",
+          "closes",
+          "equity",
+          "funding_amount",
+          "ip_conditions",
+          "matching_required",
+          "opens",
+          "requires_local",
+          "stage"
+        ],
+        "notes": "Trebek official cutoff has elapsed and its full pre-refresh programme record is archived as a dated round. Current directory lists Human Thread for 1 December; detailed terms and exact cutoff remain unresolved. Ocean source access failures are not treated as closure.",
+        "sources": [
+          {
+            "url": "https://www.nationalgeographic.org/explore/grants-investments",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://www.nationalgeographic.org/explore/grants-investments",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CnneIAC/ocean-exploration-and-discovery-2026",
+            "checked_on": "2026-10-22",
+            "access": "login-required"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
+            "checked_on": "2026-10-22",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohhIAC/2027-trebek-initiative-rfp",
+            "checked_on": "2026-10-22",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
+            "checked_on": "2026-10-22",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://www.nationalgeographic.org/explore/grants-investments",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CnneIAC/ocean-exploration-and-discovery-2026",
+            "checked_on": "2026-10-26",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
+            "checked_on": "2026-10-26",
+            "access": "unavailable"
+          },
+          {
+            "url": "https://www.trebekinitiative.com/2026rfp",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://www.trebekinitiative.com/faq",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://www.trebekinitiative.com/",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://www.nationalgeographic.org/explore/grants-investments",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
+            "checked_on": "2026-10-29",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CnneIAC/ocean-exploration-and-discovery-2026",
+            "checked_on": "2026-10-29",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
+            "checked_on": "2026-10-29",
+            "access": "unavailable"
+          },
+          {
+            "url": "https://www.trebekinitiative.com/2026rfp",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://www.nationalgeographic.org/explore/grants-investments",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
+            "checked_on": "2026-11-02",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CnneIAC/ocean-exploration-and-discovery-2026",
+            "checked_on": "2026-11-02",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohXIAS",
+            "checked_on": "2026-11-02",
             "access": "unavailable"
           }
         ]
@@ -4793,11 +4928,11 @@
     "country": "United Kingdom",
     "city_region": "UK deployment",
     "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
-    "status": "Current application window open; official overview displays Start new application",
+    "status": "Official overview lists the revised deadline and Start new application",
     "status_class": "open",
     "category": "E",
     "opens": "2026-10-21",
-    "closes": "2026-12-08 at 11:00 UK time",
+    "closes": "2026-12-10 at 11:00 GMT (21:00 Brisbane AEST)",
     "recurring": false,
     "eligibility": "UK-registered AI SME lead at TRL 5-6 with a UK medium/large business or public-sector deployer in an eligible sector; consortium of two or three organisations; no subcontractors",
     "au_eligible": "Conditional on eligible UK organisations and delivery; no direct Australian solo-applicant route established",
@@ -4838,7 +4973,7 @@
       "next_step": "Check whether an eligible consortium and mature solution exist; no contact or application is authorised."
     },
     "verification": {
-      "checked_on": "2026-10-26",
+      "checked_on": "2026-12-10",
       "result": "partial",
       "confirmed_fields": [
         "opens",
@@ -4858,7 +4993,7 @@
         "key_documents",
         "other_benefits"
       ],
-      "notes": "Official overview now displays Start new application, resolving the prior operational-window uncertainty. Published dates, UK consortium, maturity, grant size and cost-share conditions remain as recorded. No application started; full award/IP terms not reviewed.",
+      "notes": "The official overview and dates section now agree on 10 December at 11:00 UK time, superseding 8 December. The portal advertises Start new application; the form was not tested. An eligible UK lead and deployer are still required.",
       "sources": [
         {
           "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
@@ -4873,6 +5008,11 @@
         {
           "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
           "checked_on": "2026-10-26",
+          "access": "read"
+        },
+        {
+          "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+          "checked_on": "2026-12-10",
           "access": "read"
         }
       ]
@@ -4909,6 +5049,46 @@
           {
             "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
             "checked_on": "2026-10-22",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-10-26",
+        "result": "partial",
+        "confirmed_fields": [
+          "opens",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "matching_required",
+          "status"
+        ],
+        "unverified_fields": [
+          "equity",
+          "ip_conditions",
+          "key_documents",
+          "other_benefits"
+        ],
+        "notes": "Official overview now displays Start new application, resolving the prior operational-window uncertainty. Published dates, UK consortium, maturity, grant size and cost-share conditions remain as recorded. No application started; full award/IP terms not reviewed.",
+        "sources": [
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-26",
             "access": "read"
           }
         ]
@@ -7555,6 +7735,88 @@
         {
           "url": "https://frrr.org.au/wp-content/uploads/src-small-vital-program-guidelines.pdf",
           "checked_on": "2026-12-07",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "resilience-canopy-activation",
+    "name": "The Resilience Canopy Activation Grants",
+    "org": "The Resilience Canopy",
+    "country": "Australia",
+    "city_region": "Australian communities; Minjerribah participation not established",
+    "source_url": "https://www.resiliencecanopy.com.au/canopy-communities/activation-grants",
+    "status": "Applications accepted for later consideration; new funding decisions paused",
+    "status_class": "unknown",
+    "category": "G",
+    "opens": "Applications may be submitted while decisions are paused",
+    "closes": "No current cutoff confirmed; do not rely on the older 31 December listing",
+    "recurring": true,
+    "eligibility": "A trained Canopy Practitioner submits for a community with a Canopy House profile, demonstrated disadvantage or risk, responsible funds governance and commitment to the Six-Step Model.",
+    "au_eligible": "Australian community route; not verified for a Minjerribah team or sole trader directly. The practitioner is not the legal funds manager.",
+    "requires_local": "Community-led priorities and a trained practitioner; no appointed person or partner verified.",
+    "stage": "Community-led conversations, planning and action; a fixed project or detailed budget is not required upfront.",
+    "themes": [
+      "disaster-resilience",
+      "smart-communities",
+      "sustainable-dev"
+    ],
+    "funding_amount": "Up to A$25,000 via staged drawdowns if awarded; new funding decisions paused",
+    "funding_currency": "AUD",
+    "support_type": "Community resilience seed grant, currently a watch lead",
+    "equity": "Grant, not advertised as investment; agreement terms unverified",
+    "other_benefits": "Canopy tools, training and network support are available separately.",
+    "ip_conditions": "Grant agreement, community data and asset ownership not verified.",
+    "matching_required": "No current matching or fiscal terms verified.",
+    "key_documents": "Canopy House community profile; detailed application and governance evidence not reviewed.",
+    "difficulty": "Conditional",
+    "project_match": "Community-led information and preparedness planning for Straddie Disaster Kiosks",
+    "why_relevant": "A community could identify accessible information needs and who maintains them before deciding if any technology is appropriate.",
+    "risks": "No funding date, allocation, willing community lead or hardware eligibility confirmed. Do not book or purchase against this route.",
+    "confidence": "Partial source check",
+    "verify": "Recheck funding decisions and relevant local practitioner capacity; confirm approved costs before any plan depends on it.",
+    "scores": {
+      "elig": 1,
+      "value": 3,
+      "align": 4,
+      "early": 4,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 1
+    },
+    "pitch": {
+      "project": "Community-defined disaster information and preparedness",
+      "framing": "Let the community identify information-access gaps first; do not pre-select kiosk equipment.",
+      "next_step": "Watch for decisions resuming. No application, contact or commitment assumed."
+    },
+    "verification": {
+      "checked_on": "2026-12-10",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "eligibility",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "other_benefits"
+      ],
+      "unverified_fields": [
+        "opens",
+        "closes",
+        "au_eligible",
+        "requires_local",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "key_documents"
+      ],
+      "notes": "The current funder notice explicitly distinguishes accepting applications for later consideration from pausing new funding decisions. The older 31 December search snapshot is not an actionable cutoff. Local applicant and detailed award terms are unverified.",
+      "sources": [
+        {
+          "url": "https://www.resiliencecanopy.com.au/canopy-communities/activation-grants",
+          "checked_on": "2026-12-10",
           "access": "read"
         }
       ]
