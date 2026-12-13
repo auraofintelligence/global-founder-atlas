@@ -4928,8 +4928,8 @@
     "country": "United Kingdom",
     "city_region": "UK deployment",
     "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
-    "status": "Official overview lists the revised deadline and Start new application",
-    "status_class": "open",
+    "status": "Phase 1 competition closed; later phases not treated as open",
+    "status_class": "closed",
     "category": "E",
     "opens": "2026-10-21",
     "closes": "2026-12-10 at 11:00 GMT (21:00 Brisbane AEST)",
@@ -4973,7 +4973,7 @@
       "next_step": "Check whether an eligible consortium and mature solution exist; no contact or application is authorised."
     },
     "verification": {
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-14",
       "result": "partial",
       "confirmed_fields": [
         "opens",
@@ -4993,7 +4993,7 @@
         "key_documents",
         "other_benefits"
       ],
-      "notes": "The official overview and dates section now agree on 10 December at 11:00 UK time, superseding 8 December. The portal advertises Start new application; the form was not tested. An eligible UK lead and deployer are still required.",
+      "notes": "The Innovate UK overview explicitly states that this competition is now closed and retains the 10 December 11:00 UK cutoff. No new phase, UK partner or award terms were verified.",
       "sources": [
         {
           "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
@@ -5013,6 +5013,11 @@
         {
           "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
           "checked_on": "2026-12-10",
+          "access": "read"
+        },
+        {
+          "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+          "checked_on": "2026-12-14",
           "access": "read"
         }
       ]
@@ -5089,6 +5094,51 @@
           {
             "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
             "checked_on": "2026-10-26",
+            "access": "read"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-12-10",
+        "result": "partial",
+        "confirmed_fields": [
+          "opens",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "requires_local",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "matching_required",
+          "status"
+        ],
+        "unverified_fields": [
+          "equity",
+          "ip_conditions",
+          "key_documents",
+          "other_benefits"
+        ],
+        "notes": "The official overview and dates section now agree on 10 December at 11:00 UK time, superseding 8 December. The portal advertises Start new application; the form was not tested. An eligible UK lead and deployer are still required.",
+        "sources": [
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-10-26",
+            "access": "read"
+          },
+          {
+            "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+            "checked_on": "2026-12-10",
             "access": "read"
           }
         ]
@@ -7817,6 +7867,99 @@
         {
           "url": "https://www.resiliencecanopy.com.au/canopy-communities/activation-grants",
           "checked_on": "2026-12-10",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dfat-acdgp-2026-27",
+    "name": "Australian Cultural Diplomacy Grants Program 2026-27",
+    "org": "Australian Department of Foreign Affairs and Trade",
+    "country": "Australia / international",
+    "city_region": "Australia and overseas; overseas delivery receives favourable consideration",
+    "source_url": "https://dfat.smartygrants.com.au/ACDGP2026-27",
+    "status": "Open; delivery-ready cultural diplomacy projects",
+    "status_class": "open",
+    "category": "H",
+    "opens": "2026-12-10 at 09:00 AEDT (08:00 Brisbane)",
+    "closes": "2027-01-27 at 16:00 AEDT (15:00 Brisbane)",
+    "recurring": true,
+    "eligibility": "Australian ABN, Australian residence and Australian financial institution account required; eligible individual Australian citizens or permanent residents and specified Australian entities. No outstanding Commonwealth grant reports, acquittals or serious breaches. Overseas applicants and auspicing on behalf of another applicant are excluded.",
+    "au_eligible": "Yes in principle, including an eligible Australian-resident individual with an ABN and Australian bank account. Project and applicant conditions still apply.",
+    "requires_local": "Australian-based applicant. Identified international partners and overseas delivery receive favourable consideration; no permanent relocation required.",
+    "stage": "Delivery-ready activities with key arrangements and international partners identified or confirmed. Begin preparations by 30 June 2027 if successful; no activity before an executed agreement.",
+    "themes": [
+      "film-music",
+      "immersive-media",
+      "creative-tech",
+      "museums-archives"
+    ],
+    "funding_amount": "A$25,000 to A$75,000 excluding GST; A$442,000 round pool",
+    "funding_currency": "AUD",
+    "support_type": "Competitive cultural diplomacy project grant, not an investment",
+    "equity": "No equity offer in the published guidelines; grant agreement not reviewed.",
+    "other_benefits": "No standard visa, workspace or equipment package verified.",
+    "ip_conditions": "Grant agreement and project rights not reviewed. Confirm film, music, translation and public screening permissions; custodians control consent for any cultural materials.",
+    "matching_required": "Other funding is strongly encouraged; no fixed cash match stated in the guidelines. Identify which funding sources cover which costs.",
+    "key_documents": "Two short signed independent references; partner support letters where applicable; participant CVs, indicative budget, communications, project management and risk plans.",
+    "difficulty": "Competitive; a deliverable programme and a credible reciprocal partner matter.",
+    "project_match": "Existing film and immersive-storytelling work: a rights-cleared Australia-India screening and artist exchange, using the Infinity Engine creative pipeline where useful.",
+    "why_relevant": "A two-way public cultural exchange could fit the published policy goals. This is project delivery, not funding to build a venue or develop a platform.",
+    "risks": "No willing overseas partner, screening permissions, cultural consent or venue established. Do not present those as agreed.",
+    "confidence": "Dated call and published applicant route verified; agreement terms not reviewed.",
+    "verify": "Review addenda, actual applicant conditions and agreement. Confirm a willing overseas counterpart and rights before preparing an application.",
+    "scores": {
+      "elig": 4,
+      "value": 4,
+      "align": 4,
+      "early": 1,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 4,
+      "cred": 3
+    },
+    "pitch": {
+      "project": "Australia-India screening and artist exchange",
+      "framing": "Co-design a public exchange with a willing overseas arts partner. Explain what artists and audiences on both sides contribute and gain.",
+      "next_step": "Check partner willingness, rights and venues before considering an application."
+    },
+    "verification": {
+      "checked_on": "2026-12-14",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "matching_required",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "other_benefits"
+      ],
+      "notes": "Deadline agrees on the DFAT page and SmartyGrants. Applicant conditions, funding, co-contributions and attachments checked against guidelines sections 3, 4 and 7. No application started; agreement not reviewed.",
+      "sources": [
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/public-diplomacy/acdgp/australian-cultural-diplomacy-grants-program",
+          "checked_on": "2026-12-14",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dfat.gov.au/sites/default/files/australian-cultural-diplomacy-grants-program-2026-27-round.pdf",
+          "checked_on": "2026-12-14",
+          "access": "read"
+        },
+        {
+          "url": "https://dfat.smartygrants.com.au/ACDGP2026-27",
+          "checked_on": "2026-12-14",
           "access": "read"
         }
       ]

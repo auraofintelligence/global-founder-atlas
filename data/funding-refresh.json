@@ -1,8 +1,8 @@
 {
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-14",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 78,
+  "programmes_after": 79,
   "active_programmes": 72,
   "new_ids": [
     "emergent-ventures",
@@ -33,7 +33,8 @@
     "queensland-innovation-pathway",
     "genesys-medtech-2026-27",
     "frrr-small-vital",
-    "resilience-canopy-activation"
+    "resilience-canopy-activation",
+    "dfat-acdgp-2026-27"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -55,7 +56,8 @@
     "startup-chile-big-13",
     "cities-deliver-ai-2026-round-1",
     "frrr-prepare-recover-round-31",
-    "natgeo-human-thread-2026"
+    "natgeo-human-thread-2026",
+    "innovate-uk-bridgeai-assurance-phase-1-2026"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
@@ -63,20 +65,19 @@
     "innovate-uk-efficient-ai-2026",
     "traces-art-science",
     "hiig-impact-ai-2027",
-    "cities-deliver-ai-2026"
+    "cities-deliver-ai-2026",
+    "innovate-uk-bridgeai-assurance-2026"
   ],
-  "scope": "Screened existing deadlines and selected official sources. One conditional watch lead, one corrected cutoff and one confirmed closed intake. Not a full review of programmes, agreements or eligibility.",
+  "scope": "Targeted source check. Added one open cultural diplomacy call and archived one officially closed UK competition. This is not a full audit of programmes, agreements or eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "resilience-canopy-activation"
+    "dfat-acdgp-2026-27"
   ],
   "latest_archived_round_ids": [
-    "natgeo-human-thread-2026"
+    "innovate-uk-bridgeai-assurance-phase-1-2026"
   ],
   "reviewed_ids": [
     "innovate-uk-bridgeai-assurance-2026",
-    "natgeo-grants",
-    "queensland-ready-to-launch-2026",
-    "resilience-canopy-activation"
+    "dfat-acdgp-2026-27"
   ]
 }

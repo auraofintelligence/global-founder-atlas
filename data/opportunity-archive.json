@@ -3451,6 +3451,196 @@
           }
         ]
       }
+    },
+    {
+      "id": "innovate-uk-bridgeai-assurance-phase-1-2026",
+      "programme_id": "innovate-uk-bridgeai-assurance-2026",
+      "round_name": "BridgeAI Deployment Catalyst: AI for Assurance and Compliance, Phase 1",
+      "closed_on": "2026-12-10 11:00 GMT (21:00 Brisbane AEST)",
+      "archived_on": "2026-12-14",
+      "reason": "The official competition overview explicitly confirms closure after the published 10 December deadline. Later phases are not open under this archived round.",
+      "sources": [
+        {
+          "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+          "checked_on": "2026-12-14",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "a35490ff8afde08dc969d27aef2fc86d6f516001",
+      "record": {
+        "id": "innovate-uk-bridgeai-assurance-2026",
+        "name": "BridgeAI Deployment Catalyst: AI for Assurance and Compliance",
+        "org": "Innovate UK / UK Research and Innovation",
+        "country": "United Kingdom",
+        "city_region": "UK deployment",
+        "source_url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+        "status": "Official overview lists the revised deadline and Start new application",
+        "status_class": "open",
+        "category": "E",
+        "opens": "2026-10-21",
+        "closes": "2026-12-10 at 11:00 GMT (21:00 Brisbane AEST)",
+        "recurring": false,
+        "eligibility": "UK-registered AI SME lead at TRL 5-6 with a UK medium/large business or public-sector deployer in an eligible sector; consortium of two or three organisations; no subcontractors",
+        "au_eligible": "Conditional on eligible UK organisations and delivery; no direct Australian solo-applicant route established",
+        "requires_local": "Eligible UK lead and UK deployer; do not assume a partnership exists",
+        "stage": "Existing AI/ML solution at TRL 5-6 for real-world deployment",
+        "themes": [
+          "ai-assistants",
+          "privacy-data",
+          "civic-tech"
+        ],
+        "funding_amount": "Phase 1 grant request GBP 100,000-200,000 per consortium; competition pool up to GBP 5 million",
+        "funding_currency": "GBP",
+        "support_type": "Collaborative feasibility grant for deployment readiness, Phase 1 Define; not a procurement contract",
+        "equity": "Grant, not advertised as equity investment",
+        "other_benefits": "Potential later phases are conditional and not an awarded entitlement",
+        "ip_conditions": "Detailed consortium and award IP terms require review",
+        "matching_required": "Commercial activities: up to 70% micro/small, 60% medium or 50% large; research activities have separate rates. Lead takes 40-70% of costs, deployer 30-50%; confirm the full cost rules",
+        "key_documents": "Consortium, deployer, technical deployment, costs and impact evidence",
+        "difficulty": "Moderate",
+        "project_match": "A mature AI assurance or evidence component from the approved project areas",
+        "why_relevant": "An announced deployment-grant route where an existing AI solution can demonstrate compliance or assurance outcomes.",
+        "risks": "UK lead, deployer, maturity and co-funding are unresolved. No named partner or eligibility is assumed.",
+        "confidence": "Partial source check",
+        "verify": "Read scope and consortium rules before treating it as an application candidate.",
+        "scores": {
+          "elig": 1,
+          "value": 4,
+          "align": 3,
+          "early": 1,
+          "infra": 4,
+          "ip": 3,
+          "reloc": 1,
+          "cred": 1
+        },
+        "pitch": {
+          "project": "A proven AI assurance component",
+          "framing": "Test a defined assurance outcome with a real and willing deployer.",
+          "next_step": "Check whether an eligible consortium and mature solution exist; no contact or application is authorised."
+        },
+        "verification": {
+          "checked_on": "2026-12-10",
+          "result": "partial",
+          "confirmed_fields": [
+            "opens",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "requires_local",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "matching_required",
+            "status"
+          ],
+          "unverified_fields": [
+            "equity",
+            "ip_conditions",
+            "key_documents",
+            "other_benefits"
+          ],
+          "notes": "The official overview and dates section now agree on 10 December at 11:00 UK time, superseding 8 December. The portal advertises Start new application; the form was not tested. An eligible UK lead and deployer are still required.",
+          "sources": [
+            {
+              "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+              "checked_on": "2026-10-18",
+              "access": "read"
+            },
+            {
+              "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+              "checked_on": "2026-10-22",
+              "access": "read"
+            },
+            {
+              "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+              "checked_on": "2026-10-26",
+              "access": "read"
+            },
+            {
+              "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+              "checked_on": "2026-12-10",
+              "access": "read"
+            }
+          ]
+        },
+        "verification_history": [
+          {
+            "checked_on": "2026-10-22",
+            "result": "partial",
+            "confirmed_fields": [
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "matching_required"
+            ],
+            "unverified_fields": [
+              "status",
+              "equity",
+              "ip_conditions",
+              "other_benefits",
+              "key_documents"
+            ],
+            "notes": "On 22 October Brisbane / 21 October UTC the live official page still says not yet opened despite its 21 October opening date. Do not infer an operational intake from the date alone; excluded from the executive shortlist until reconciled. No closure inferred.",
+            "sources": [
+              {
+                "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              },
+              {
+                "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              }
+            ]
+          },
+          {
+            "checked_on": "2026-10-26",
+            "result": "partial",
+            "confirmed_fields": [
+              "opens",
+              "closes",
+              "eligibility",
+              "au_eligible",
+              "requires_local",
+              "stage",
+              "funding_amount",
+              "support_type",
+              "matching_required",
+              "status"
+            ],
+            "unverified_fields": [
+              "equity",
+              "ip_conditions",
+              "key_documents",
+              "other_benefits"
+            ],
+            "notes": "Official overview now displays Start new application, resolving the prior operational-window uncertainty. Published dates, UK consortium, maturity, grant size and cost-share conditions remain as recorded. No application started; full award/IP terms not reviewed.",
+            "sources": [
+              {
+                "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+                "checked_on": "2026-10-18",
+                "access": "read"
+              },
+              {
+                "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+                "checked_on": "2026-10-22",
+                "access": "read"
+              },
+              {
+                "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+                "checked_on": "2026-10-26",
+                "access": "read"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
