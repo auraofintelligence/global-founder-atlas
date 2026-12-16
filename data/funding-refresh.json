@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-17",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 79,
-  "active_programmes": 72,
+  "programmes_after": 80,
+  "active_programmes": 71,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -34,7 +34,8 @@
     "genesys-medtech-2026-27",
     "frrr-small-vital",
     "resilience-canopy-activation",
-    "dfat-acdgp-2026-27"
+    "dfat-acdgp-2026-27",
+    "aidc-shark-island-feature-docs-2027"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -57,7 +58,9 @@
     "cities-deliver-ai-2026-round-1",
     "frrr-prepare-recover-round-31",
     "natgeo-human-thread-2026",
-    "innovate-uk-bridgeai-assurance-phase-1-2026"
+    "innovate-uk-bridgeai-assurance-phase-1-2026",
+    "ieee-undp-genai-cities-phase-1-2026",
+    "open-science-health-twin-privacy-call-2026-27"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
@@ -66,18 +69,25 @@
     "traces-art-science",
     "hiig-impact-ai-2027",
     "cities-deliver-ai-2026",
-    "innovate-uk-bridgeai-assurance-2026"
+    "innovate-uk-bridgeai-assurance-2026",
+    "ieee-undp-genai-cities-2026",
+    "open-science-health-twin-privacy-2026"
   ],
-  "scope": "Targeted source check. Added one open cultural diplomacy call and archived one officially closed UK competition. This is not a full audit of programmes, agreements or eligibility.",
+  "scope": "Targeted source check. Added one documentary development call, archived two officially closed intakes and rechecked three upcoming deadlines. Not a full eligibility or award-agreement audit.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "dfat-acdgp-2026-27"
+    "aidc-shark-island-feature-docs-2027"
   ],
   "latest_archived_round_ids": [
-    "innovate-uk-bridgeai-assurance-phase-1-2026"
+    "ieee-undp-genai-cities-phase-1-2026",
+    "open-science-health-twin-privacy-call-2026-27"
   ],
   "reviewed_ids": [
-    "innovate-uk-bridgeai-assurance-2026",
-    "dfat-acdgp-2026-27"
+    "ieee-undp-genai-cities-2026",
+    "open-science-health-twin-privacy-2026",
+    "queensland-ready-to-launch-2026",
+    "mozilla-fellowship-2027",
+    "unity-fellowship-2026",
+    "aidc-shark-island-feature-docs-2027"
   ]
 }

@@ -1,0 +1,10 @@
+# Funding refresh: 17 December 2026 (Brisbane)
+
+Targeted source check from clean master `1b3fd4d5c1675d580e53735356646fcf404ad4d2`; see the [14 December audit](FUNDING-REFRESH-2026-12-14.md). Not a full eligibility or agreement review.
+
+- Added the [AIDC Shark Island Foundation Feature Docs Pitch](https://www.aidc.com.au/pitches-marketplace/shark-island-foundation-feature-docs-pitch/), A$25,000 for each of up to four features in development, plus a two-person lab. Closes 29 January 2027 at 11:59 pm AEDT / 10:59 pm Brisbane through [Cut to the Chase](https://www.aidc.com.au/pitches-marketplace/cut-to-the-chase-2/). Conditional Grain by Grain fit: 75+ minutes, at least one Australian ABN holder, eligible AIDC pass, in-person pitch if selected, and Documentary Australia approval before payment. No team, agreement, rights or pass costs verified.
+- Archived [IEEE/UNDP Cities Edition Phase 1](https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/) and [Open Science Foundation digital-health-twin privacy](https://opening.science/apply/health-twin-privacy-2026/). Both organisers explicitly confirm closure. Full source records remain in the archive.
+- Rechecked [Queensland Ready to Launch](https://www.socialimpacthub.org/ready-to-launch-fund) at 5 pm Brisbane on 18 December, [Mozilla](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/) at 5:59 pm Brisbane on 18 December, and [Unity](https://unity.com/unity-fellowship) at 8 am Brisbane on 19 December. The published deadlines are unchanged and applicant readiness was not assessed.
+- No new direct route verified for the separate Aura Genesis Protocol, Aura Geode and Straddie Disaster Kiosks targets. The [ACMD pitch](https://www.acmd.org.au/acmd-pitch-2027) remains partner-network-specific, and the [Humanitech challenge](https://www.humanitech.org.au/humanitarianchallenge/faqs/) is past the candidate intake, not a new kiosk application. FRRR Small & Vital remains an existing conditional lead, not hardware approval.
+
+One new call and two archived intakes. No applications, outreach, spending or project-target expansion.

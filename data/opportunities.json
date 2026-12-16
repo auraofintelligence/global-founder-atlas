@@ -6263,7 +6263,7 @@
       "next_step": "Check project maturity and builder evidence, clarify contradictory eligibility guidance and review licence compatibility before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-10-29",
+      "checked_on": "2026-12-17",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -6283,7 +6283,7 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Separate from existing Mozilla Human-Scale AI Incubator. Official FAQ updated 25 October says working technology/users are unnecessary; full RFP pp7-8 excludes idea-only projects except Creative Advocacy. Retain both without resolving by assumption. Independent track has senior leadership expectations; Embedded needs advertised host alignment/timezone compatibility. Funding, deadline and default IP terms verified, but individual eligibility and final agreement are not. AI use must be supportive rather than generating complete application responses.",
+      "notes": "Separate from existing Mozilla Human-Scale AI Incubator. Official FAQ updated 25 October says working technology/users are unnecessary; full RFP pp7-8 excludes idea-only projects except Creative Advocacy. Retain both without resolving by assumption. Independent track has senior leadership expectations; Embedded needs advertised host alignment/timezone compatibility. Funding, deadline and default IP terms verified, but individual eligibility and final agreement are not. AI use must be supportive rather than generating complete application responses. The current FAQ retains the same letter-of-intent deadline and no-extension policy. Concept-stage evidence caveat retained.",
       "sources": [
         {
           "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
@@ -6303,6 +6303,11 @@
         {
           "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
           "checked_on": "2026-10-29",
+          "access": "read"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "checked_on": "2026-12-17",
           "access": "read"
         }
       ]
@@ -6678,8 +6683,8 @@
     "country": "International",
     "city_region": "Pristina, Rivne and Skopje pilots",
     "source_url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
-    "status": "Applications open",
-    "status_class": "open",
+    "status": "Dated intake closed; no new intake verified",
+    "status_class": "closed",
     "category": "F",
     "opens": "2026-11-05 at 00:00 EST",
     "closes": "2026-12-13 at 23:59 EST; 2026-12-14 at 14:59 Brisbane AEST",
@@ -6707,7 +6712,7 @@
     "why_relevant": "A foreign municipal demonstration route, not Australian kiosk deployment or Genesis/Geode funding.",
     "risks": "Original unpublished-submission rule may conflict with portfolio reuse. GENIE.AI mandatory. One-year commitment. Existing licences unchanged; no team or readiness assumed.",
     "confidence": "Official rules reviewed; applicant and contract gates unresolved",
-    "verify": "Resolve original-work/background-IP compatibility, teammate, technical capability, pilot costs and travel before applying.",
+    "verify": "Do not apply to the closed intake. Check the organiser for any distinct future call.",
     "scores": {
       "elig": 3,
       "value": 3,
@@ -6724,7 +6729,7 @@
       "next_step": "Review licence and original-work gates before selecting a use case."
     },
     "verification": {
-      "checked_on": "2026-11-09",
+      "checked_on": "2026-12-17",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -6744,7 +6749,7 @@
         "equity",
         "matching_required"
       ],
-      "notes": "Full rules reviewed. Separate pilot contract not reviewed. No ownership changes authorised. Source date reflects Brisbane review date.",
+      "notes": "Full rules reviewed. Separate pilot contract not reviewed. No ownership changes authorised. Source date reflects Brisbane review date. IEEE confirms applications are closed and the challenge is underway. This does not close the wider programme permanently.",
       "sources": [
         {
           "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
@@ -6760,6 +6765,11 @@
           "url": "https://www.undp.org/eurasia/blog/undp-and-ieee-invite-innovators-develop-ai-solutions-urban-challenges",
           "checked_on": "2026-11-09",
           "access": "read"
+        },
+        {
+          "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+          "checked_on": "2026-12-17",
+          "access": "read"
         }
       ]
     }
@@ -6771,8 +6781,8 @@
     "country": "Switzerland; worldwide applicants",
     "city_region": "Research location not restricted on reviewed call",
     "source_url": "https://opening.science/apply/health-twin-privacy-2026/",
-    "status": "Open; conditional research lead with licensing and disclosure gates",
-    "status_class": "open",
+    "status": "Dated intake closed; no new intake verified",
+    "status_class": "closed",
     "category": "E",
     "opens": "Published 1 November 2026; currently labelled open",
     "closes": "2026-12-15 at 23:59:59 CET (2026-12-16 at 08:59:59 Brisbane AEST)",
@@ -6800,7 +6810,7 @@
     "why_relevant": "Potential fit for a verifiable consent/privacy experiment using synthetic data. Not clinical validation, HBOT treatment funding or Geode chamber construction.",
     "risks": "Research question/reference published through 14 April 2027 even if unfunded. Up to four peer reviews within 14 days after deadline. Official assessment sends research context through AI/search providers; optional own-key practice is separate. No applicant, ethics clearance or licence compatibility established.",
     "confidence": "Partial official source check; conditional fit",
-    "verify": "Check separable open-licensed scope, publication and data handling, researcher readiness, legal/ethics requirements and final grant agreement. Call rules may change.",
+    "verify": "Do not apply to the closed intake. Check the organiser for any distinct future call.",
     "scores": {
       "elig": 4,
       "value": 3,
@@ -6817,7 +6827,7 @@
       "next_step": "Decide whether disclosure and open-output conditions fit a genuinely separable research component before preparing an application."
     },
     "verification": {
-      "checked_on": "2026-11-12",
+      "checked_on": "2026-12-17",
       "result": "partial",
       "confirmed_fields": [
         "au_eligible",
@@ -6837,7 +6847,7 @@
         "matching_required",
         "requires_local"
       ],
-      "notes": "Call, terms, privacy notice and legal notice read. New lead only; no licence changes, account connections, API keys, application or data disclosure made. Rules are provisional; final agreement unreviewed. False recurring flag means no repeat call established.",
+      "notes": "Call, terms, privacy notice and legal notice read. New lead only; no licence changes, account connections, API keys, application or data disclosure made. Rules are provisional; final agreement unreviewed. False recurring flag means no repeat call established. The foundation marks the 15 December intake closed and lists planned decisions on 15 January 2027. No successor intake verified.",
       "sources": [
         {
           "url": "https://opening.science/apply/health-twin-privacy-2026/",
@@ -6857,6 +6867,11 @@
         {
           "url": "https://opening.science/impressum/",
           "checked_on": "2026-11-12",
+          "access": "read"
+        },
+        {
+          "url": "https://opening.science/apply/health-twin-privacy-2026/",
+          "checked_on": "2026-12-17",
           "access": "read"
         }
       ]
@@ -7120,7 +7135,7 @@
       "next_step": "Review the actual Unity build and obligations before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-17",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -7140,11 +7155,16 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Terms confirm dates and award; no submission or project readiness check.",
+      "notes": "Terms confirm dates and award; no submission or project readiness check. The current programme page confirms applications open and the 18 December US Eastern deadline.",
       "sources": [
         {
           "url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
           "checked_on": "2026-11-23",
+          "access": "read"
+        },
+        {
+          "url": "https://unity.com/unity-fellowship",
+          "checked_on": "2026-12-17",
           "access": "read"
         }
       ]
@@ -7392,7 +7412,7 @@
       "next_step": "Test an actual buyer and a three-year repayment case before treating this as finance."
     },
     "verification": {
-      "checked_on": "2026-11-26",
+      "checked_on": "2026-12-17",
       "result": "partial",
       "confirmed_fields": [
         "au_eligible",
@@ -7412,7 +7432,7 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified.",
+      "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified. The current public page confirms expressions of interest are open until 18 December at 5 pm Brisbane.",
       "sources": [
         {
           "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
@@ -7428,6 +7448,11 @@
           "url": "https://sih.grantplatform.com/",
           "checked_on": "2026-11-26",
           "access": "landing page read; authenticated application not tested"
+        },
+        {
+          "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+          "checked_on": "2026-12-17",
+          "access": "read"
         }
       ]
     }
@@ -7960,6 +7985,91 @@
         {
           "url": "https://dfat.smartygrants.com.au/ACDGP2026-27",
           "checked_on": "2026-12-14",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aidc-shark-island-feature-docs-2027",
+    "name": "Shark Island Foundation Feature Docs Pitch 2027",
+    "org": "Australian International Documentary Conference and Shark Island Foundation",
+    "country": "Australia",
+    "city_region": "Sydney pitch; selected teams attend Kangaroo Valley, NSW",
+    "source_url": "https://www.aidc.com.au/pitches-marketplace/shark-island-foundation-feature-docs-pitch/",
+    "status": "Applications open through AIDC Cut to the Chase",
+    "status_class": "open",
+    "category": "H",
+    "opens": "Open at verification; opening date not recorded",
+    "closes": "2027-01-29 at 23:59 AEDT (22:59 Brisbane)",
+    "recurring": true,
+    "eligibility": "Applicants 18 or older; at least one Australian team member with an Australian ABN; a feature documentary of 75 minutes or more in development. An eligible AIDC pass is required. Documentary Australia approval is required before payment.",
+    "au_eligible": "Yes in principle via a qualifying team with an Australian ABN holder. No project or team eligibility confirmed.",
+    "requires_local": "If shortlisted, in-person Sydney pitch during 8 to 11 March 2027. Two team members must be available for the Kangaroo Valley lab on 11 to 14 May 2027.",
+    "stage": "Feature documentary in development; not website development, facilities or general production funding.",
+    "themes": [
+      "film-music"
+    ],
+    "funding_amount": "A$25,000 per project for up to four projects",
+    "funding_currency": "AUD",
+    "support_type": "Competitive documentary development grant and residential lab",
+    "equity": "No equity provisions assessed; review award agreement.",
+    "other_benefits": "Four-day creative development lab for two team members per funded project.",
+    "ip_conditions": "Award and rights terms not reviewed. Independently confirm documentary rights, access and relevant community and cultural permissions.",
+    "matching_required": "No matching requirement verified. Eligible AIDC pass required; costs and travel support not verified.",
+    "key_documents": "See Cut to the Chase submission guidelines for pitch materials. Documentary Australia approval is a separate process before payment.",
+    "difficulty": "Competitive; maximum four grants, team availability and separate approval.",
+    "project_match": "Grain by Grain, only if framed as a qualifying Australian feature documentary in development.",
+    "why_relevant": "Development support pairs story work with producer and marketplace connections. It would support the film, not the infrastructure portrayed.",
+    "risks": "Documentary team, 75-minute feature treatment, relevant permissions and Documentary Australia eligibility are not confirmed. Do not buy a pass on the strength of this listing alone.",
+    "confidence": "Previous rounds and current organiser deadline and eligibility are documented; individual fit and agreement terms unverified.",
+    "verify": "Check Documentary Australia eligibility and the pass cost before deciding; read the award agreement and confirm team availability.",
+    "scores": {
+      "elig": 3,
+      "value": 3,
+      "align": 4,
+      "early": 4,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 3,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Grain by Grain feature documentary",
+      "framing": "Show whose decisions and experiences carry the Australian story, and what a development lab would help the documentary team test.",
+      "next_step": "Confirm a feature treatment, a willing qualified team and the separate eligibility route before spending."
+    },
+    "verification": {
+      "checked_on": "2026-12-17",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "closes",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "other_benefits"
+      ],
+      "unverified_fields": [
+        "opens",
+        "equity",
+        "ip_conditions",
+        "matching_required",
+        "key_documents"
+      ],
+      "notes": "Organiser pages confirm headline funding, application route, deadline in AEDT, ABN-holder condition, in-person pitch, two-person lab and documentary approval gate. Pass cost, rights, matching and agreement unverified. No application started.",
+      "sources": [
+        {
+          "url": "https://www.aidc.com.au/pitches-marketplace/shark-island-foundation-feature-docs-pitch/",
+          "checked_on": "2026-12-17",
+          "access": "read"
+        },
+        {
+          "url": "https://www.aidc.com.au/pitches-marketplace/cut-to-the-chase-2/",
+          "checked_on": "2026-12-17",
           "access": "read"
         }
       ]

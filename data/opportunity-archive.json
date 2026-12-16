@@ -3641,6 +3641,229 @@
           }
         ]
       }
+    },
+    {
+      "id": "ieee-undp-genai-cities-phase-1-2026",
+      "programme_id": "ieee-undp-genai-cities-2026",
+      "round_name": "IEEE and UNDP GenAI for Good Challenge: Cities Edition, Phase 1",
+      "closed_on": "2026-12-13 23:59 America/New_York",
+      "archived_on": "2026-12-17",
+      "reason": "IEEE confirms applications are closed and the challenge is underway. This does not close the wider programme permanently.",
+      "sources": [
+        {
+          "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+          "checked_on": "2026-12-17",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "1b3fd4d5c1675d580e53735356646fcf404ad4d2",
+      "record": {
+        "id": "ieee-undp-genai-cities-2026",
+        "name": "IEEE HT / UNDP GenAI for Good: Cities Edition",
+        "org": "IEEE Humanitarian Technologies and UNDP",
+        "country": "International",
+        "city_region": "Pristina, Rivne and Skopje pilots",
+        "source_url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+        "status": "Applications open",
+        "status_class": "open",
+        "category": "F",
+        "opens": "2026-11-05 at 00:00 EST",
+        "closes": "2026-12-13 at 23:59 EST; 2026-12-14 at 14:59 Brisbane AEST",
+        "recurring": false,
+        "eligibility": "Informal teams of two or more adults; companies excluded; sanctions and local law apply",
+        "au_eligible": "Global route permits Australians in principle; personal eligibility unestablished",
+        "requires_local": "Designated foreign-city use case; travel requirements unverified",
+        "stage": "Technical assessment and proposal, then prototype and pilot selection",
+        "themes": [
+          "civic-tech",
+          "ai-assistants",
+          "smart-communities",
+          "sustainable-dev"
+        ],
+        "funding_amount": "Nine US$10,000 prototype grants; three winners eligible for up to US$30,000 further pilot funding",
+        "funding_currency": "USD",
+        "support_type": "Prototype grant and conditional pilot award",
+        "equity": "No equity advertised; separate pilot agreement unreviewed",
+        "other_benefits": "Technical support and city collaboration",
+        "ip_conditions": "Rules require Apache 2.0 outputs and fine-tuning data, permissive dependencies, non-confidential submissions and perpetual sponsor use rights. Page also restricts personal financial gain/patent rights.",
+        "matching_required": "No fixed percentage verified; teams bear excess prototype costs",
+        "key_documents": "Narrative application and technical assessment",
+        "difficulty": "High",
+        "project_match": "Approved civic and human-centred AI capabilities",
+        "why_relevant": "A foreign municipal demonstration route, not Australian kiosk deployment or Genesis/Geode funding.",
+        "risks": "Original unpublished-submission rule may conflict with portfolio reuse. GENIE.AI mandatory. One-year commitment. Existing licences unchanged; no team or readiness assumed.",
+        "confidence": "Official rules reviewed; applicant and contract gates unresolved",
+        "verify": "Resolve original-work/background-IP compatibility, teammate, technical capability, pilot costs and travel before applying.",
+        "scores": {
+          "elig": 3,
+          "value": 3,
+          "align": 4,
+          "early": 3,
+          "infra": 4,
+          "ip": 1,
+          "reloc": 3,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A rights-cleared municipal AI work package",
+          "framing": "Address one actual city need with bounded public benefit.",
+          "next_step": "Review licence and original-work gates before selecting a use case."
+        },
+        "verification": {
+          "checked_on": "2026-11-09",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "eligibility",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "other_benefits",
+            "ip_conditions",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "au_eligible",
+            "requires_local",
+            "equity",
+            "matching_required"
+          ],
+          "notes": "Full rules reviewed. Separate pilot contract not reviewed. No ownership changes authorised. Source date reflects Brisbane review date.",
+          "sources": [
+            {
+              "url": "https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            },
+            {
+              "url": "https://ieeeht.org/wp-content/uploads/2026/10/GenAI-for-Good-Challenge_-Cities-Edition-2026-Official-Rules.pdf",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            },
+            {
+              "url": "https://www.undp.org/eurasia/blog/undp-and-ieee-invite-innovators-develop-ai-solutions-urban-challenges",
+              "checked_on": "2026-11-09",
+              "access": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-science-health-twin-privacy-call-2026-27",
+      "programme_id": "open-science-health-twin-privacy-2026",
+      "round_name": "Open Science Foundation verifiable privacy for digital health twins, 2026-27 call",
+      "closed_on": "2026-12-15 23:59:59 Europe/Berlin",
+      "archived_on": "2026-12-17",
+      "reason": "The foundation marks the 15 December intake closed and lists planned decisions on 15 January 2027. No successor intake verified.",
+      "sources": [
+        {
+          "url": "https://opening.science/apply/health-twin-privacy-2026/",
+          "checked_on": "2026-12-17",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "1b3fd4d5c1675d580e53735356646fcf404ad4d2",
+      "record": {
+        "id": "open-science-health-twin-privacy-2026",
+        "name": "Open Science Foundation: Verifiable privacy for digital health twins",
+        "org": "Open Science Stiftung (Open Science Foundation)",
+        "country": "Switzerland; worldwide applicants",
+        "city_region": "Research location not restricted on reviewed call",
+        "source_url": "https://opening.science/apply/health-twin-privacy-2026/",
+        "status": "Open; conditional research lead with licensing and disclosure gates",
+        "status_class": "open",
+        "category": "E",
+        "opens": "Published 1 November 2026; currently labelled open",
+        "closes": "2026-12-15 at 23:59:59 CET (2026-12-16 at 08:59:59 Brisbane AEST)",
+        "recurring": false,
+        "eligibility": "Independent or institution-based researchers worldwide, individually or in small teams; one application per person; existing runnable open-source artefact required",
+        "au_eligible": "Australians included by worldwide scope; legal compliance and award checks remain",
+        "requires_local": "No Swiss incorporation or relocation requirement stated; agreement unreviewed",
+        "stage": "Testable privacy research question and existing open artefact; 6, 9 or 12 months from 1 February 2027",
+        "themes": [
+          "privacy-data",
+          "digital-twin",
+          "health",
+          "ai-assistants"
+        ],
+        "funding_amount": "Up to CHF20,000; CHF200,000 total call pool",
+        "funding_currency": "CHF",
+        "support_type": "Research grant covering personnel, compute and data access",
+        "equity": "No equity investment advertised; final agreement unreviewed",
+        "other_benefits": "Written assessment feedback; no facilities or residency package established",
+        "ip_conditions": "Rights retained, but code must be public from first commit under an OSI-approved licence; reports and eligible non-personal research data openly licensed; personal research data must not be published. Noncommercial, source-available and field-of-use restrictions excluded. Patent/background rights require agreement. Existing project licences are unchanged.",
+        "matching_required": "No fixed matching contribution published; award agreement unreviewed",
+        "key_documents": "Proposal up to 800 words, question/claim/measurement, budget, data/ethics and AI-use answers, runnable repository, introduction video up to 90 seconds and connected ORCID/LinkedIn/Bluesky profile",
+        "difficulty": "High: research artefact, open licensing and peer-review commitment",
+        "project_match": "A separable Aura or Genesis owner-held health-data privacy research component",
+        "why_relevant": "Potential fit for a verifiable consent/privacy experiment using synthetic data. Not clinical validation, HBOT treatment funding or Geode chamber construction.",
+        "risks": "Research question/reference published through 14 April 2027 even if unfunded. Up to four peer reviews within 14 days after deadline. Official assessment sends research context through AI/search providers; optional own-key practice is separate. No applicant, ethics clearance or licence compatibility established.",
+        "confidence": "Partial official source check; conditional fit",
+        "verify": "Check separable open-licensed scope, publication and data handling, researcher readiness, legal/ethics requirements and final grant agreement. Call rules may change.",
+        "scores": {
+          "elig": 4,
+          "value": 3,
+          "align": 5,
+          "early": 3,
+          "infra": 1,
+          "ip": 2,
+          "reloc": 5,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "Owner-verifiable personal health-data privacy",
+          "framing": "A bounded question with a falsifiable measurement and reproducible synthetic-data experiment.",
+          "next_step": "Decide whether disclosure and open-output conditions fit a genuinely separable research component before preparing an application."
+        },
+        "verification": {
+          "checked_on": "2026-11-12",
+          "result": "partial",
+          "confirmed_fields": [
+            "au_eligible",
+            "closes",
+            "eligibility",
+            "funding_amount",
+            "ip_conditions",
+            "key_documents",
+            "opens",
+            "other_benefits",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "equity",
+            "matching_required",
+            "requires_local"
+          ],
+          "notes": "Call, terms, privacy notice and legal notice read. New lead only; no licence changes, account connections, API keys, application or data disclosure made. Rules are provisional; final agreement unreviewed. False recurring flag means no repeat call established.",
+          "sources": [
+            {
+              "url": "https://opening.science/apply/health-twin-privacy-2026/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://opening.science/apply/health-twin-privacy-2026/terms/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://opening.science/apply/health-twin-privacy-2026/privacy/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            },
+            {
+              "url": "https://opening.science/impressum/",
+              "checked_on": "2026-11-12",
+              "access": "read"
+            }
+          ]
+        }
+      }
     }
   ]
 }
