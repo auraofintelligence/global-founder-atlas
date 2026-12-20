@@ -6216,8 +6216,8 @@
     "country": "Global, subject to US charitable-grant eligibility",
     "city_region": "Distributed; Embedded host timezone requirements apply",
     "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-    "status": "Letters of Intent open; concept-stage eligibility conflicts between official FAQ and full RFP",
-    "status_class": "open",
+    "status": "Letters of Intent closed; invitation stage is not open to new applicants",
+    "status_class": "closed",
     "category": "G",
     "opens": "2026-10-20 (LOI portal opening in RFP)",
     "closes": "2026-12-17 at 23:59 PST (UTC-8); 2026-12-18 at 17:59 Brisbane AEST",
@@ -6263,7 +6263,7 @@
       "next_step": "Check project maturity and builder evidence, clarify contradictory eligibility guidance and review licence compatibility before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-21",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -6283,7 +6283,7 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Separate from existing Mozilla Human-Scale AI Incubator. Official FAQ updated 25 October says working technology/users are unnecessary; full RFP pp7-8 excludes idea-only projects except Creative Advocacy. Retain both without resolving by assumption. Independent track has senior leadership expectations; Embedded needs advertised host alignment/timezone compatibility. Funding, deadline and default IP terms verified, but individual eligibility and final agreement are not. AI use must be supportive rather than generating complete application responses. The current FAQ retains the same letter-of-intent deadline and no-extension policy. Concept-stage evidence caveat retained.",
+      "notes": "Separate from existing Mozilla Human-Scale AI Incubator. Official FAQ updated 25 October says working technology/users are unnecessary; full RFP pp7-8 excludes idea-only projects except Creative Advocacy. Retain both without resolving by assumption. Independent track has senior leadership expectations; Embedded needs advertised host alignment/timezone compatibility. Funding, deadline and default IP terms verified, but individual eligibility and final agreement are not. AI use must be supportive rather than generating complete application responses. The current FAQ retains the same letter-of-intent deadline and no-extension policy. Concept-stage evidence caveat retained. Recheck: Mozilla gives the elapsed Letter of Intent deadline, rejects late submissions and does not grant extensions. This is not the closure of the invited stage or any future fellowship.",
       "sources": [
         {
           "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
@@ -6308,6 +6308,11 @@
         {
           "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
           "checked_on": "2026-12-17",
+          "access": "read"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "checked_on": "2026-12-21",
           "access": "read"
         }
       ]
@@ -7090,8 +7095,8 @@
     "country": "International",
     "city_region": "Remote; check participation terms",
     "source_url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
-    "status": "Applications open",
-    "status_class": "open",
+    "status": "2026 applications closed; no successor intake verified",
+    "status_class": "closed",
     "category": "H",
     "opens": "2026-11-16 at 08:00 US Eastern",
     "closes": "2026-12-18 at 17:00 US Eastern (2026-12-19 at 08:00 Brisbane)",
@@ -7135,7 +7140,7 @@
       "next_step": "Review the actual Unity build and obligations before deciding whether to apply."
     },
     "verification": {
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-21",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -7155,7 +7160,7 @@
         "ip_conditions",
         "matching_required"
       ],
-      "notes": "Terms confirm dates and award; no submission or project readiness check. The current programme page confirms applications open and the 18 December US Eastern deadline.",
+      "notes": "Terms confirm dates and award; no submission or project readiness check. The current programme page confirms applications open and the 18 December US Eastern deadline. Recheck: Unity explicitly confirms that applications for this edition are closed. This is distinct from Unity for Humanity.",
       "sources": [
         {
           "url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
@@ -7165,6 +7170,11 @@
         {
           "url": "https://unity.com/unity-fellowship",
           "checked_on": "2026-12-17",
+          "access": "read"
+        },
+        {
+          "url": "https://activation.unity3d.com/unity-fellowship",
+          "checked_on": "2026-12-21",
           "access": "read"
         }
       ]
@@ -7367,11 +7377,11 @@
     "country": "Australia",
     "city_region": "Social outcomes for Queenslanders",
     "source_url": "https://www.socialimpacthub.org/ready-to-launch-fund",
-    "status": "Expressions of interest open",
-    "status_class": "open",
+    "status": "Round 1 EOI closed; future rounds announced without a verified date",
+    "status_class": "recurring",
     "category": "G",
-    "opens": "2026-11-19; opening time not stated",
-    "closes": "2026-12-18 at 17:00 AEST (Brisbane time)",
+    "opens": "Future EOI dates not announced",
+    "closes": "Round 1: 2026-12-18 at 17:00 AEST (Brisbane time); future cutoff not announced",
     "recurring": false,
     "eligibility": "Early-stage impact-driven organisations with a core eligible Queensland social outcome and innovation or technology focus. Eligible structures include co-operatives, companies and sole traders with an incorporation plan. Genuine social enterprise evidence is required for relevant structures.",
     "au_eligible": "Australian structures can apply where all six programme criteria are met; physical Queensland headquarters are not essential.",
@@ -7412,7 +7422,7 @@
       "next_step": "Test an actual buyer and a three-year repayment case before treating this as finance."
     },
     "verification": {
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-21",
       "result": "partial",
       "confirmed_fields": [
         "au_eligible",
@@ -7420,7 +7430,6 @@
         "eligibility",
         "funding_amount",
         "key_documents",
-        "opens",
         "other_benefits",
         "requires_local",
         "stage",
@@ -7430,9 +7439,10 @@
       "unverified_fields": [
         "equity",
         "ip_conditions",
-        "matching_required"
+        "matching_required",
+        "opens"
       ],
-      "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified. The current public page confirms expressions of interest are open until 18 December at 5 pm Brisbane.",
+      "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified. The current public page confirms expressions of interest are open until 18 December at 5 pm Brisbane. Recheck: The delivery partner confirms Round 1 closed and says future rounds will follow. No new application window verified.",
       "sources": [
         {
           "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
@@ -7452,6 +7462,11 @@
         {
           "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
           "checked_on": "2026-12-17",
+          "access": "read"
+        },
+        {
+          "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+          "checked_on": "2026-12-21",
           "access": "read"
         }
       ]
@@ -8003,7 +8018,7 @@
     "opens": "Open at verification; opening date not recorded",
     "closes": "2027-01-29 at 23:59 AEDT (22:59 Brisbane)",
     "recurring": true,
-    "eligibility": "Applicants 18 or older; at least one Australian team member with an Australian ABN; a feature documentary of 75 minutes or more in development. An eligible AIDC pass is required. Documentary Australia approval is required before payment.",
+    "eligibility": "Applicants 18+; at least one Australian team member with an Australian ABN; feature documentary (75 minutes or longer) in development. Register for an eligible Business or All Access pass (in person or online). If selected, pitch in Sydney during 8-11 March and have two team members available for the 11-14 May lab. Documentary Australia approval or intent to apply is required; approval is required before payment.",
     "au_eligible": "Yes in principle via a qualifying team with an Australian ABN holder. No project or team eligibility confirmed.",
     "requires_local": "If shortlisted, in-person Sydney pitch during 8 to 11 March 2027. Two team members must be available for the Kangaroo Valley lab on 11 to 14 May 2027.",
     "stage": "Feature documentary in development; not website development, facilities or general production funding.",
@@ -8014,10 +8029,10 @@
     "funding_currency": "AUD",
     "support_type": "Competitive documentary development grant and residential lab",
     "equity": "No equity provisions assessed; review award agreement.",
-    "other_benefits": "Four-day creative development lab for two team members per funded project.",
+    "other_benefits": "Four-day creative development lab for two team members per funded project. An eligible Online All Access pass is listed at A$690 or A$520 for qualifying concession holders; the selected pitch is still in person.",
     "ip_conditions": "Award and rights terms not reviewed. Independently confirm documentary rights, access and relevant community and cultural permissions.",
     "matching_required": "No matching requirement verified. Eligible AIDC pass required; costs and travel support not verified.",
-    "key_documents": "See Cut to the Chase submission guidelines for pitch materials. Documentary Australia approval is a separate process before payment.",
+    "key_documents": "Apply through Cut to the Chase. Documentary Australia fiscal sponsorship is separate; applying before the pitch entry is recommended, not required. The preceding sponsorship round closes 25 January 2027 at 17:00 AEDT (16:00 Brisbane).",
     "difficulty": "Competitive; maximum four grants, team availability and separate approval.",
     "project_match": "Grain by Grain, only if framed as a qualifying Australian feature documentary in development.",
     "why_relevant": "Development support pairs story work with producer and marketplace connections. It would support the film, not the infrastructure portrayed.",
@@ -8040,7 +8055,7 @@
       "next_step": "Confirm a feature treatment, a willing qualified team and the separate eligibility route before spending."
     },
     "verification": {
-      "checked_on": "2026-12-17",
+      "checked_on": "2026-12-21",
       "result": "partial",
       "confirmed_fields": [
         "status",
@@ -8060,7 +8075,7 @@
         "matching_required",
         "key_documents"
       ],
-      "notes": "Organiser pages confirm headline funding, application route, deadline in AEDT, ABN-holder condition, in-person pitch, two-person lab and documentary approval gate. Pass cost, rights, matching and agreement unverified. No application started.",
+      "notes": "Organiser pages confirm headline funding, application route, deadline in AEDT, ABN-holder condition, in-person pitch, two-person lab and documentary approval gate. Pass cost, rights, matching and agreement unverified. No application started. AIDC confirms online-pass eligibility and in-person pitch if selected. Documentary Australia lists the prior round deadline; its application terms list a separate A$165 fee including GST. Confirm the team, screen rights, impact case and applicable fees before spending. No applicant eligibility or final award terms verified.",
       "sources": [
         {
           "url": "https://www.aidc.com.au/pitches-marketplace/shark-island-foundation-feature-docs-pitch/",
@@ -8070,6 +8085,26 @@
         {
           "url": "https://www.aidc.com.au/pitches-marketplace/cut-to-the-chase-2/",
           "checked_on": "2026-12-17",
+          "access": "read"
+        },
+        {
+          "url": "https://www.aidc.com.au/pitches-marketplace/shark-island-foundation-feature-docs-pitch/",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        },
+        {
+          "url": "https://www.aidc.com.au/attend/passes/",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        },
+        {
+          "url": "https://documentaryaustralia.com.au/fiscal-sponsorship-how-to-apply/",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        },
+        {
+          "url": "https://documentaryaustralia.com.au/terms-and-conditions/",
+          "checked_on": "2026-12-21",
           "access": "read"
         }
       ]

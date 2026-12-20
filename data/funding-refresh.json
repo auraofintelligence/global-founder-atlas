@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-17",
+  "checked_on": "2026-12-21",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
   "programmes_after": 80,
-  "active_programmes": 71,
+  "active_programmes": 69,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -60,31 +60,33 @@
     "natgeo-human-thread-2026",
     "innovate-uk-bridgeai-assurance-phase-1-2026",
     "ieee-undp-genai-cities-phase-1-2026",
-    "open-science-health-twin-privacy-call-2026-27"
+    "open-science-health-twin-privacy-call-2026-27",
+    "queensland-ready-to-launch-round-1-2026",
+    "mozilla-fellowship-2027-letter-of-intent",
+    "unity-fellowship-2026-applications"
   ],
   "closed_programme_ids": [
     "canada-startup-visa",
     "ehf-giv",
     "innovate-uk-efficient-ai-2026",
-    "traces-art-science",
-    "hiig-impact-ai-2027",
-    "cities-deliver-ai-2026",
     "innovate-uk-bridgeai-assurance-2026",
-    "ieee-undp-genai-cities-2026",
-    "open-science-health-twin-privacy-2026"
-  ],
-  "scope": "Targeted source check. Added one documentary development call, archived two officially closed intakes and rechecked three upcoming deadlines. Not a full eligibility or award-agreement audit.",
-  "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
-  "latest_new_ids": [
-    "aidc-shark-island-feature-docs-2027"
-  ],
-  "latest_archived_round_ids": [
-    "ieee-undp-genai-cities-phase-1-2026",
-    "open-science-health-twin-privacy-call-2026-27"
-  ],
-  "reviewed_ids": [
+    "traces-art-science",
+    "mozilla-fellowship-2027",
+    "cities-deliver-ai-2026",
+    "hiig-impact-ai-2027",
     "ieee-undp-genai-cities-2026",
     "open-science-health-twin-privacy-2026",
+    "unity-fellowship-2026"
+  ],
+  "scope": "Targeted source check: three expired intakes archived; AIDC application and sponsorship sequence clarified. No new verified direct programme added.",
+  "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
+  "latest_new_ids": [],
+  "latest_archived_round_ids": [
+    "queensland-ready-to-launch-round-1-2026",
+    "mozilla-fellowship-2027-letter-of-intent",
+    "unity-fellowship-2026-applications"
+  ],
+  "reviewed_ids": [
     "queensland-ready-to-launch-2026",
     "mozilla-fellowship-2027",
     "unity-fellowship-2026",

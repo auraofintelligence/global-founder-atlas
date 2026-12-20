@@ -3864,6 +3864,342 @@
           ]
         }
       }
+    },
+    {
+      "id": "queensland-ready-to-launch-round-1-2026",
+      "programme_id": "queensland-ready-to-launch-2026",
+      "round_name": "Ready to Launch Fund, Round 1",
+      "closed_on": "2026-12-18 17:00 Australia/Brisbane",
+      "archived_on": "2026-12-21",
+      "reason": "The delivery partner confirms Round 1 closed and says future rounds will follow. No new application window verified.",
+      "sources": [
+        {
+          "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "af7d33c7a694187641d78f4ec1329a2f8cfe7d17",
+      "record": {
+        "id": "queensland-ready-to-launch-2026",
+        "name": "Queensland Ready to Launch Fund: Round 1",
+        "org": "Social Impact Hub Foundation for Queensland Government",
+        "country": "Australia",
+        "city_region": "Social outcomes for Queenslanders",
+        "source_url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+        "status": "Expressions of interest open",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-11-19; opening time not stated",
+        "closes": "2026-12-18 at 17:00 AEST (Brisbane time)",
+        "recurring": false,
+        "eligibility": "Early-stage impact-driven organisations with a core eligible Queensland social outcome and innovation or technology focus. Eligible structures include co-operatives, companies and sole traders with an incorporation plan. Genuine social enterprise evidence is required for relevant structures.",
+        "au_eligible": "Australian structures can apply where all six programme criteria are met; physical Queensland headquarters are not essential.",
+        "requires_local": "Queenslanders must be a target beneficiary group of the business model and social impact.",
+        "stage": "Early-stage model with credible plan for sustainable revenue and repayment; stage gates after the EOI.",
+        "themes": [
+          "smart-communities",
+          "disaster-resilience",
+          "sustainable-dev"
+        ],
+        "funding_amount": "A$50,000 at zero interest, repayable, plus A$50,000 in capability support (not cash)",
+        "funding_currency": "AUD",
+        "support_type": "Repayable grant and advisory support, not a non-repayable grant",
+        "equity": "No equity purchase described; repayment still required and agreement not reviewed",
+        "other_benefits": "Diagnostic and financial modelling support, then tailored advisory support if invited through the gates.",
+        "ip_conditions": "Grant agreement and IP or disclosure obligations not independently verified.",
+        "matching_required": "No applicant match percentage verified. Repayment generally begins after one year and is due within three years on agreed terms.",
+        "key_documents": "EOI setting out core purpose, Queensland impact, enterprise structure, stage, and technology or innovation. Financial model and readiness diagnostic at later stages.",
+        "difficulty": "Competitive",
+        "project_match": "Conditional pathway for a trading, place-based Straddie Disaster Kiosks service.",
+        "why_relevant": "A local social enterprise could test a buyer-funded installation and maintenance model if it delivers measurable public benefit and can repay from earned revenue. Not a straightforward capital grant for a free public display.",
+        "risks": "No trading entity, eligible venue, customer, impact outcome, or repayment capacity confirmed. Capability support is valued services and the cash is repayable.",
+        "confidence": "Partial source check",
+        "verify": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified.",
+        "scores": {
+          "elig": 2,
+          "value": 2,
+          "align": 4,
+          "early": 3,
+          "infra": 3,
+          "ip": 1,
+          "reloc": 5,
+          "cred": 4
+        },
+        "pitch": {
+          "project": "Community noticeboard and resilience service",
+          "framing": "Define who benefits, who buys the service and who maintains it.",
+          "next_step": "Test an actual buyer and a three-year repayment case before treating this as finance."
+        },
+        "verification": {
+          "checked_on": "2026-12-17",
+          "result": "partial",
+          "confirmed_fields": [
+            "au_eligible",
+            "closes",
+            "eligibility",
+            "funding_amount",
+            "key_documents",
+            "opens",
+            "other_benefits",
+            "requires_local",
+            "stage",
+            "status",
+            "support_type"
+          ],
+          "unverified_fields": [
+            "equity",
+            "ip_conditions",
+            "matching_required"
+          ],
+          "notes": "Official guidelines and provider application page reviewed. Portal landing route resolves; no account or submission tested. Final agreement and applicant readiness not verified. The current public page confirms expressions of interest are open until 18 December at 5 pm Brisbane.",
+          "sources": [
+            {
+              "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+              "checked_on": "2026-11-26",
+              "access": "read"
+            },
+            {
+              "url": "https://static1.squarespace.com/static/5f1a5be573ad9470f2ad8b29/t/6afbf69a492e7613521bbb0f/1794897562894/Ready%2Bto%2BLaunch%2BFund_Guidelines.pdf",
+              "checked_on": "2026-11-26",
+              "access": "read"
+            },
+            {
+              "url": "https://sih.grantplatform.com/",
+              "checked_on": "2026-11-26",
+              "access": "landing page read; authenticated application not tested"
+            },
+            {
+              "url": "https://www.socialimpacthub.org/ready-to-launch-fund",
+              "checked_on": "2026-12-17",
+              "access": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mozilla-fellowship-2027-letter-of-intent",
+      "programme_id": "mozilla-fellowship-2027",
+      "round_name": "2027 Mozilla Fellowship, Letter of Intent",
+      "closed_on": "2026-12-17 23:59 America/Los_Angeles",
+      "archived_on": "2026-12-21",
+      "reason": "Mozilla gives the elapsed Letter of Intent deadline, rejects late submissions and does not grant extensions. This is not the closure of the invited stage or any future fellowship.",
+      "sources": [
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "af7d33c7a694187641d78f4ec1329a2f8cfe7d17",
+      "record": {
+        "id": "mozilla-fellowship-2027",
+        "name": "Mozilla Foundation 2027 Fellowship",
+        "org": "Mozilla Foundation",
+        "country": "Global, subject to US charitable-grant eligibility",
+        "city_region": "Distributed; Embedded host timezone requirements apply",
+        "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "status": "Letters of Intent open; concept-stage eligibility conflicts between official FAQ and full RFP",
+        "status_class": "open",
+        "category": "G",
+        "opens": "2026-10-20 (LOI portal opening in RFP)",
+        "closes": "2026-12-17 at 23:59 PST (UTC-8); 2026-12-18 at 17:59 Brisbane AEST",
+        "recurring": true,
+        "eligibility": "Individual technical builders with a charitable public-benefit project. Independent track targets senior recognised innovators with independent leadership; Embedded track targets experienced builders working with an advertised host. FAQ says working technology/users are not required, while RFP excludes idea-only projects except Creative Advocacy; clarification is required before claiming concept eligibility.",
+        "au_eligible": "Global individual applicant route, including Australians in principle, subject to legal ability to receive US charitable funds, banking, grant review and programme-specific conditions. No individual eligibility determination is assumed.",
+        "requires_local": "Independent track has no local residency requirement identified. Embedded applicants must accommodate their selected host timezones. Paid travel to kickoff and MozFest is described; individual travel/visa feasibility is unverified.",
+        "stage": "Evidence of ability to build and deliver within 12 months; official FAQ/RFP conflict on idea-only projects remains unresolved.",
+        "themes": [
+          "ai-assistants",
+          "privacy-data",
+          "civic-tech",
+          "compute",
+          "creative-tech"
+        ],
+        "funding_amount": "Independent: USD 125,000 total (100,000 stipend + 25,000 project budget). Embedded: USD 100,000 total (75,000 stipend + 25,000 project budget). Twelve months from 1 June 2027.",
+        "funding_currency": "USD",
+        "support_type": "Individual fellowship stipend and project grant",
+        "equity": "Fellowship/grant, not an advertised equity investment; detailed award agreement unreviewed.",
+        "other_benefits": "Cohort, coaching, programme support and advertised all-expenses-paid travel to Fellowship kickoff and MozFest.",
+        "ip_conditions": "Fellow owns created IP, but funded code and non-confidential content must be released under open licences determined with Mozilla. Working openly is expected. Exact licence and background-IP agreement remain unreviewed; existing project licence unchanged.",
+        "matching_required": "No cash-match requirement identified in reviewed call, RFP or FAQ; final grant agreement unreviewed.",
+        "key_documents": "English Letter of Intent: individual experience and builder evidence, project scope, public-benefit case, target users, traction/stage, quarterly milestones, open-work plan and AI-use disclosure. Shortlisted full application follows.",
+        "difficulty": "High; ten fellowships advertised with proven-builder and leadership expectations",
+        "project_match": "A bounded technical consent or owner-controlled-data component associated with Genesis, or community-controlled local AI/public infrastructure associated with Straddie Disaster Kiosks; not clinical HBOT evidence or full hardware funding.",
+        "why_relevant": "Sovereign AI/public infrastructure and human-agency themes offer a conditional research/build route for existing approved projects. Thematic fit does not establish maturity, applicant capability, host agreement or licence compatibility.",
+        "risks": "Official sources conflict on idea-only eligibility. Pure philosophical reflection is not eligible outside Creative Advocacy. Senior-track record, charitable benefit, technical deliverability and open licensing are substantive gates. No clinical programme, operational kiosk, partner or eligible entity is assumed.",
+        "confidence": "Partial source check; official eligibility conflict recorded",
+        "verify": "Resolve FAQ/RFP concept-stage conflict; assess actual builder evidence, track and host/timezone fit, public benefit, background-IP/open-licence permission and award terms before preparing any application.",
+        "scores": {
+          "elig": 2,
+          "value": 4,
+          "align": 5,
+          "early": 2,
+          "infra": 2,
+          "ip": 2,
+          "reloc": 4,
+          "cred": 2
+        },
+        "pitch": {
+          "project": "A bounded community-controlled AI or consent tool",
+          "framing": "Demonstrate a technically deliverable public-benefit component that puts control in users’ hands, without claiming unbuilt deployments or clinical findings.",
+          "next_step": "Check project maturity and builder evidence, clarify contradictory eligibility guidance and review licence compatibility before deciding whether to apply."
+        },
+        "verification": {
+          "checked_on": "2026-12-17",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "funding_amount",
+            "support_type",
+            "other_benefits",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "eligibility",
+            "au_eligible",
+            "requires_local",
+            "stage",
+            "equity",
+            "ip_conditions",
+            "matching_required"
+          ],
+          "notes": "Separate from existing Mozilla Human-Scale AI Incubator. Official FAQ updated 25 October says working technology/users are unnecessary; full RFP pp7-8 excludes idea-only projects except Creative Advocacy. Retain both without resolving by assumption. Independent track has senior leadership expectations; Embedded needs advertised host alignment/timezone compatibility. Funding, deadline and default IP terms verified, but individual eligibility and final agreement are not. AI use must be supportive rather than generating complete application responses. The current FAQ retains the same letter-of-intent deadline and no-extension policy. Concept-stage evidence caveat retained.",
+          "sources": [
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            },
+            {
+              "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-2.pdf",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+              "checked_on": "2026-10-29",
+              "access": "read"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "checked_on": "2026-12-17",
+              "access": "read"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "unity-fellowship-2026-applications",
+      "programme_id": "unity-fellowship-2026",
+      "round_name": "Unity Fellowship 2026 applications",
+      "closed_on": "2026-12-18 17:00 America/New_York",
+      "archived_on": "2026-12-21",
+      "reason": "Unity explicitly confirms that applications for this edition are closed. This is distinct from Unity for Humanity.",
+      "sources": [
+        {
+          "url": "https://activation.unity3d.com/unity-fellowship",
+          "checked_on": "2026-12-21",
+          "access": "read"
+        }
+      ],
+      "snapshot_commit": "af7d33c7a694187641d78f4ec1329a2f8cfe7d17",
+      "record": {
+        "id": "unity-fellowship-2026",
+        "name": "Unity Fellowship 2026",
+        "org": "Unity Technologies",
+        "country": "International",
+        "city_region": "Remote; check participation terms",
+        "source_url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
+        "status": "Applications open",
+        "status_class": "open",
+        "category": "H",
+        "opens": "2026-11-16 at 08:00 US Eastern",
+        "closes": "2026-12-18 at 17:00 US Eastern (2026-12-19 at 08:00 Brisbane)",
+        "recurring": false,
+        "eligibility": "Independent developer or studio with a playable Unity game and a public commercial release planned before 1 March 2028; check full terms.",
+        "au_eligible": "Potential Australian route, subject to all entrant and project terms",
+        "requires_local": "No relocation requirement verified",
+        "stage": "Playable Unity demo and commercial release plan required",
+        "themes": [
+          "creative-tech",
+          "immersive-media",
+          "xr-spatial"
+        ],
+        "funding_amount": "US$50,000 each for ten selected projects",
+        "funding_currency": "USD",
+        "support_type": "Game development award and programme support",
+        "equity": "Non-dilutive award",
+        "other_benefits": "Unity programme support; check exact obligations",
+        "ip_conditions": "Review application-content and publicity terms before sharing proprietary artefacts.",
+        "matching_required": "No cash match identified",
+        "key_documents": "Playable build, game pitch and development/release plan",
+        "difficulty": "Competitive",
+        "project_match": "Standalone Aura Genesis Protocol game in Unity",
+        "why_relevant": "Possible only as a playable commercial game; broad Aura platform, research or training development is not the funded project.",
+        "risks": "Playable build and timeline not verified. Do not upload confidential material or assume eligibility.",
+        "confidence": "Partial source check",
+        "verify": "Terms confirm dates and award; no submission or project readiness check.",
+        "scores": {
+          "elig": 3,
+          "value": 4,
+          "align": 4,
+          "early": 1,
+          "infra": 3,
+          "ip": 1,
+          "reloc": 5,
+          "cred": 4
+        },
+        "pitch": {
+          "project": "Standalone Aura Genesis Protocol game in Unity",
+          "framing": "Present a playable standalone digital game with its own audience and release plan.",
+          "next_step": "Review the actual Unity build and obligations before deciding whether to apply."
+        },
+        "verification": {
+          "checked_on": "2026-12-17",
+          "result": "partial",
+          "confirmed_fields": [
+            "status",
+            "opens",
+            "closes",
+            "eligibility",
+            "au_eligible",
+            "stage",
+            "funding_amount",
+            "support_type",
+            "equity",
+            "other_benefits",
+            "key_documents"
+          ],
+          "unverified_fields": [
+            "requires_local",
+            "ip_conditions",
+            "matching_required"
+          ],
+          "notes": "Terms confirm dates and award; no submission or project readiness check. The current programme page confirms applications open and the 18 December US Eastern deadline.",
+          "sources": [
+            {
+              "url": "https://unity.com/legal/unity-fellowship-terms-and-conditions",
+              "checked_on": "2026-11-23",
+              "access": "read"
+            },
+            {
+              "url": "https://unity.com/unity-fellowship",
+              "checked_on": "2026-12-17",
+              "access": "read"
+            }
+          ]
+        }
+      }
     }
   ]
 }
