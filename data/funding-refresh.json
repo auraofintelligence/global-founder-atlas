@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-24",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 80,
-  "active_programmes": 69,
+  "programmes_after": 83,
+  "active_programmes": 72,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -35,7 +35,10 @@
     "frrr-small-vital",
     "resilience-canopy-activation",
     "dfat-acdgp-2026-27",
-    "aidc-shark-island-feature-docs-2027"
+    "aidc-shark-island-feature-docs-2027",
+    "xprize-wildfire-impact-pilot-2027",
+    "dfat-getting-to-zero-2027",
+    "redland-community-benefit-fund-2026-27"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -78,18 +81,18 @@
     "open-science-health-twin-privacy-2026",
     "unity-fellowship-2026"
   ],
-  "scope": "Targeted source check: three expired intakes archived; AIDC application and sponsorship sequence clarified. No new verified direct programme added.",
+  "scope": "Targeted source check: three conditional leads added, no verified closures since the prior review. No applicant eligibility confirmed.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
-  "latest_new_ids": [],
-  "latest_archived_round_ids": [
-    "queensland-ready-to-launch-round-1-2026",
-    "mozilla-fellowship-2027-letter-of-intent",
-    "unity-fellowship-2026-applications"
+  "latest_new_ids": [
+    "xprize-wildfire-impact-pilot-2027",
+    "dfat-getting-to-zero-2027",
+    "redland-community-benefit-fund-2026-27"
   ],
+  "latest_archived_round_ids": [],
   "reviewed_ids": [
-    "queensland-ready-to-launch-2026",
-    "mozilla-fellowship-2027",
-    "unity-fellowship-2026",
-    "aidc-shark-island-feature-docs-2027"
+    "xprize-wildfire-impact-pilot-2027",
+    "dfat-getting-to-zero-2027",
+    "redland-community-benefit-fund-2026-27",
+    "genesys-medtech-2026-27"
   ]
 }

@@ -8109,5 +8109,281 @@
         }
       ]
     }
+  },
+  {
+    "id": "xprize-wildfire-impact-pilot-2027",
+    "name": "XPRIZE Wildfire Impact Pilot",
+    "org": "XPRIZE Foundation",
+    "country": "International",
+    "city_region": "Australia and western North America prioritised",
+    "source_url": "https://www.xprize.org/news/announcing-the-xprize-wildfire-impact-pilot",
+    "status": "Applications open; conditional lead only",
+    "status_class": "open",
+    "category": "F",
+    "opens": "2026-12-16",
+    "closes": "2027-01-31; hour and timezone unverified",
+    "recurring": false,
+    "eligibility": "Eligible end-user organisations or authorised test sites with an operational need, legal registration and organisation bank account; Pathway 1 hosts can request matchmaking. Joint proposals need an operational host. Vetting, permissions, participation and deployment readiness apply.",
+    "au_eligible": "Australia explicitly prioritised; no eligible or willing Minjerribah host confirmed.",
+    "requires_local": "Authorised operational host and permitted test site.",
+    "stage": "Two- to nine-month field test with XPRIZE-vetted technology ready by March 2027; not kiosk construction.",
+    "themes": [
+      "disaster-resilience",
+      "climate",
+      "environment-monitoring"
+    ],
+    "funding_amount": "$25,000 to $250,000 per pilot; currency unverified",
+    "funding_currency": "Unverified",
+    "support_type": "Competitive field-test funding",
+    "equity": "No equity requirement identified in the reviewed sources; final terms unverified.",
+    "other_benefits": "No additional support assumed.",
+    "ip_conditions": "Final agreement and project IP/data terms unverified.",
+    "matching_required": "Not confirmed.",
+    "key_documents": "Official form and eligibility rules; evidence of organisational registration, host readiness and site authority.",
+    "difficulty": "Requires an eligible lead and a defined project.",
+    "project_match": "Straddie Disaster Kiosks: adjacent host-led opportunity only",
+    "why_relevant": "A willing agency or land manager could evaluate wildfire detection. Consider a noticeboard interface only with authorised information, clear roles and confirmed eligible costs.",
+    "risks": "A kiosk is not the vetted technology. No host, provider, public warning authority or display budget is confirmed.",
+    "confidence": "Official programme verified; applicant and project eligibility unresolved.",
+    "verify": "Identify whether an authorised host wants to lead and confirm scope, costs and exact cutoff before preparing an application.",
+    "scores": {
+      "elig": 2,
+      "value": 3,
+      "align": 3,
+      "early": 1,
+      "infra": 3,
+      "ip": 1,
+      "reloc": 4,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Straddie Disaster Kiosks: adjacent host-led opportunity only",
+      "framing": "A willing agency or land manager could evaluate wildfire detection. Consider a noticeboard interface only with authorised information, clear roles and confirmed eligible costs.",
+      "next_step": "Identify whether an authorised host wants to lead and confirm scope, costs and exact cutoff before preparing an application."
+    },
+    "verification": {
+      "checked_on": "2026-12-24",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "other_benefits",
+        "matching_required",
+        "closes"
+      ],
+      "notes": "Official announcement and sponsor verify the pilot and Australian priority. Form Q11 and Q13 identify Australia and permit a request for provider matchmaking; a match is not guaranteed. Rolling review; cutoff hour, currency and agreement terms unclear.",
+      "sources": [
+        {
+          "url": "https://www.xprize.org/news/announcing-the-xprize-wildfire-impact-pilot",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://fs26.formsite.com/xY6jEv/xprize-wildfire/index",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1qpDknIEa2HWUaZzxNzjteMP9OS6qM2_u_HqPFte0dO4/edit",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/applications-open-for-2-5-million-xprize-wildfire-impact-pilot-program-to-support-field-testing-of-emerging-technologies-302969566.html",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dfat-getting-to-zero-2027",
+    "name": "Australia-Singapore Getting to Zero (GO8739)",
+    "org": "DFAT and Enterprise Singapore",
+    "country": "Australia / Singapore",
+    "city_region": "Joint Australian and Singapore delivery",
+    "source_url": "https://dcg.smartygrants.com.au/G2Z",
+    "status": "Applications open; conditional lead only",
+    "status_class": "open",
+    "category": "F",
+    "opens": "Open at verification; opening date not recorded",
+    "closes": "Conflicting sources: 2027-03-31 at 22:30 Brisbane in the GrantConnect export; DFAT guidelines 2027-04-30 at 23:55 AEST; DFAT portal end of 30 April. Use the March date for planning only.",
+    "recurring": false,
+    "eligibility": "Eligible Australian SME with ABN, Australian ownership requirements and qualifying insurance; independent Singapore-registered business applying separately, plus eligible Australian research organisation. Individuals and unincorporated groups excluded.",
+    "au_eligible": "Australian SME applicant route exists; no entity or partner eligibility established. Sole-trader treatment is unresolved.",
+    "requires_local": "Independent participating Singapore business and Australian research organisation.",
+    "stage": "Joint development, testing or commercialisation of a low-emissions product or service, 12 to 24 months.",
+    "themes": [
+      "compute",
+      "climate",
+      "sustainable-dev"
+    ],
+    "funding_amount": "Up to A$500,000 per Australian project",
+    "funding_currency": "AUD",
+    "support_type": "Competitive co-innovation grant",
+    "equity": "No equity requirement identified in the reviewed sources; final terms unverified.",
+    "other_benefits": "No additional support assumed.",
+    "ip_conditions": "Final agreement and project IP/data terms unverified.",
+    "matching_required": "At least 50% Australian contribution, cash or eligible mix; funding-source restrictions apply.",
+    "key_documents": "Separate applications to DFAT and Enterprise Singapore; evidence of partners, finances, insurance, project and contributions.",
+    "difficulty": "Requires an eligible lead and a defined project.",
+    "project_match": "Local compute and useful waste heat: partner-led test only",
+    "why_relevant": "Measure useful heat and flexible compute at equal delivered service, including no offtake, backup, pumping, and rebound. Not a rack purchase or assumption of heat revenue.",
+    "risks": "Unresolved deadline conflict, entity and partner eligibility, co-contribution and project IP. No site or partners secured.",
+    "confidence": "Official programme verified; applicant and project eligibility unresolved.",
+    "verify": "Confirm both countries’ cutoffs, eligible lead, consortium, project rights and cost share before proceeding.",
+    "scores": {
+      "elig": 2,
+      "value": 4,
+      "align": 3,
+      "early": 1,
+      "infra": 3,
+      "ip": 1,
+      "reloc": 3,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Local compute and useful waste heat: partner-led test only",
+      "framing": "Measure useful heat and flexible compute at equal delivered service, including no offtake, backup, pumping, and rebound. Not a rack purchase or assumption of heat revenue.",
+      "next_step": "Confirm both countries’ cutoffs, eligible lead, consortium, project rights and cost share before proceeding."
+    },
+    "verification": {
+      "checked_on": "2026-12-24",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "matching_required"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "other_benefits",
+        "opens",
+        "closes",
+        "key_documents"
+      ],
+      "notes": "GrantConnect GO8739 email export dated 23 December reported a March cutoff; guideline and portal display April at different hours. The export is not linked as a public source. No Singapore-route deadline or final agreement verified.",
+      "sources": [
+        {
+          "url": "https://dcg.smartygrants.com.au/G2Z",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://dcg.smartygrants.com.au/d/files/dlm/43f742df4ec912121bce082fe871966efbeedd",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dfat.gov.au/geo/singapore/singapore-australia-green-economy-agreement/singapore-and-australia-getting-zero-factsheet-2026",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "redland-community-benefit-fund-2026-27",
+    "name": "Redland Mayor and Councillors Community Benefit Fund 2026/27",
+    "org": "Redland City Council",
+    "country": "Australia",
+    "city_region": "Redland City including Minjerribah",
+    "source_url": "https://www.redland.qld.gov.au/Grants-and-sponsorship/Mayor-and-Councillors-Community-Benefit-Fund-Program",
+    "status": "Applications open; conditional lead only",
+    "status_class": "open",
+    "category": "G",
+    "opens": "2026-07-01",
+    "closes": "Organisation portal: end of 2027-05-31 AEST. Council summary gives 2026, inconsistent with the round; apply at least 20 business days before the project.",
+    "recurring": true,
+    "eligibility": "Incorporated not-for-profit or applicant with written eligible sponsor, no overdue acquittals and one success per six months. Education institutions generally excluded; qualifying P&Cs need wider benefit and a community partner. Individual pathway is for qualifying representation, not community project procurement.",
+    "au_eligible": "Australian local organisation route; no eligible lead, sponsor or award balance confirmed.",
+    "requires_local": "Redland community benefit; consent or booking acceptance for applicable Council land.",
+    "stage": "Small community equipment or incidental costs; no ongoing operations or kiosk purchase assumed.",
+    "themes": [
+      "smart-communities",
+      "disaster-resilience",
+      "indigenous"
+    ],
+    "funding_amount": "Up to A$3,000 for organisations; higher awards possible across divisions",
+    "funding_currency": "AUD",
+    "support_type": "Local community grant",
+    "equity": "No equity requirement identified in the reviewed sources; final terms unverified.",
+    "other_benefits": "No additional support assumed.",
+    "ip_conditions": "Final agreement and project IP/data terms unverified.",
+    "matching_required": "Not confirmed.",
+    "key_documents": "Two comparable quotes per item, bank details, authorised certification, written auspice and applicable land or booking consent.",
+    "difficulty": "Requires an eligible lead and a defined project.",
+    "project_match": "Straddie Disaster Kiosks: possible specified equipment costs via eligible local host",
+    "why_relevant": "An eligible local lead could compare a defined community equipment package with the rules and get like-for-like quotes.",
+    "risks": "No available budget, host, installation permission or eligible equipment confirmed.",
+    "confidence": "Official programme verified; applicant and project eligibility unresolved.",
+    "verify": "Check available funds, eligible costs, sponsor and date with Council before any purchase or application.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 4,
+      "early": 3,
+      "infra": 2,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Straddie Disaster Kiosks: possible specified equipment costs via eligible local host",
+      "framing": "An eligible local lead could compare a defined community equipment package with the rules and get like-for-like quotes.",
+      "next_step": "Check available funds, eligible costs, sponsor and date with Council before any purchase or application."
+    },
+    "verification": {
+      "checked_on": "2026-12-24",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "opens",
+        "eligibility",
+        "au_eligible",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "key_documents"
+      ],
+      "unverified_fields": [
+        "equity",
+        "ip_conditions",
+        "other_benefits",
+        "matching_required",
+        "closes"
+      ],
+      "notes": "Organisation portal lists May 2027; council summary appears inconsistent. Both sources checked. Do not infer cash remaining or grant eligibility for a specific item.",
+      "sources": [
+        {
+          "url": "https://www.redland.qld.gov.au/Grants-and-sponsorship/Mayor-and-Councillors-Community-Benefit-Fund-Program",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        },
+        {
+          "url": "https://redland.smartygrants.com.au/MCCBF2627-ORGANISATION",
+          "checked_on": "2026-12-24",
+          "access": "read"
+        }
+      ]
+    }
   }
 ]
