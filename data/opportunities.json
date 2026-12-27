@@ -8385,5 +8385,96 @@
         }
       ]
     }
+  },
+  {
+    "id": "queensland-sharksmart-2026-27",
+    "name": "Queensland SharkSmart Grants 2026-27",
+    "org": "Queensland Department of Primary Industries, Fisheries Queensland",
+    "country": "Australia",
+    "city_region": "Queensland; potential Minjerribah venue not confirmed",
+    "source_url": "https://www.dpi.qld.gov.au/initiatives/sharksmart-grants-program",
+    "status": "Applications open; official closing times conflict",
+    "status_class": "open",
+    "category": "G",
+    "opens": "Open at verification; opening date not recorded",
+    "closes": "2027-02-05: DPI says 17:00 Brisbane AEST; SmartyGrants says midnight at the end of that day AEST. Plan for 17:00 Brisbane pending confirmation.",
+    "recurring": true,
+    "eligibility": "Queensland community not-for-profits, clubs/associations, schools, councils, statutory bodies/government agencies and incorporated bodies/associations. The guidelines do not expressly list individuals or sole traders. Unincorporated eligibility and auspice route not verified.",
+    "au_eligible": "Queensland eligible organisations only. No eligible, willing lead or applicant-specific eligibility confirmed.",
+    "requires_local": "Project must improve shark-safety knowledge or practices for Queensland water users; be delivered independently of DPI to avoid a conflict of interest.",
+    "stage": "Evidence-based education or safety initiatives with delivery capability and a clear community benefit. Complete by 30 January 2029 unless otherwise negotiated.",
+    "themes": [
+      "smart-communities",
+      "civic-tech"
+    ],
+    "funding_amount": "No stated amount cap per application; A$400,000 is the annual programme pool, not a grant award.",
+    "funding_currency": "AUD",
+    "support_type": "Competitive community grant for approved project activity",
+    "equity": "No equity terms assessed; formal grant agreement required.",
+    "other_benefits": "No standard non-cash benefit verified.",
+    "ip_conditions": "Public guidelines do not establish project IP terms; review grant agreement and obtain content permissions.",
+    "matching_required": "No mandatory match; cash or in-kind contributions can improve value for money.",
+    "key_documents": "Apply through SmartyGrants with project scope, evidence, capability and itemised costs. Awardees must enter a grant agreement, supply vendor details and acquit the grant.",
+    "difficulty": "Competitive, requires an eligible lead, evidence-based design and delivery capability.",
+    "project_match": "Straddie Disaster Kiosks, conditional visitor-education use of an existing venue or approved notice channel; not infrastructure.",
+    "why_relevant": "Test whether visitors can find the correct official shark-safety advice using a reviewed notice or accessible short media. Measure comprehension and next action rather than claiming reduced incidents.",
+    "risks": "No host or site confirmed. Standalone infrastructure and ongoing wages are ineligible; approved project-specific contractors may be funded. Never imply live patrol, warning or beach safety status from stale or offline content.",
+    "confidence": "Official programme, portal and guidelines checked; exact deadline hour and individual eligibility unresolved.",
+    "verify": "Confirm deadline with DPI before relying on the portal, verify lead organisation, site and content approval, and check the full application and grant agreement.",
+    "scores": {
+      "elig": 2,
+      "value": 2,
+      "align": 3,
+      "early": 3,
+      "infra": 1,
+      "ip": 1,
+      "reloc": 5,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Host-led SharkSmart visitor education",
+      "framing": "Use an existing channel and reviewed official guidance to test one concrete visitor decision.",
+      "next_step": "Find whether an eligible coastal-safety organisation already wants to lead and confirm the closing hour."
+    },
+    "verification": {
+      "checked_on": "2026-12-28",
+      "result": "partial",
+      "confirmed_fields": [
+        "status",
+        "eligibility",
+        "requires_local",
+        "stage",
+        "funding_amount",
+        "support_type",
+        "matching_required"
+      ],
+      "unverified_fields": [
+        "opens",
+        "closes",
+        "au_eligible",
+        "equity",
+        "ip_conditions",
+        "other_benefits",
+        "key_documents"
+      ],
+      "notes": "Public guidelines pp. 4-7 and the programme and portal checked. Both sources give the same closing date but different hours; use the earlier published time for planning. No direct or auspiced eligibility, form submission, award terms or partner established.",
+      "sources": [
+        {
+          "url": "https://www.dpi.qld.gov.au/initiatives/sharksmart-grants-program",
+          "checked_on": "2026-12-28",
+          "access": "read"
+        },
+        {
+          "url": "https://dpi.smartygrants.com.au/SharkSmart",
+          "checked_on": "2026-12-28",
+          "access": "read"
+        },
+        {
+          "url": "https://www.dpi.qld.gov.au/_shared-content/policy-register/policy-register-pdf?getdoc=7549&name=guidelines-sharksmart-grant-program.pdf",
+          "checked_on": "2026-12-28",
+          "access": "read"
+        }
+      ]
+    }
   }
 ]
