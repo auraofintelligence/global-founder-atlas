@@ -29,7 +29,7 @@
       "title": "Best for Aura of Intelligence",
       "blurb": "Human-centred, privacy-first personal AI, cognitive architecture and personal digital twins.",
       "themes": ["ai-assistants", "privacy-data", "generative-ai", "digital-twin", "compute"],
-      "ids": ["nlnet-ngi", "microsoft-startups", "nvidia-inception", "astera-residency", "foresight-fellowship", "mozilla-technology-fund", "cdl"]
+      "ids": ["nlnet-ngi", "microsoft-startups", "nvidia-inception", "astera-residency", "foresight-fellowship", "mozilla-technology-fund", "cdl", "queensland-pathway-to-market-2026-27"]
     },
     {
       "key": "aura-genesis-protocol",
@@ -155,6 +155,7 @@
         "redland-community-support",
         "xprize-wildfire-impact-pilot-2027",
         "queensland-sharksmart-2026-27",
+        "queensland-pathway-to-market-2026-27",
         "redland-community-benefit-fund-2026-27",
         "queensland-ready-to-launch-2026"
       ],
@@ -216,7 +217,7 @@
       "title": "Best creative and immersive-media",
       "blurb": "Immersive storytelling, the Infinity Engine music-visuals pipeline, cultural archives and festivals.",
       "themes": ["film-music", "immersive-media", "creative-tech", "museums-archives", "xr-spatial"],
-      "ids": ["epic-megagrants", "natgeo-grants", "sundance-institute", "aidc-shark-island-feature-docs-2027", "immersive-festival-labs", "french-tech-ticket", "traces-art-science", "anat-map-mima-2027", "dfat-acdgp-2026-27"]
+      "ids": ["epic-megagrants", "natgeo-grants", "sundance-institute", "aidc-shark-island-feature-docs-2027", "immersive-festival-labs", "french-tech-ticket", "traces-art-science", "anat-map-mima-2027", "dfat-acdgp-2026-27", "prix-ars-electronica-2027"]
     },
     {
       "key": "gajra",

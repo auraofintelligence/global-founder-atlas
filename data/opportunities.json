@@ -1236,13 +1236,13 @@
     "country": "Netherlands (funds globally)",
     "city_region": "Amsterdam (remote / distributed)",
     "source_url": "https://nlnet.nl/propose/",
-    "status": "Next calls announced; submission form temporarily unavailable",
-    "status_class": "soon",
+    "status": "Restack and CodeSupply second calls open; GeoCommons first call upcoming",
+    "status_class": "open",
     "category": "G",
-    "opens": "Second Restack/CodeSupply and first GeoCommons calls announced 3 November 2026; submission form currently says proposals cannot be submitted",
-    "closes": "Next deadline: 2027-01-03 at 12:00 CET (21:00 Brisbane AEST); previous round closed 2026-11-03 at 12:00 CET",
+    "opens": "Restack and CodeSupply: 2026-11-03. GeoCommons: 2027-01-03 (opening hour not published).",
+    "closes": "Restack and CodeSupply: 2027-01-03 at 12:00 CET (21:00 Brisbane). GeoCommons: 2027-03-03 at 12:00 CET (21:00 Brisbane). Prior November intake archived separately.",
     "recurring": true,
-    "eligibility": "Technical development under open licences; EU-supported funds require a strong European dimension",
+    "eligibility": "Specific open-licensed technical contribution to the selected fund. Restack: open internet infrastructure; CodeSupply: open software supply-chain metadata; GeoCommons: open geospatial technology. Strong European dimension required.",
     "au_eligible": "Conditional: NLnet lists Australia, but controlling EC guidance limits its transitional eligibility to Pillar II and 2027-onward budgets. Confirm applicability to the selected fund and round.",
     "requires_local": "No; fully remote, no incorporation required",
     "stage": "Concept to prototype",
@@ -1265,9 +1265,9 @@
     "difficulty": "Low to moderate (refreshingly light application)",
     "project_match": "Eligible non-GenAI open infrastructure for Aura; separately scoped open geospatial tools for Straddie Disaster Kiosks",
     "why_relevant": "Potential support for a discrete open infrastructure or disaster-map component, not a generic generative-AI assistant or full kiosk rollout. Recognised open licensing must fit the specific component; the existing project licence is unchanged.",
-    "risks": "Submission form currently unavailable. At least 60% of funds normally must go to eligible-country people; Australian fund/budget-year applicability needs confirmation. Restack and GeoCommons exclude GenAI except directly relevant projects already serving over one million active human users. Proposal AI rules and open-licensing gates apply.",
+    "risks": "Restack and CodeSupply are selectable on the proposal form; email verification and submission not tested. The 60% eligible-country funding test normally applies; Australian budget-year and fund eligibility remain unresolved. Restack and GeoCommons exclude GenAI projects unless directly relevant and used by over one million active human users. NLnet also restricts AI-assisted proposal writing (accessibility exception) and LLM/diffusion use in funded development to read-only usage. The full policy page yielded no readable text; official policy announcement and form were checked. Do not assume existing AI-generated code or the Strange But True licence meet these rules.",
     "confidence": "Partial source check",
-    "verify": "Confirm submission availability, selected fund geography/budget-year rules, non-GenAI scope, recognised open licence and full AI-use policy before applicant-led proposal work.",
+    "verify": "Confirm the selected fund, current portal, geographic and budget-year rules, component-level work history and licence, and the full AI policy before any applicant-led work.",
     "scores": {
       "elig": 2,
       "value": 3,
@@ -1281,139 +1281,79 @@
     "pitch": {
       "project": "A separately scoped open infrastructure or community geospatial component",
       "framing": "A concrete non-GenAI public-interest technical component with relevant expertise, an eligible team and an acceptable open licence.",
-      "next_step": "Check submission availability and fund-specific eligibility first; verify licensing and AI rules without drafting an AI-written proposal."
+      "next_step": "Confirm the specific fund eligibility and policy first. Do not use AI to write a proposal or assume AI-generated artefacts qualify."
     },
     "verification": {
-      "checked_on": "2026-11-05",
+      "checked_on": "2026-12-31",
       "result": "partial",
       "confirmed_fields": [
-        "status",
-        "opens",
         "closes",
         "eligibility",
         "funding_amount",
-        "ip_conditions"
+        "ip_conditions",
+        "key_documents",
+        "opens",
+        "status"
       ],
       "unverified_fields": [
         "au_eligible",
         "equity",
-        "key_documents",
         "matching_required",
         "other_benefits",
         "requires_local",
         "stage",
         "support_type"
       ],
-      "notes": "New January deadline and three funds announced; form still says unavailable, so not labelled open. GeoCommons stays within the existing NLnet profile to avoid duplication. Australia is listed by NLnet but controlling EC V4.2 guidance is limited to Pillar II and 2027-onward budgets; no unconditional eligibility. Restack/GeoCommons GenAI scope restriction is distinct from the no-GenAI proposal-writing rule. Full AI policy again had no readable text.",
+      "notes": "Three dated calls checked separately; the proposal form lists Restack and CodeSupply but not GeoCommons yet. No submission or email validation. Prior Australian eligibility caveat retained, not re-established by the programme listing alone.",
       "sources": [
         {
           "url": "https://nlnet.nl/propose/",
-          "checked_on": "2026-10-18",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/restack/",
-          "checked_on": "2026-10-18",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/propose/",
-          "checked_on": "2026-10-22",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/foundation/policies/generativeAI/",
-          "checked_on": "2026-10-22",
-          "access": "no readable content"
-        },
-        {
-          "url": "https://nlnet.nl/propose/",
-          "checked_on": "2026-10-29",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-          "checked_on": "2026-10-29",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/foundation/policies/generativeAI/",
-          "checked_on": "2026-10-29",
-          "access": "no readable content"
-        },
-        {
-          "url": "https://nlnet.nl/propose/",
-          "checked_on": "2026-11-02",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/foundation/policies/generativeAI/",
-          "checked_on": "2026-11-02",
-          "access": "no-readable-text"
-        },
-        {
-          "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-          "checked_on": "2026-11-02",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/propose/",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/news/2026/20261103-call.html",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/restack/",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/codesupply/",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/geocommons/",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://nlnet.nl/restack/eligibility/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/eligibility/",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/geocommons/eligibility/",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://nlnet.nl/restack/guideforapplicants/",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/OIS/european-dimension/",
-          "checked_on": "2026-11-05",
-          "access": "read"
-        },
-        {
-          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://nlnet.nl/foundation/policies/generativeAI/",
-          "checked_on": "2026-11-05",
+          "checked_on": "2026-12-31",
           "access": "no readable text"
         }
       ]
@@ -1531,6 +1471,141 @@
             "url": "https://nlnet.nl/foundation/policies/generativeAI/",
             "checked_on": "2026-10-29",
             "access": "no readable content"
+          }
+        ]
+      },
+      {
+        "checked_on": "2026-11-05",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "opens",
+          "closes",
+          "eligibility",
+          "funding_amount",
+          "ip_conditions"
+        ],
+        "unverified_fields": [
+          "au_eligible",
+          "equity",
+          "key_documents",
+          "matching_required",
+          "other_benefits",
+          "requires_local",
+          "stage",
+          "support_type"
+        ],
+        "notes": "New January deadline and three funds announced; form still says unavailable, so not labelled open. GeoCommons stays within the existing NLnet profile to avoid duplication. Australia is listed by NLnet but controlling EC V4.2 guidance is limited to Pillar II and 2027-onward budgets; no unconditional eligibility. Restack/GeoCommons GenAI scope restriction is distinct from the no-GenAI proposal-writing rule. Full AI policy again had no readable text.",
+        "sources": [
+          {
+            "url": "https://nlnet.nl/propose/",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/restack/",
+            "checked_on": "2026-10-18",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "checked_on": "2026-10-22",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/",
+            "checked_on": "2026-10-22",
+            "access": "no readable content"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+            "checked_on": "2026-10-29",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/",
+            "checked_on": "2026-10-29",
+            "access": "no readable content"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/",
+            "checked_on": "2026-11-02",
+            "access": "no-readable-text"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+            "checked_on": "2026-11-02",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20261103-call.html",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/restack/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/codesupply/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/geocommons/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/geocommons/eligibility/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/restack/guideforapplicants/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/OIS/european-dimension/",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+            "checked_on": "2026-11-05",
+            "access": "read"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/",
+            "checked_on": "2026-11-05",
+            "access": "no readable text"
           }
         ]
       }
@@ -7187,8 +7262,8 @@
     "country": "Australia",
     "city_region": "Australia",
     "source_url": "https://www.screenaustralia.gov.au/funding-deadlines/",
-    "status": "Announced; both streams open 14 December",
-    "status_class": "soon",
+    "status": "Both February 2027 submissions now accepted on the official portals",
+    "status_class": "open",
     "category": "H",
     "opens": "2026-12-14; opening time not stated",
     "closes": "2027-02-25 at 17:00 AEDT (16:00 Brisbane)",
@@ -7215,7 +7290,7 @@
     "why_relevant": "A discrete public digital game may fit. Digital VR can qualify in Emerging if other gates are met.",
     "risks": "Hybrid physical/digital, teaching-first, business/training, middleware or research-tied proposals are not substitutes for an eligible game. Read precise exclusions.",
     "confidence": "Partial source check",
-    "verify": "Official deadlines and stream pages were checked; no project readiness or contract determination.",
+    "verify": "Both round portals explicitly accept submissions and confirm the cutoff. Check current full guidelines, including generative AI rules, eligibility, chain of title, build readiness and terms of trade before selecting one stream.",
     "scores": {
       "elig": 3,
       "value": 4,
@@ -7232,45 +7307,97 @@
       "next_step": "Compare the two streams against the actual build, entity and audience before choosing one."
     },
     "verification": {
-      "checked_on": "2026-11-23",
+      "checked_on": "2026-12-31",
       "result": "partial",
       "confirmed_fields": [
-        "status",
         "closes",
-        "eligibility",
-        "au_eligible",
-        "stage",
         "funding_amount",
-        "support_type",
-        "equity",
-        "key_documents"
+        "status",
+        "support_type"
       ],
       "unverified_fields": [
-        "opens",
-        "requires_local",
+        "au_eligible",
+        "eligibility",
+        "equity",
         "ip_conditions",
+        "key_documents",
         "matching_required",
-        "other_benefits"
+        "opens",
+        "other_benefits",
+        "requires_local",
+        "stage"
       ],
-      "notes": "Official deadlines and stream pages were checked; no project readiness or contract determination.",
+      "notes": "Official fund pages and both named application portals checked. Earlier eligibility and project readiness caveats remain; contract and AI-rule interpretation not confirmed in this pass.",
       "sources": [
         {
           "url": "https://www.screenaustralia.gov.au/funding-deadlines/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://www.screenaustralia.gov.au/fund/emerging-gamemakers-fund-2/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-12-31",
           "access": "read"
         },
         {
           "url": "https://www.screenaustralia.gov.au/fund/games-production-fund/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://screenaustraliafunding.smartygrants.com.au/tKEcHbNY31gf",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://screenaustraliafunding.smartygrants.com.au/v5Nr6Hyzcm4q",
+          "checked_on": "2026-12-31",
           "access": "read"
         }
       ]
-    }
+    },
+    "verification_history": [
+      {
+        "checked_on": "2026-11-23",
+        "result": "partial",
+        "confirmed_fields": [
+          "status",
+          "closes",
+          "eligibility",
+          "au_eligible",
+          "stage",
+          "funding_amount",
+          "support_type",
+          "equity",
+          "key_documents"
+        ],
+        "unverified_fields": [
+          "opens",
+          "requires_local",
+          "ip_conditions",
+          "matching_required",
+          "other_benefits"
+        ],
+        "notes": "Official deadlines and stream pages were checked; no project readiness or contract determination.",
+        "sources": [
+          {
+            "url": "https://www.screenaustralia.gov.au/funding-deadlines/",
+            "checked_on": "2026-11-23",
+            "access": "read"
+          },
+          {
+            "url": "https://www.screenaustralia.gov.au/fund/emerging-gamemakers-fund-2/",
+            "checked_on": "2026-11-23",
+            "access": "read"
+          },
+          {
+            "url": "https://www.screenaustralia.gov.au/fund/games-production-fund/",
+            "checked_on": "2026-11-23",
+            "access": "read"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "anat-map-mima-2027",
@@ -8472,6 +8599,215 @@
         {
           "url": "https://www.dpi.qld.gov.au/_shared-content/policy-register/policy-register-pdf?getdoc=7549&name=guidelines-sharksmart-grant-program.pdf",
           "checked_on": "2026-12-28",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prix-ars-electronica-2027",
+    "name": "Prix Ars Electronica 2027",
+    "org": "Ars Electronica Linz",
+    "country": "Austria (international entries)",
+    "city_region": "Linz; online entry",
+    "source_url": "https://ars.electronica.art/prix/en/opencall/",
+    "status": "Worldwide call announced for 7 January; not yet open",
+    "status_class": "soon",
+    "category": "H",
+    "opens": "2027-01-07; opening hour not published",
+    "closes": "2027-03-03 at 17:00 CET (2027-03-04 at 02:00 Brisbane)",
+    "recurring": true,
+    "eligibility": "Artists, groups, institutions and businesses internationally; work created, realised or materially updated within the past two years; one category per work per year. Organiser, sponsor and patron employees and jurors excluded. Music category excludes purely promotional commercial work; Digital Humanity requires work sufficiently realised to judge from documentation.",
+    "au_eligible": "Australian artists may enter under the worldwide rule. Rights, originality, category fit and work readiness must be checked for the particular entry.",
+    "requires_local": "Online international entry. Selected artists make work available and agree to participate in the award event or performance as applicable; festival 8-12 September 2027 in Linz. Travel and exhibition costs not guaranteed.",
+    "stage": "Existing, documented artistic work rather than grant funding for a future build.",
+    "themes": [
+      "film-music",
+      "immersive-media",
+      "creative-tech",
+      "civic-tech",
+      "ai-assistants"
+    ],
+    "funding_amount": "EUR 10,000 Golden Nica per eligible adult category; other distinctions are recognition, not guaranteed cash.",
+    "funding_currency": "EUR",
+    "support_type": "International juried media-art prize; no entry fee",
+    "equity": "Prize, not an equity investment.",
+    "other_benefits": "Festival visibility for selected works, publication and award recognition; not all winners exhibit.",
+    "ip_conditions": "Creators retain copyright, but the terms grant broad worldwide, indefinite purpose-limited documentation, promotion and archive uses, including some transfers for research, education and exhibition. Selected work can flow to Kulturpool and Europeana (nonexclusive licences, Creative Commons provisions); the organiser may use submitted work for AI research and cannot guarantee third-party AI exclusion. Entrant warrants relevant third-party consents and indemnifies organisers. Read the full rights terms before any upload.",
+    "matching_required": "No application fee; no matching requirement found. Award travel and delivery obligations should be checked.",
+    "key_documents": "Three-minute sound or AV excerpt (Music) or work/video documentation (Digital Humanity); credited high-resolution images, up to 2,000-character description, artist portrait and biography. AI use can be described; obtain underlying media and third-party rights.",
+    "difficulty": "Competitive international artistic prize",
+    "project_match": "i-C-infinity Music Universe / Infinity Engine music and virtual stage work; alternatively a sufficiently realised human-centred digital artwork in Digital Humanity.",
+    "why_relevant": "Music, Sound & Performance expressly includes AI-assisted music, music videos and XR performance. Digital Humanity includes human-centred AI and digital participation; neither route funds an undeveloped platform or validates an operational service.",
+    "risks": "Entries are not investments or guaranteed grants. No specific artwork cleared, eligibility proven, rights supplied, trip booked or exhibition confirmed. Broad archive, AI research and sublicensing provisions may conflict with the existing retained-rights licence or third-party assets.",
+    "confidence": "Official 2027 call, categories, FAQ and rights reviewed; entry conditional.",
+    "verify": "Choose one genuinely realised artwork and verify the complete media chain of title, AI tool rights, disclosure, archive terms and travel/performance obligations before submission.",
+    "scores": {
+      "elig": 4,
+      "value": 2,
+      "align": 5,
+      "early": 2,
+      "infra": 3,
+      "ip": 1,
+      "reloc": 4,
+      "cred": 4
+    },
+    "pitch": {
+      "project": "Documented original audio-visual performance",
+      "framing": "Present the realised artistic experience and technological contribution on its own merits; not a product advertisement.",
+      "next_step": "Review rights for the work and the prize before selecting an existing eligible piece."
+    },
+    "verification": {
+      "checked_on": "2026-12-31",
+      "result": "partial",
+      "confirmed_fields": [
+        "au_eligible",
+        "closes",
+        "eligibility",
+        "equity",
+        "funding_amount",
+        "ip_conditions",
+        "key_documents",
+        "opens",
+        "other_benefits",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "matching_required",
+        "requires_local"
+      ],
+      "notes": "Official call, two relevant category rules, FAQ and rights terms examined. Upcoming, not verified accepting yet. Australian artists fall within worldwide geographic scope, but no particular entry assessed or consent granted.",
+      "sources": [
+        {
+          "url": "https://ars.electronica.art/prix/en/opencall/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://ars.electronica.art/prix/en/categories/music-sound-performance/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://ars.electronica.art/prix/en/categories/digital-humanity/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://ars.electronica.art/prix/en/faq/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://ars.electronica.art/prix/en/rights/",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "queensland-pathway-to-market-2026-27",
+    "name": "Queensland Pathway to Market Program 2026-27 Round 1",
+    "org": "Queensland Department of the Environment, Tourism, Science and Innovation",
+    "country": "Australia",
+    "city_region": "Queensland",
+    "source_url": "https://innovation.qld.gov.au/grants-and-programs/queensland-pathway-to-market",
+    "status": "Both tier EOIs accepting submissions; full application by invitation",
+    "status_class": "open",
+    "category": "F",
+    "opens": "Open as verified 2026-12-31; original opening date not established",
+    "closes": "2027-01-20 at 10:00 AEST (Brisbane), both tier EOIs",
+    "recurring": true,
+    "eligibility": "Queensland business with majority operations and key personnel in Queensland and ABR main location Queensland; active ABN, GST registration, no more than 50 FTE and not a subsidiary of a business above that size; no prior government funding for the proposed activity. One application per tier per round. Required cash co-investment. Innovation must meet the selected stage, be scalable, not already in market and within a focus area (including digital technologies).",
+    "au_eligible": "Queensland business route; Australian nationality alone is insufficient. GST, business status, sole-trader treatment, cash and evidence are not verified for the founder.",
+    "requires_local": "Majority operations/key personnel in Queensland, ABR main business location Queensland.",
+    "stage": "Tier 1 at least functional prototype with core functions demonstrated in lab/simulation, ready for real-world validation; Tier 2 at least MVP already validated with potential users, required features and applicable standards met. Neither supports R&D, proof of concept, clinical trials, internal-only tools, new business concepts or already marketed products.",
+    "themes": [
+      "ai-assistants",
+      "privacy-data",
+      "smart-communities",
+      "civic-tech",
+      "compute",
+      "disaster-resilience"
+    ],
+    "funding_amount": "Tier 1 A$35,000-75,000 ex GST, up to 9 months; Tier 2 A$75,001-150,000 ex GST, up to 18 months.",
+    "funding_currency": "AUD",
+    "support_type": "Competitive commercialisation grant, staged EOI then invited full application",
+    "equity": "Grant; agreement terms not reviewed.",
+    "other_benefits": "Commercialisation, business capability and investment-readiness support; ecosystem introductions. Milestone payments, final in arrears.",
+    "ip_conditions": "Applicant must show commercialisation rights over relevant IP/assets and arrangements to protect them. Final funding agreement and derived-IP terms unverified.",
+    "matching_required": "Tier 1 cash at least 50% of grant sought (minimum A$17,500 for minimum grant); Tier 2 cash at least equal to grant (minimum A$75,001). Prior spend not claimable or countable.",
+    "key_documents": "Online EOI; invited full application with supporting evidence of technical stage, market need, competing products, delivery capability, IP rights, budget and cash contribution. Successful recipients with a website must claim Dealroom Queensland profile if not already claimed. Read guidelines and forms.",
+    "difficulty": "High: prototype and substantial cash evidence required.",
+    "project_match": "Conditional commercial validation of an existing Aura digital product or a separately functional Straddie noticeboard / resilience component, not the planning pages or physical kiosk rollout.",
+    "why_relevant": "Digital technologies are expressly eligible; actual commercially scalable tested product, customer pathway and cash match must be shown. No approved host or commercial readiness established.",
+    "risks": "Unverified GST/entity/cash, tested prototype, market status, ability to commercialise, buyer/host and full terms. Not a Geode hardware R&D or Genesis clinical research route. No duplicate government funding for the proposed activity.",
+    "confidence": "Official guidelines, FAQs and both EOI portals reviewed; founder eligibility unresolved.",
+    "verify": "Confirm actual applicant status and cash, choose one tested product and check market status and agreement before an EOI.",
+    "scores": {
+      "elig": 2,
+      "value": 4,
+      "align": 3,
+      "early": 1,
+      "infra": 3,
+      "ip": 2,
+      "reloc": 5,
+      "cred": 2
+    },
+    "pitch": {
+      "project": "Commercially scalable functional digital product (conditional)",
+      "framing": "Evidence-led validation of demonstrated functionality and genuine customer need, not exploratory development.",
+      "next_step": "Check GST, cash, readiness and stage evidence before considering a tier."
+    },
+    "verification": {
+      "checked_on": "2026-12-31",
+      "result": "partial",
+      "confirmed_fields": [
+        "closes",
+        "eligibility",
+        "funding_amount",
+        "matching_required",
+        "other_benefits",
+        "requires_local",
+        "stage",
+        "status",
+        "support_type"
+      ],
+      "unverified_fields": [
+        "au_eligible",
+        "equity",
+        "ip_conditions",
+        "key_documents",
+        "opens"
+      ],
+      "notes": "Both state grant portal pages accept EOIs and specify 10 am AEST; December guidelines and FAQs identify eligibility, exclusions and cash. No agreement, applicant or product-stage determination.",
+      "sources": [
+        {
+          "url": "https://innovation.qld.gov.au/grants-and-programs/queensland-pathway-to-market",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://dsiti.smartygrants.com.au/QPMP-T1-2026-27",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://dsiti.smartygrants.com.au/QPMP-T2-2026-27",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://innovation.qld.gov.au/__data/assets/pdf_file/0011/2263646/0005b2acfef41c7c6acc6e0a28a70e55dfe5a58d.pdf",
+          "checked_on": "2026-12-31",
+          "access": "read"
+        },
+        {
+          "url": "https://innovation.qld.gov.au/__data/assets/pdf_file/0004/2263639/Queensland-Pathway-to-Market-Program-FAQs.pdf",
+          "checked_on": "2026-12-31",
           "access": "read"
         }
       ]

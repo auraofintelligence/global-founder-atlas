@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-31",
   "baseline_commit": "037a72d11362fa61445680b1fc74cc62819c111a",
   "programmes_before": 49,
-  "programmes_after": 84,
-  "active_programmes": 73,
+  "programmes_after": 86,
+  "active_programmes": 75,
   "new_ids": [
     "emergent-ventures",
     "awesome-foundation",
@@ -39,7 +39,9 @@
     "xprize-wildfire-impact-pilot-2027",
     "dfat-getting-to-zero-2027",
     "redland-community-benefit-fund-2026-27",
-    "queensland-sharksmart-2026-27"
+    "queensland-sharksmart-2026-27",
+    "prix-ars-electronica-2027",
+    "queensland-pathway-to-market-2026-27"
   ],
   "archived_round_ids": [
     "epic-megagrants-2026-cycle-2",
@@ -82,16 +84,20 @@
     "open-science-health-twin-privacy-2026",
     "unity-fellowship-2026"
   ],
-  "scope": "Targeted source check: one conditional Queensland visitor-education lead added; no new verified closures. No applicant eligibility confirmed.",
+  "scope": "Targeted source follow-up: two conditional new profiles, NLnet call dates separated and Screen Australia games intake confirmed; no verified new closures or applicant eligibility.",
   "verification_policy": "A source check is not confirmation of every term. Each record lists confirmed and unverified fields. Source access failure never means expiry.",
   "latest_new_ids": [
-    "queensland-sharksmart-2026-27"
+    "prix-ars-electronica-2027",
+    "queensland-pathway-to-market-2026-27"
   ],
   "latest_archived_round_ids": [],
   "reviewed_ids": [
-    "queensland-sharksmart-2026-27",
     "nlnet-ngi",
+    "screen-australia-games-feb-2027",
     "hello-tomorrow",
-    "genesys-medtech-2026-27"
+    "genesys-medtech-2026-27",
+    "dementia-australia-community-2026-27",
+    "prix-ars-electronica-2027",
+    "queensland-pathway-to-market-2026-27"
   ]
 }
